@@ -155,7 +155,7 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              f'<li><b>Vocabulary matching cannot currently identify Linear A\'s language.</b> On the full Linear B corpus our pre-registered test finds Greek decisively '
              f'(z = {g4["z"]:.1f}; every one of 20 unrelated lexicons |z| ≤ {ctrl4:.1f}). But on a Linear B sample the size of the readable Linear A corpus, with <i>perfect</i> sign values, '
              f'it detects Greek in only {p1[0]} of {p1[1]} replicates; with 20–30% wrong values almost never. '
-             f'Reaching 80% power would take about <b>{n0:g}× more readable text with perfect values, and at least ~{n2:g}× (essentially all of Linear B; 16/20, so uncertain) if a fifth of the values are wrong</b> '
+             f'Reaching 80% power would take about <b>{n0:g}× more readable text with perfect values, and roughly {n2:g}–20× if a fifth of the values are wrong ({pw[(n2, 0.2)][0]}/20 at {n2:g}×; estimates from 20 replicates are uncertain)</b> '
              f'(control false-positive rate {tot_fp}/{tot_ct}). And the lexicon matters as much as the corpus: with a 3,000-word Greek lexicon even the <i>entire</i> Linear B corpus does not reveal Greek - '
              f'while the open lexicons of Hittite, Luwian, Hurrian, Akkadian or Etruscan hold 17-560 words.</li>'
              f'<li><b>Under that test, no language passes for Linear A</b> - not with the standard values, not with Di Mino\'s 2026 Semitic values, not with Revesz\'s 2017 Ugric values. '
