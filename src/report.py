@@ -233,6 +233,16 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              f'{e2["loo"]["top5"]/e2["loo"]["n"]*100:.0f}% of the time, so treat these as weak priors, not readings):</p>')
     H.append(tbl([[p['sign'], p['n_occ'], ', '.join(v for v, _ in p['top5'])] for p in props], ['sign', 'occurrences', 'top-5 candidate values']))
 
+    H.append('<h2>Routes to a decipherment we tried, and why each is out of reach today</h2>' + tbl([
+        ['Vocabulary matching against candidate languages (21 lexicons)', 'tested (Exp 3)', f'too little power at Linear A size even with perfect values ({p1[0]}/{p1[1]}); needs ~{n0:g}× more text and lexicons far larger than any open ancient-language lexicon'],
+        ['Published decipherment keys (Di Mino 2026, Revesz 2017)', 'tested (Exp 3)', 'no language passes; consonant-root matching is shown to be non-specific'],
+        ['Values for unvalued signs from Linear B name matches', 'tested (Exp 7)', f'fails calibration: {e7["calibration"]["unique_calls_correct"]}/{e7["calibration"]["unique_calls"]} correct on signs whose values are known'],
+        ['Values for unvalued signs from sign context', 'tested (Exp 2)', f'real but weak signal (true value in top 5 for {e2["loo"]["top5"]}/{e2["loo"]["n"]} known signs): priors, not readings'],
+        ['Neural "cognate" decipherment (Luo et al. 2019/2021 style)', 'not run', 'needs a sizeable lexicon of a related language; Exp 3 shows even 3,000-word lexicons fail on the whole of Linear B'],
+        ['Morphology (prefixing vs suffixing)', 'tested (Exp 6)', 'method fails its Linear B positive control'],
+        ['Numerals and fractions (KU-RO totals)', 'tested (Exp 5)', 'arithmetic is known; too few fraction-bearing totals to test the fraction values'],
+        ['Bilingual text', 'n/a', 'none is known; a new find would change everything'],
+    ], ['route', 'status', 'outcome']))
     H.append('<h2>6. Limitations</h2><ul><li>Wiktionary lexicons are uneven (Luwian 57, Hurrian 17 entries; Hungarian and Greek tens of thousands) - small lexicons have little power, '
              'and modern Hungarian/Hebrew are proxies for the ancient stages claimants invoke.</li><li>One fixed spelling rule set is applied to all languages; it was validated on Greek only.</li>'
              '<li>The Linear B sample is a generous stand-in for Linear A: its long words are more numerous (≈200 vs 147 types of ≥4 syllables), so real Linear A power is if anything lower.</li>'
