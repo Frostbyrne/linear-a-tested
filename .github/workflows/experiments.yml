@@ -16,7 +16,7 @@ jobs:
       max-parallel: 2
       fail-fast: false
       matrix:
-        group: [values, tribunal, power, lexsize]
+        group: [values, tribunal, power, lexsize, anneal-lb, anneal-la]
         # size sweep runs inside 'power'
     steps:
       - uses: actions/checkout@v4
@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: run
-        if: ${{ github.event.inputs.which == 'all' || github.event.inputs.which == matrix.group }}
+        if: ${{ github.event.inputs.which == 'all' || startsWith(matrix.group, github.event.inputs.which) }}
         env:
           NGRAM: "3"
         run: |
@@ -59,6 +59,13 @@ jobs:
                 python -I src/exp3_tribunal.py --corpus LBs --mult $mu --scramble $sc --reps 20 --minsyl 4 --modes exact \
                   --langs AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl --out out/exp3_size_m${mu}_s$sc.json > out/size_m${mu}_s$sc.log
               done; done ;;
+            anneal-lb)
+              python -I src/exp9_anneal.py --corpus LBs --restarts 4 --iters 150000 --out out/exp9_anneal_LBs_AncientGreek.json > out/anneal_LBs.log
+              python -I src/exp9_anneal.py --corpus LB --restarts 2 --iters 60000 --out out/exp9_anneal_LB_AncientGreek.json > out/anneal_LB.log ;;
+            anneal-la)
+              for L in AncientGreek Hebrew Basque Akkadian Hittite; do
+                python -I src/exp9_anneal.py --corpus LA --lang $L --restarts 3 --iters 100000 --out out/exp9_anneal_LA_$L.json > out/anneal_LA_$L.log
+              done ;;
             lexsize)
               for n in 300 1000 3000 10000; do
                 LEXSUB=$n python -I src/exp3_tribunal.py --corpus LBs --mult 20 --reps 10 --minsyl 4 --modes exact \
