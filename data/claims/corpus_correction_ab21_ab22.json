@@ -1,0 +1,32 @@
+{
+ "claim": "Corpus-error finding (not a decipherment): the Douros tabulation distributed via mwenge/lineara.xyz systematically inverts AB21 (OVIS, sheep; syllabic qi) and AB22 (CAP, goat) in 14 documents / 18 sites; SigLA agrees with Younger at 15/15 attestable sites, both directions.",
+ "citation": "Tsirkas, C. (2026). Auditing the Unread: A Corpus Validation Framework for Undeciphered Scripts, with a Demonstration on Linear A. GitHub ChristosTsirkas/corpus-validation-for-undeciphered-scripts-linear-a (paper/, data/divergences.json item D4).",
+ "url": "https://github.com/ChristosTsirkas/corpus-validation-for-undeciphered-scripts-linear-a",
+ "language": null,
+ "licence": "paper CC BY 4.0; code source-available noncompete licence (see LICENSE.md); third-party data under their own terms",
+ "affected_corpus": "Douros tabulation via mwenge/lineara.xyz (also vendored unchanged in ryanpavlicek/pyaegean bundled inscriptions.json and ryanpavlicek/linearaworkbench public/corpus/inscriptions.json; and in this project's data/lineara.json, which matches the 'ours' column below as of 2026-12-06)",
+ "documents": ["HT132","HT136a","HT20","HT38","HT64","KH6","KN28a","KNWc29","PH(?)31a","PH(?)31b","ZA22","ZA26a","ZA26b","ZA9"],
+ "sites": [
+  {"record_id":"HT132","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"HT136a","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"HT20","lineara_xyz":["*21M"],"younger":["*22M"]},
+  {"record_id":"HT38","lineara_xyz":["*22"],"younger":["*21"]},
+  {"record_id":"HT64","lineara_xyz":["*21M"],"younger":["*22M"]},
+  {"record_id":"KH6","lineara_xyz":["*21M"],"younger":["*22M"]},
+  {"record_id":"KN28a","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"KNWc29","lineara_xyz":["*21M"],"younger":["*22M"]},
+  {"record_id":"PH(?)31a","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"PH(?)31b","lineara_xyz":["NE*22M"],"younger":["NE","*22M"]},
+  {"record_id":"PH(?)31b","lineara_xyz":["*22M"],"younger":["*21M"]},
+  {"record_id":"ZA22","lineara_xyz":["*22F","*22M"],"younger":["*21F","*21M"]},
+  {"record_id":"ZA22","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"ZA22","lineara_xyz":["*22F"],"younger":["7","*21F"]},
+  {"record_id":"ZA26a","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"ZA26b","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"ZA9","lineara_xyz":["*22F"],"younger":["*21F"]},
+  {"record_id":"ZA9","lineara_xyz":["*22F"],"younger":["*21F"]}
+ ],
+ "sign_values": {},
+ "lexicon": [],
+ "notes": "Copied verbatim from data/divergences.json D4. Adjudicated at AB21/AB22 family level only (SigLA lacks M/F variants). PH(?)31a/b are absent from SigLA and unadjudicated, so 12 documents are corrected by Tsirkas (README says 14 documents/57 tokens). The PH(?)31b NE*22M site is a word-division difference, not an inversion. HT38 *22 is not found as a bare token in our data/lineara.json (check manually). Tsirkas build_corpus.py applies the inversion at build time."
+}

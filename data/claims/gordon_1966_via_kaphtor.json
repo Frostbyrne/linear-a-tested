@@ -1,0 +1,125 @@
+{
+ "claim": "Linear A (in part) is Northwest Semitic (Gordon); readings attributed to Gordon as first proposer by the kaphtor lexicon",
+ "citation": "Gordon, C. H. (1966). Evidence for the Minoan Language. Ventnor, NJ: Ventnor Publishers. [secondary: as cited in plasma-ai/kaphtor lexicon.json first_proposed_by, git ced0671]",
+ "url": "https://github.com/plasma-ai/kaphtor",
+ "language": "Northwest Semitic",
+ "sign_values": {},
+ "lexicon": [
+  {
+   "la": "a-du",
+   "target": "ʾAddu",
+   "gloss": "Addu (Haddu), the storm god, as recipient of a contribution",
+   "sections": [
+    "§129"
+   ],
+   "kaphtor_tier": "CANDIDATE"
+  },
+  {
+   "la": "da-ku-na",
+   "target": "Daguna",
+   "gloss": "personal name on Dagan, Daguna",
+   "sections": [
+    "§131",
+    "§141"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "da-ku-se-ne",
+   "target": "Takušenni",
+   "gloss": "Hurrian personal name, 'the brother is beautiful'; cf. Boğazköy Tagu(b)-šini, Ugaritic Taki-šenni",
+   "sections": [
+    "§128"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "ja-mi-da-re",
+   "target": "Yamidare",
+   "gloss": "He-from-the-hand-of-Re (Egyptian theophoric)",
+   "sections": [
+    "§127"
+   ],
+   "kaphtor_tier": "SPECULATIVE"
+  },
+  {
+   "la": "ka-ro-pa3",
+   "target": "karbu",
+   "gloss": "carafe, drinking vessel (Akkadian karpatu; Ugaritic krpn)",
+   "sections": [
+    "§115"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "ki-re-ta2",
+   "target": "Kirēta / Kret",
+   "gloss": "Kret (eponym of Crete)",
+   "sections": [
+    "§132",
+    "§143",
+    "§155"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "ki-ri-ta2",
+   "target": "Kirīta",
+   "gloss": "Kret (variant spelling)",
+   "sections": [
+    "§132"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "ku-ni-su",
+   "target": "kunīšu",
+   "gloss": "emmer (Akkadian loan)",
+   "sections": [
+    "§116",
+    "§144",
+    "§145"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "pa-ja-re",
+   "target": "Payare",
+   "gloss": "He (of) Re: Egyptian personal name Pꜣ-Rꜥ (Gordon's Pꜣy-Rꜥ); Linear B pa-ja-ro",
+   "sections": [
+    "§127"
+   ],
+   "kaphtor_tier": "PROBABLE"
+  },
+  {
+   "la": "pu-ra2",
+   "target": "Bōl",
+   "gloss": "Baʿal, 'Lord' (recipient in allocation lists)",
+   "sections": [
+    "§150",
+    "§167"
+   ],
+   "kaphtor_tier": "CANDIDATE"
+  },
+  {
+   "la": "u",
+   "target": "u",
+   "gloss": "and (conjunction)",
+   "sections": [
+    "§121",
+    "§162"
+   ],
+   "kaphtor_tier": "CANDIDATE"
+  },
+  {
+   "la": "pa-de",
+   "target": "Padī",
+   "gloss": "personal name 'redeemer' (p-d-y); recipient of wine",
+   "sections": [
+    "§133"
+   ],
+   "kaphtor_tier": "SPECULATIVE"
+  }
+ ],
+ "notes": "SECONDARY SOURCE. Gordon's 1966 book was not accessed. Entries are those for which kaphtor records Gordon as first proposer, with section numbers; 'target'/'gloss' are kaphtor's wording of the reading and may differ in detail from Gordon's original (e.g. kaphtor reads ka-ro-pa3 as karbu; Gordon's own book cites Akkadian karpu/karpatu). Gordon also famously read ku-ro as Semitic kull 'all', which kaphtor carries (KU-RO kull) but without a first_proposed_by flag. Treat as a seed list to verify against the book."
+}

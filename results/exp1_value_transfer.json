@@ -1,0 +1,895 @@
+{
+ "n_word_tokens": 706,
+ "n_types": 480,
+ "n_signs": 55,
+ "n_lb_forms": 4732,
+ "observed": {
+  "M_all": 42,
+  "M_ge3": 11,
+  "M_2": 31
+ },
+ "n_perm": 2000,
+ "seed": 20261206,
+ "nulls": {
+  "uniform": {
+   "M_all": {
+    "mean": 21.366,
+    "sd": 4.893980384104538,
+    "max": 38,
+    "p": 0.0004997501249375312,
+    "z": 4.216199980494087
+   },
+   "M_ge3": {
+    "mean": 0.9435,
+    "sd": 0.9804630283697595,
+    "max": 6,
+    "p": 0.0004997501249375312,
+    "z": 10.256888540428898
+   }
+  },
+  "stratified": {
+   "M_all": {
+    "mean": 27.4895,
+    "sd": 4.7109330020708216,
+    "max": 41,
+    "p": 0.0004997501249375312,
+    "z": 3.0801754118815756
+   },
+   "M_ge3": {
+    "mean": 1.6825,
+    "sd": 1.3295464452210761,
+    "max": 7,
+    "p": 0.0004997501249375312,
+    "z": 7.008028966186805
+   }
+  }
+ },
+ "per_sign": [
+  {
+   "sign": "AB04",
+   "value": "te",
+   "la_freq": 47,
+   "n_types": 47,
+   "matches_true": 6,
+   "p_swap": 0.01818181818181818,
+   "mean_delta_swap": -4.37037037037037,
+   "q_bh": 0.3333333333333333
+  },
+  {
+   "sign": "AB28",
+   "value": "i",
+   "la_freq": 53,
+   "n_types": 52,
+   "matches_true": 7,
+   "p_swap": 0.01818181818181818,
+   "mean_delta_swap": -6.314814814814815,
+   "q_bh": 0.3333333333333333
+  },
+  {
+   "sign": "AB80",
+   "value": "ma",
+   "la_freq": 50,
+   "n_types": 50,
+   "matches_true": 7,
+   "p_swap": 0.01818181818181818,
+   "mean_delta_swap": -5.074074074074074,
+   "q_bh": 0.3333333333333333
+  },
+  {
+   "sign": "AB58",
+   "value": "su",
+   "la_freq": 20,
+   "n_types": 20,
+   "matches_true": 2,
+   "p_swap": 0.05454545454545454,
+   "mean_delta_swap": -2.537037037037037,
+   "q_bh": 0.6666666666666666
+  },
+  {
+   "sign": "AB03",
+   "value": "pa",
+   "la_freq": 33,
+   "n_types": 33,
+   "matches_true": 6,
+   "p_swap": 0.07272727272727272,
+   "mean_delta_swap": -3.685185185185185,
+   "q_bh": 0.6666666666666666
+  },
+  {
+   "sign": "AB08",
+   "value": "a",
+   "la_freq": 76,
+   "n_types": 73,
+   "matches_true": 6,
+   "p_swap": 0.07272727272727272,
+   "mean_delta_swap": -4.018518518518518,
+   "q_bh": 0.6666666666666666
+  },
+  {
+   "sign": "AB39",
+   "value": "pi",
+   "la_freq": 22,
+   "n_types": 22,
+   "matches_true": 3,
+   "p_swap": 0.09090909090909091,
+   "mean_delta_swap": -2.3703703703703702,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB10",
+   "value": "u",
+   "la_freq": 24,
+   "n_types": 24,
+   "matches_true": 2,
+   "p_swap": 0.14545454545454545,
+   "mean_delta_swap": -2.1296296296296298,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB57",
+   "value": "ja",
+   "la_freq": 62,
+   "n_types": 60,
+   "matches_true": 6,
+   "p_swap": 0.14545454545454545,
+   "mean_delta_swap": -3.425925925925926,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB59",
+   "value": "ta",
+   "la_freq": 61,
+   "n_types": 60,
+   "matches_true": 5,
+   "p_swap": 0.16363636363636364,
+   "mean_delta_swap": -2.6481481481481484,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB02",
+   "value": "ro",
+   "la_freq": 23,
+   "n_types": 23,
+   "matches_true": 4,
+   "p_swap": 0.2,
+   "mean_delta_swap": -2.0925925925925926,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB07",
+   "value": "di",
+   "la_freq": 33,
+   "n_types": 30,
+   "matches_true": 2,
+   "p_swap": 0.21818181818181817,
+   "mean_delta_swap": -1.6666666666666667,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB05",
+   "value": "to",
+   "la_freq": 8,
+   "n_types": 8,
+   "matches_true": 3,
+   "p_swap": 0.23636363636363636,
+   "mean_delta_swap": -1.6111111111111112,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB09",
+   "value": "se",
+   "la_freq": 31,
+   "n_types": 31,
+   "matches_true": 1,
+   "p_swap": 0.23636363636363636,
+   "mean_delta_swap": -1.537037037037037,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB45",
+   "value": "de",
+   "la_freq": 15,
+   "n_types": 15,
+   "matches_true": 2,
+   "p_swap": 0.2545454545454545,
+   "mean_delta_swap": -1.5555555555555556,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB53",
+   "value": "ri",
+   "la_freq": 35,
+   "n_types": 35,
+   "matches_true": 2,
+   "p_swap": 0.2545454545454545,
+   "mean_delta_swap": -1.3703703703703705,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB37",
+   "value": "ti",
+   "la_freq": 58,
+   "n_types": 53,
+   "matches_true": 3,
+   "p_swap": 0.2727272727272727,
+   "mean_delta_swap": -1.2222222222222223,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB01",
+   "value": "da",
+   "la_freq": 67,
+   "n_types": 65,
+   "matches_true": 3,
+   "p_swap": 0.3090909090909091,
+   "mean_delta_swap": -1.6111111111111112,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB24",
+   "value": "ne",
+   "la_freq": 21,
+   "n_types": 21,
+   "matches_true": 1,
+   "p_swap": 0.3090909090909091,
+   "mean_delta_swap": -1.462962962962963,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB77",
+   "value": "ka",
+   "la_freq": 46,
+   "n_types": 46,
+   "matches_true": 4,
+   "p_swap": 0.3090909090909091,
+   "mean_delta_swap": -1.0740740740740742,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB17",
+   "value": "za",
+   "la_freq": 17,
+   "n_types": 17,
+   "matches_true": 1,
+   "p_swap": 0.32727272727272727,
+   "mean_delta_swap": -1.4444444444444444,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB54",
+   "value": "wa",
+   "la_freq": 13,
+   "n_types": 13,
+   "matches_true": 1,
+   "p_swap": 0.32727272727272727,
+   "mean_delta_swap": -1.2222222222222223,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB67",
+   "value": "ki",
+   "la_freq": 46,
+   "n_types": 43,
+   "matches_true": 3,
+   "p_swap": 0.32727272727272727,
+   "mean_delta_swap": -1.2222222222222223,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB29",
+   "value": "pu2",
+   "la_freq": 3,
+   "n_types": 3,
+   "matches_true": 0,
+   "p_swap": 0.38181818181818183,
+   "mean_delta_swap": -1.6111111111111112,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB48",
+   "value": "nwa",
+   "la_freq": 1,
+   "n_types": 1,
+   "matches_true": 0,
+   "p_swap": 0.38181818181818183,
+   "mean_delta_swap": -1.5925925925925926,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB51",
+   "value": "du",
+   "la_freq": 26,
+   "n_types": 26,
+   "matches_true": 1,
+   "p_swap": 0.38181818181818183,
+   "mean_delta_swap": -1.1851851851851851,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB30",
+   "value": "ni",
+   "la_freq": 30,
+   "n_types": 29,
+   "matches_true": 1,
+   "p_swap": 0.4,
+   "mean_delta_swap": -1.1481481481481481,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB56",
+   "value": "pa3",
+   "la_freq": 15,
+   "n_types": 14,
+   "matches_true": 0,
+   "p_swap": 0.4,
+   "mean_delta_swap": -1.5925925925925926,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB69",
+   "value": "tu",
+   "la_freq": 32,
+   "n_types": 32,
+   "matches_true": 1,
+   "p_swap": 0.4,
+   "mean_delta_swap": -1.1481481481481481,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB85",
+   "value": "au",
+   "la_freq": 3,
+   "n_types": 3,
+   "matches_true": 0,
+   "p_swap": 0.41818181818181815,
+   "mean_delta_swap": -1.6111111111111112,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB70",
+   "value": "ko",
+   "la_freq": 9,
+   "n_types": 9,
+   "matches_true": 2,
+   "p_swap": 0.43636363636363634,
+   "mean_delta_swap": -0.8518518518518519,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB21",
+   "value": "qi",
+   "la_freq": 8,
+   "n_types": 8,
+   "matches_true": 0,
+   "p_swap": 0.45454545454545453,
+   "mean_delta_swap": -1.0925925925925926,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB44",
+   "value": "ke",
+   "la_freq": 9,
+   "n_types": 9,
+   "matches_true": 1,
+   "p_swap": 0.45454545454545453,
+   "mean_delta_swap": -0.6481481481481481,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB50",
+   "value": "pu",
+   "la_freq": 6,
+   "n_types": 6,
+   "matches_true": 1,
+   "p_swap": 0.45454545454545453,
+   "mean_delta_swap": -0.7222222222222222,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB06",
+   "value": "na",
+   "la_freq": 59,
+   "n_types": 55,
+   "matches_true": 1,
+   "p_swap": 0.4727272727272727,
+   "mean_delta_swap": -0.8518518518518519,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB66",
+   "value": "ta2",
+   "la_freq": 7,
+   "n_types": 7,
+   "matches_true": 0,
+   "p_swap": 0.4727272727272727,
+   "mean_delta_swap": -1.1111111111111112,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB13",
+   "value": "me",
+   "la_freq": 14,
+   "n_types": 14,
+   "matches_true": 1,
+   "p_swap": 0.4909090909090909,
+   "mean_delta_swap": -0.8518518518518519,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB23",
+   "value": "mu",
+   "la_freq": 6,
+   "n_types": 6,
+   "matches_true": 0,
+   "p_swap": 0.4909090909090909,
+   "mean_delta_swap": -0.9259259259259259,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB27",
+   "value": "re",
+   "la_freq": 46,
+   "n_types": 45,
+   "matches_true": 2,
+   "p_swap": 0.4909090909090909,
+   "mean_delta_swap": -0.4074074074074074,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB41",
+   "value": "si",
+   "la_freq": 43,
+   "n_types": 43,
+   "matches_true": 2,
+   "p_swap": 0.4909090909090909,
+   "mean_delta_swap": -0.2037037037037037,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB40",
+   "value": "wi",
+   "la_freq": 12,
+   "n_types": 12,
+   "matches_true": 0,
+   "p_swap": 0.5272727272727272,
+   "mean_delta_swap": -1.0,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB60",
+   "value": "ra",
+   "la_freq": 45,
+   "n_types": 44,
+   "matches_true": 2,
+   "p_swap": 0.5272727272727272,
+   "mean_delta_swap": -0.5925925925925926,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB76",
+   "value": "ra2",
+   "la_freq": 13,
+   "n_types": 13,
+   "matches_true": 0,
+   "p_swap": 0.5272727272727272,
+   "mean_delta_swap": -0.7962962962962963,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB46",
+   "value": "je",
+   "la_freq": 7,
+   "n_types": 7,
+   "matches_true": 0,
+   "p_swap": 0.5454545454545454,
+   "mean_delta_swap": -1.1481481481481481,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB81",
+   "value": "ku",
+   "la_freq": 46,
+   "n_types": 44,
+   "matches_true": 1,
+   "p_swap": 0.5636363636363636,
+   "mean_delta_swap": -0.14814814814814814,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB16",
+   "value": "qa",
+   "la_freq": 19,
+   "n_types": 17,
+   "matches_true": 0,
+   "p_swap": 0.6,
+   "mean_delta_swap": -0.6481481481481481,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB61",
+   "value": "o",
+   "la_freq": 8,
+   "n_types": 8,
+   "matches_true": 0,
+   "p_swap": 0.6,
+   "mean_delta_swap": -0.46296296296296297,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB65",
+   "value": "ju",
+   "la_freq": 12,
+   "n_types": 12,
+   "matches_true": 0,
+   "p_swap": 0.6,
+   "mean_delta_swap": -0.6481481481481481,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB78",
+   "value": "qe",
+   "la_freq": 19,
+   "n_types": 19,
+   "matches_true": 0,
+   "p_swap": 0.6,
+   "mean_delta_swap": -0.24074074074074073,
+   "q_bh": 0.673469387755102
+  },
+  {
+   "sign": "AB38",
+   "value": "e",
+   "la_freq": 9,
+   "n_types": 9,
+   "matches_true": 0,
+   "p_swap": 0.6545454545454545,
+   "mean_delta_swap": -0.5,
+   "q_bh": 0.7058823529411765
+  },
+  {
+   "sign": "AB55",
+   "value": "nu",
+   "la_freq": 22,
+   "n_types": 22,
+   "matches_true": 0,
+   "p_swap": 0.6545454545454545,
+   "mean_delta_swap": -0.5185185185185185,
+   "q_bh": 0.7058823529411765
+  },
+  {
+   "sign": "AB26",
+   "value": "ru",
+   "la_freq": 40,
+   "n_types": 40,
+   "matches_true": 1,
+   "p_swap": 0.7090909090909091,
+   "mean_delta_swap": 1.0925925925925926,
+   "q_bh": 0.7358490566037735
+  },
+  {
+   "sign": "AB73",
+   "value": "mi",
+   "la_freq": 39,
+   "n_types": 39,
+   "matches_true": 0,
+   "p_swap": 0.7090909090909091,
+   "mean_delta_swap": 0.05555555555555555,
+   "q_bh": 0.7358490566037735
+  },
+  {
+   "sign": "AB11",
+   "value": "po",
+   "la_freq": 5,
+   "n_types": 5,
+   "matches_true": 0,
+   "p_swap": 0.7272727272727273,
+   "mean_delta_swap": 0.2222222222222222,
+   "q_bh": 0.7407407407407407
+  },
+  {
+   "sign": "AB31",
+   "value": "sa",
+   "la_freq": 52,
+   "n_types": 46,
+   "matches_true": 1,
+   "p_swap": 0.8181818181818182,
+   "mean_delta_swap": 1.2962962962962963,
+   "q_bh": 0.8181818181818182
+  }
+ ],
+ "matches": [
+  {
+   "la": "su-ki-ri-ta",
+   "la_tokens": 1,
+   "lb_count": 6,
+   "lb_category": "anthroponym|toponym",
+   "lb_sites": "KN:6"
+  },
+  {
+   "la": "da-i-pi-ta",
+   "la_tokens": 2,
+   "lb_count": 1,
+   "lb_category": "anthroponym",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "se-to-i-ja",
+   "la_tokens": 1,
+   "lb_count": 17,
+   "lb_category": "toponym",
+   "lb_sites": "KN:17"
+  },
+  {
+   "la": "da-ma-te",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "theonym|common",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "ki-da-ro",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "anthroponym",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "pa-ra-ne",
+   "la_tokens": 2,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "ta-na-ti",
+   "la_tokens": 3,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "a-ro-te",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "i-ja-te",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "common",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "i-ta-ja",
+   "la_tokens": 1,
+   "lb_count": 2,
+   "lb_category": "anthroponym",
+   "lb_sites": "KN:2"
+  },
+  {
+   "la": "pa-i-to",
+   "la_tokens": 2,
+   "lb_count": 47,
+   "lb_category": "toponym",
+   "lb_sites": "KN:47"
+  },
+  {
+   "la": "di-de",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "ka-pa",
+   "la_tokens": 5,
+   "lb_count": 12,
+   "lb_category": "toponym",
+   "lb_sites": "TH:8;PY:3;KN:1"
+  },
+  {
+   "la": "ka-si",
+   "la_tokens": 1,
+   "lb_count": 7,
+   "lb_category": "unknown",
+   "lb_sites": "TH:7"
+  },
+  {
+   "la": "ka-ti",
+   "la_tokens": 1,
+   "lb_count": 3,
+   "lb_category": "common",
+   "lb_sites": "KN:1;PY:1;MY:1"
+  },
+  {
+   "la": "ki-ro",
+   "la_tokens": 13,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "ko-ru",
+   "la_tokens": 1,
+   "lb_count": 4,
+   "lb_category": "anthroponym|common",
+   "lb_sites": "KN:2;TH:2"
+  },
+  {
+   "la": "ku-pa",
+   "la_tokens": 4,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "ma-di",
+   "la_tokens": 4,
+   "lb_count": 2,
+   "lb_category": "anthroponym",
+   "lb_sites": "KN:2"
+  },
+  {
+   "la": "ni-pi",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "pa-de",
+   "la_tokens": 3,
+   "lb_count": 5,
+   "lb_category": "toponym|theonym",
+   "lb_sites": "KN:5"
+  },
+  {
+   "la": "pa-ja",
+   "la_tokens": 1,
+   "lb_count": 2,
+   "lb_category": "unknown",
+   "lb_sites": "KN:2"
+  },
+  {
+   "la": "pu-ko",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "re-ro",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "re-za",
+   "la_tokens": 2,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "TH:1"
+  },
+  {
+   "la": "sa-ma",
+   "la_tokens": 4,
+   "lb_count": 3,
+   "lb_category": "unknown",
+   "lb_sites": "KN:3"
+  },
+  {
+   "la": "si-ma",
+   "la_tokens": 1,
+   "lb_count": 2,
+   "lb_category": "anthroponym",
+   "lb_sites": "PY:2"
+  },
+  {
+   "la": "ta-ra",
+   "la_tokens": 1,
+   "lb_count": 2,
+   "lb_category": "unknown",
+   "lb_sites": "KN:2"
+  },
+  {
+   "la": "te-ke",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "common",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "ti-ma",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "to-me",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "common",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "tu-ma",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "wa-te",
+   "la_tokens": 1,
+   "lb_count": 2,
+   "lb_category": "unknown",
+   "lb_sites": "KN:2"
+  },
+  {
+   "la": "a-du",
+   "la_tokens": 7,
+   "lb_count": 2,
+   "lb_category": "unknown",
+   "lb_sites": "KN:2"
+  },
+  {
+   "la": "a-ja",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "a-ma",
+   "la_tokens": 2,
+   "lb_count": 8,
+   "lb_category": "common",
+   "lb_sites": "KN:8"
+  },
+  {
+   "la": "a-pi",
+   "la_tokens": 1,
+   "lb_count": 3,
+   "lb_category": "common",
+   "lb_sites": "KN:2;PY:1"
+  },
+  {
+   "la": "a-ri",
+   "la_tokens": 2,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "PY:1"
+  },
+  {
+   "la": "i-ja",
+   "la_tokens": 1,
+   "lb_count": 3,
+   "lb_category": "unknown",
+   "lb_sites": "KN:3"
+  },
+  {
+   "la": "i-ka",
+   "la_tokens": 2,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "u-su",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  },
+  {
+   "la": "u-te",
+   "la_tokens": 1,
+   "lb_count": 1,
+   "lb_category": "unknown",
+   "lb_sites": "KN:1"
+  }
+ ]
+}

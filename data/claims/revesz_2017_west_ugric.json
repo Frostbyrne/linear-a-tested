@@ -1,0 +1,1428 @@
+{
+ "claim": "Minoan is a West-Ugric (Uralic) language related to Hungarian and Hattic; Linear A read with a new phonetic grid derived by feature-based similarity to Carian, Old Hungarian, Cypriot and Cretan Hieroglyphic signs.",
+ "citation": "Revesz, P. Z. (2017). Establishing the West-Ugric Language Family with Minoan, Hattic and Hungarian by a Decipherment of Linear A. WSEAS Transactions on Information Science and Applications 14: 306-335 (E-ISSN 2224-3402).",
+ "url": "https://wseas.com/journals/isa/2017/a605909-068.pdf",
+ "language": "Minoan as West-Ugric (Uralic)",
+ "sign_values": {
+  "AB712?": "a",
+  "AB55": "e",
+  "AB13": "i",
+  "AB17": "j(i)",
+  "AB26": "u",
+  "AB29": "u",
+  "A344": "ai/aj",
+  "AB24": "je",
+  "A363": "je",
+  "AB06": "ji",
+  "A314": "ju",
+  "AB44": "ka",
+  "AB60": "xa",
+  "AB57": "ke",
+  "AB67": "ki",
+  "AB28": "ku",
+  "AB73": "mi",
+  "AB23": "mu",
+  "AB37": "na",
+  "AB45": "na",
+  "AB27": "ne",
+  "AB30": "ni",
+  "AB34": "in",
+  "A310": "in",
+  "AB41": "ŋ",
+  "AB81": "ŋ",
+  "AB80": "nu",
+  "AB10": "pa",
+  "AB54": "wa",
+  "AB08": "fe/pe",
+  "AB40": "wi/pi",
+  "A302": "pj",
+  "AB69": "pu",
+  "A648": "pu",
+  "AB38": "la/al",
+  "AB39": "le",
+  "AB50": "li",
+  "AB53": "ri",
+  "AB77": "λ",
+  "AB78": "λ",
+  "AB59": "lu",
+  "AB56": "za/sa",
+  "AB04": "se",
+  "AB07": "es/se",
+  "A301": "ʃe",
+  "AB47": "zi",
+  "AB58": "su",
+  "AB122": "su",
+  "AB31": "ta",
+  "AB16": "te",
+  "AB03": "ɟ",
+  "AB01": "tu"
+ },
+ "sign_values_annotated": {
+  "AB712?": "a (printed '712')",
+  "AB55": "e",
+  "AB13": "i",
+  "AB17": "j(i)",
+  "AB26": "u",
+  "AB29": "u",
+  "A344": "ai/aj",
+  "AB24": "je",
+  "A363": "je",
+  "AB06": "ji",
+  "A314": "ju",
+  "AB44": "ka",
+  "AB60": "xa (k/g/x row, a)",
+  "AB57": "ke",
+  "AB67": "ki",
+  "AB28": "ku",
+  "AB73": "mi",
+  "AB23": "mu",
+  "AB37": "na (also printed in ti cell with a Linear B glyph; conflict in source)",
+  "AB45": "na",
+  "AB27": "ne",
+  "AB30": "ni",
+  "AB34": "in (n row, i col; dictionary writes 'in')",
+  "A310": "in",
+  "AB41": "ŋ (n row, palatal col)",
+  "AB81": "ŋ (n row, palatal col)",
+  "AB80": "nu",
+  "AB10": "pa",
+  "AB54": "wa",
+  "AB08": "fe/pe",
+  "AB40": "wi/pi",
+  "A302": "pj (printed '344' but glyph is A302)",
+  "AB69": "pu",
+  "A648": "pu",
+  "AB38": "la/al",
+  "AB39": "le",
+  "AB50": "li",
+  "AB53": "ri",
+  "AB77": "λ (palatal l)",
+  "AB78": "λ (palatal l)",
+  "AB59": "lu",
+  "AB56": "za/sa",
+  "AB04": "se",
+  "AB07": "es/se",
+  "A301": "ʃe",
+  "AB47": "zi",
+  "AB58": "su (sa in se-sa 'grow')",
+  "AB122": "su",
+  "AB31": "ta",
+  "AB16": "te",
+  "AB03": "ɟ (t row, palatal col)",
+  "AB01": "tu"
+ },
+ "lexicon": [
+  {
+   "la": "mu",
+   "target": "-møMansi (accusative suffix, singular case)",
+   "gloss": "ACC",
+   "revesz_translit": "-mu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB23"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ma",
+   "target": "-an/enHungarian (ADVERB suffix)",
+   "gloss": "ADV. suffix",
+   "revesz_translit": "-nu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB80"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ma-*648",
+   "target": "",
+   "gloss": "-ly",
+   "revesz_translit": "-nu-pu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB80",
+    "A648"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "si",
+   "target": "LOGOGRAM",
+   "gloss": "air",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "AB41"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a",
+   "target": "pussenMansi (all); boutSami (all)",
+   "gloss": "all",
+   "revesz_translit": "fe",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-di-ki-te",
+   "target": "cf. all+stars *fa+kaskus > *fakskus > faskus",
+   "gloss": "all stars",
+   "revesz_translit": "fe-es-ki-se",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB07",
+    "AB67",
+    "AB04"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "du",
+   "target": "LOGOGRAM",
+   "gloss": "ancestor",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "AB51"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*301",
+   "target": "esi-isäFinnish (ancestor), isäFinnish (father)",
+   "gloss": "ancestor",
+   "revesz_translit": "∫e",
+   "sign_ids_from_pdf_glyphs": [
+    "A301"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te",
+   "target": "äsʹMansi (mother’s father); ősHungarian (ancestor)",
+   "gloss": "ancestor (father)",
+   "revesz_translit": "se",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-ja",
+   "target": "cf. old",
+   "gloss": "ancestor2",
+   "revesz_translit": "ku-ke",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB57"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "di",
+   "target": "ésHungarian (and); osMansi (and)",
+   "gloss": "and",
+   "revesz_translit": "es",
+   "sign_ids_from_pdf_glyphs": [
+    "AB07"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "si-ru-te",
+   "target": "naʒZyrian (proud)",
+   "gloss": "big, great",
+   "revesz_translit": "ŋ-u-se",
+   "sign_ids_from_pdf_glyphs": [
+    "AB41",
+    "AB26",
+    "AB04"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ti-di",
+   "target": "nagyHung. (big, great)",
+   "gloss": "big, great",
+   "revesz_translit": "na-es",
+   "sign_ids_from_pdf_glyphs": [
+    "AB37",
+    "AB07"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*648-me",
+   "target": "fújHungarian (blow); powMansi (blow); pŏγKhanty (blow)",
+   "gloss": "blow",
+   "revesz_translit": "pu-j",
+   "sign_ids_from_pdf_glyphs": [
+    "A648",
+    "AB13"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ta-na-i",
+   "target": "*loβkkePFU (cave)",
+   "gloss": "cave",
+   "revesz_translit": "lu-ji-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB59",
+    "AB06",
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ta-na-ra",
+   "target": "lyuk, lukHung. (cave, hole)",
+   "gloss": "cave",
+   "revesz_translit": "lu-ji-xa",
+   "sign_ids_from_pdf_glyphs": [
+    "AB59",
+    "AB06",
+    "AB60"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ta-i",
+   "target": "",
+   "gloss": "cave",
+   "revesz_translit": "lu-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB59",
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-sa-sa-ra-me",
+   "target": "cf. head, queen *fő+kattahhi > *főkttahhi > főttahhi",
+   "gloss": "chief queen",
+   "revesz_translit": "fe-ta-ta-xa-i",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB31",
+    "AB31",
+    "AB60",
+    "AB13"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-di-ki",
+   "target": "cf. head, star *fő+kasku > *főksku > fősku",
+   "gloss": "chief star",
+   "revesz_translit": "fe-es-ki",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB07",
+    "AB67"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "u-na-ka-na-si",
+   "target": "päleŋKhanty (cloud)",
+   "gloss": "cloud",
+   "revesz_translit": "pa-ji-λ-ji-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB10",
+    "AB06",
+    "AB77",
+    "AB06",
+    "AB41"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "u-na-ru-ka",
+   "target": "pejel’ Mordvinian (cloud)",
+   "gloss": "cloud",
+   "revesz_translit": "pa-ji-u-λ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB10",
+    "AB06",
+    "AB26",
+    "AB77"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-ta-de",
+   "target": "fellegHungarian (cloud)",
+   "gloss": "cloud",
+   "revesz_translit": "fe-lu-na",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB59",
+    "AB45"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*363-ti",
+   "target": "jönHungarian (come)",
+   "gloss": "come",
+   "revesz_translit": "je-na",
+   "sign_ids_from_pdf_glyphs": [
+    "A363",
+    "AB37"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "za",
+   "target": "jöKhanty (come); ji-/jäj-Mansi (come); jõudmaEstonian (reach, come, arrive at)",
+   "gloss": "come",
+   "revesz_translit": "j(i)",
+   "sign_ids_from_pdf_glyphs": [
+    "AB17"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-na-ta",
+   "target": "kuoriutaFinnish (hatch <egg>); koorumaEstonian (hatch <egg>); külKhanty (stand up); kälMansi (rise, land on shore); kelHungarian (rise), ki-kelHungarian (hatch <egg>), cf. out; keletkezikHungarian (come to be)",
+   "gloss": "create",
+   "revesz_translit": "ku-ji-lu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB06",
+    "AB59"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "da-ku",
+   "target": "river name: DunaHungarian (Danube), Dnieper, Dniester, Don; tin-jāMansi (name of a river); taŋriMansi (push)",
+   "gloss": "Dan",
+   "revesz_translit": "du-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB01",
+    "AB81"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja-ti",
+   "target": "xötalMansi (day)",
+   "gloss": "day",
+   "revesz_translit": "ke-ti",
+   "sign_ids_from_pdf_glyphs": [
+    "AB57",
+    "B37(LinB glyph)"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "pi",
+   "target": "leHungarian (down)",
+   "gloss": "down",
+   "revesz_translit": "le",
+   "sign_ids_from_pdf_glyphs": [
+    "AB39"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ta",
+   "target": "allaEstonian (under, below, down)",
+   "gloss": "down",
+   "revesz_translit": "lu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB59"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ta-nu",
+   "target": "lewälMari (lower part)",
+   "gloss": "down",
+   "revesz_translit": "lu-e",
+   "sign_ids_from_pdf_glyphs": [
+    "AB59",
+    "AB55"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ka",
+   "target": "",
+   "gloss": "down",
+   "revesz_translit": "λ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB77"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ka",
+   "target": "LOGOGRAM",
+   "gloss": "earth",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "AB77"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": null,
+   "target": "cf. all",
+   "gloss": "every",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": null,
+   "target": "LOGOGRAM",
+   "gloss": "fire",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "u-qe-ti",
+   "target": "pol'ćītMansi (splashes water); folyikHungarian (flow)",
+   "gloss": "flow",
+   "revesz_translit": "pa-λ-ti",
+   "sign_ids_from_pdf_glyphs": [
+    "AB10",
+    "AB78",
+    "B37(LinB glyph)"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-i",
+   "target": "sēγėmiMansi (<god’s spirit> fly down); segítHungarian (v. help); čangoďeMordvinian (v. help)",
+   "gloss": "fly (down)",
+   "revesz_translit": "se-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-pi-pu2-re",
+   "target": "csillanHungarian (v. gleam); šŭlpĭKhanty (gleam, shine)",
+   "gloss": "gleam",
+   "revesz_translit": "se-le-u-ne",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB39",
+    "AB29",
+    "AB27"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*301-pi-ke",
+   "target": "csillogHungarian (v. gleam); śülγMansi (gleam, shine); σέλαςGreek (light, glow, beam) etym. unclear [3]; ΣελήνηGreek (Moon goddess) from σέλας [3]",
+   "gloss": "gleam",
+   "revesz_translit": "∫e-le-ga",
+   "sign_ids_from_pdf_glyphs": [
+    "A301",
+    "AB39",
+    "AB44"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "mu-ku-na",
+   "target": "meneFinnish (go); menHungarian (go); minMansi (go); munZyrian (go, travel)",
+   "gloss": "go",
+   "revesz_translit": "mu-ŋ-i",
+   "sign_ids_from_pdf_glyphs": [
+    "AB23",
+    "AB81",
+    "AB06"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-qa-ti",
+   "target": "sātiMansi (perform magic); istenHungarian (god)",
+   "gloss": "god (sun god)",
+   "revesz_translit": "se-te-na",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB16",
+    "AB37"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-su",
+   "target": "sūsiMansi (grow); sásHungarian (sedge)",
+   "gloss": "grow",
+   "revesz_translit": "se-sa",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB58"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ri-i",
+   "target": "rikoltHungarian (squawk, yell); ârvukSami (happy, lively)",
+   "gloss": "happy",
+   "revesz_translit": "ri-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB53",
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a",
+   "target": "főHungarian (head, chief)",
+   "gloss": "head",
+   "revesz_translit": "fe",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*648",
+   "target": "",
+   "gloss": "head",
+   "revesz_translit": "pu",
+   "sign_ids_from_pdf_glyphs": [
+    "A648"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-wa-pi",
+   "target": "fülHungarian (heat up, warm up <weather>); pölMansi (burn); puvZyrian (boil)",
+   "gloss": "heat",
+   "revesz_translit": "fe-wa-le",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB54",
+    "AB39"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja-pa-qa",
+   "target": "hegyHungarian (mountain); kuijuYenisei (mountain top); χojYurak (mountain top)",
+   "gloss": "high",
+   "revesz_translit": "ke-ɟ-de",
+   "sign_ids_from_pdf_glyphs": [
+    "AB57",
+    "AB03",
+    "AB16"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "na-ma",
+   "target": "-jenHungarian (IMP., 3rd person, sing.)",
+   "gloss": "IMP. mood",
+   "revesz_translit": "ji-nu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB06",
+    "AB80"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*363-si",
+   "target": "*-jemiHungarian (IMP., 3rd person, plural)",
+   "gloss": "IMP. mood",
+   "revesz_translit": "je-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "A363",
+    "AB41"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*363-*310",
+   "target": "-jenekHungarian (IMP., 3rd person, plural) >*jek",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "je-in",
+   "sign_ids_from_pdf_glyphs": [
+    "A363",
+    "A310"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "na-mi-na",
+   "target": "",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "ji-mi-ji",
+   "sign_ids_from_pdf_glyphs": [
+    "AB06",
+    "AB73",
+    "AB06"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*363",
+   "target": "j commonly varies with the verb root end as follows:",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "je",
+   "sign_ids_from_pdf_glyphs": [
+    "A363"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "pa-ja",
+   "target": "d + j > ɟ;   g + j > ɟ; n + j > ŋ; ŋ + j > ŋ;",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "ɟ-ke",
+   "sign_ids_from_pdf_glyphs": [
+    "AB03",
+    "AB57"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "pa-ku",
+   "target": "∫ + j > ∫ ∫; s + j > ss; z + j > zz; t + j > ∫ ∫ or ss;",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "ɟ-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB03",
+    "AB81"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "wa-si",
+   "target": "",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "wa-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB54",
+    "AB41"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "se-nu-ti",
+   "target": "",
+   "gloss": "IMP. mood (indefinite case)",
+   "revesz_translit": "s-e-na",
+   "sign_ids_from_pdf_glyphs": [
+    "AB09",
+    "AB55",
+    "AB37"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ma-na",
+   "target": "-niHungarian (INFINITIVE verb form)",
+   "gloss": "INF. form",
+   "revesz_translit": "-nu-ji",
+   "sign_ids_from_pdf_glyphs": [
+    "AB80",
+    "AB06"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "e",
+   "target": "-ølMansi (instrumental case); -val/velHungarian (instrumental-comitative case)",
+   "gloss": "INSTR. case",
+   "revesz_translit": "-al",
+   "sign_ids_from_pdf_glyphs": [
+    "AB38"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*344",
+   "target": "å̄ tėrMansi (ruler, god, king)",
+   "gloss": "king",
+   "revesz_translit": "ai",
+   "sign_ids_from_pdf_glyphs": [
+    "A344"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*344",
+   "target": "LOGOGRAM",
+   "gloss": "king",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "A344"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ki-ti-ne-ku",
+   "target": "Kitana",
+   "gloss": "Kitana",
+   "revesz_translit": "ki-ti-je-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB67",
+    "B37(LinB glyph)",
+    "AB24",
+    "AB81"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-ma",
+   "target": "fényHungarian (light)",
+   "gloss": "light",
+   "revesz_translit": "fe-nu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB80"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-re",
+   "target": "bæggjoSami (shine); päjuSami (white)",
+   "gloss": "light",
+   "revesz_translit": "fe-ne",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB27"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "qa-ki",
+   "target": "*täkkeProto-Ugric (look); tekintHungarian (look); täγenMansi (remember)",
+   "gloss": "look",
+   "revesz_translit": "te-ki",
+   "sign_ids_from_pdf_glyphs": [
+    "AB16",
+    "AB67"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "zu",
+   "target": "LOGOGRAM",
+   "gloss": "louse",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "AB79"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "u-ri-i",
+   "target": "perkZyrian (louse); pērkMansi (worm, insect); féregHungarian (worm, insect)",
+   "gloss": "louse",
+   "revesz_translit": "pa-ri-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB10",
+    "AB53",
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-ri",
+   "target": "szerelemHungarian (love); sirMansi (mood, condition, habit, gender); sirKhanty (clan)",
+   "gloss": "love",
+   "revesz_translit": "se-ri",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB53"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ti",
+   "target": "anyaHungarian (mother)",
+   "gloss": "mother",
+   "revesz_translit": "na",
+   "sign_ids_from_pdf_glyphs": [
+    "AB37"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ti-nu",
+   "target": "",
+   "gloss": "mother",
+   "revesz_translit": "na-e",
+   "sign_ids_from_pdf_glyphs": [
+    "AB37",
+    "AB55"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja-pa-qa",
+   "target": "cf. high",
+   "gloss": "mountain",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "AB57",
+    "AB03",
+    "AB16"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": null,
+   "target": "“star queen” cf. star + queen > KaskuHattic (Moon goddess); “star head”     cf. star + head > Moon",
+   "gloss": "Moon",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja",
+   "target": "-k/ak/ekHungarian (NOUN plural)",
+   "gloss": "NOUN plural",
+   "revesz_translit": "-ke",
+   "sign_ids_from_pdf_glyphs": [
+    "AB57"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ra",
+   "target": "",
+   "gloss": "NOUN plural",
+   "revesz_translit": "-xa",
+   "sign_ids_from_pdf_glyphs": [
+    "AB60"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te",
+   "target": "-sHungarian (NOUN forming suffix)",
+   "gloss": "NOUN former",
+   "revesz_translit": "-se",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "za-re",
+   "target": "jernėMansi (NOUN suffix equiv. to “as”); gyanántHungarian (equivalent to “as”)",
+   "gloss": "NOUNas",
+   "revesz_translit": "j(i)-ne",
+   "sign_ids_from_pdf_glyphs": [
+    "AB17",
+    "AB27"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*34",
+   "target": "ińMansi (now) cf. Zaicz [44] under ‘ez’; inKhanty (now); nytFinnish (now); nüüdEstonian (now); maHungarian (today)",
+   "gloss": "now",
+   "revesz_translit": "in",
+   "sign_ids_from_pdf_glyphs": [
+    "AB34"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*302",
+   "target": "LOGOGRAM",
+   "gloss": "oil",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "A302"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "na-ra",
+   "target": "eukkoFinnish (old woman); jükāMansi (woman)",
+   "gloss": "old",
+   "revesz_translit": "ji-xa",
+   "sign_ids_from_pdf_glyphs": [
+    "AB06",
+    "AB60"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-du",
+   "target": "ükHungarian (ancestor); kukaHattic (ancestor)",
+   "gloss": "old",
+   "revesz_translit": "ku-ANCESTOR",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB51"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*328",
+   "target": "LOGOGRAM",
+   "gloss": "olive",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "A328"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i",
+   "target": "kümKhanty (out, outside)",
+   "gloss": "out",
+   "revesz_translit": "ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-na",
+   "target": "künMansi (out, outside); kiHungarian (out, outside)",
+   "gloss": "out",
+   "revesz_translit": "ku-ji",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB06"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-di-da",
+   "target": "Phaistos",
+   "gloss": "Phaistos",
+   "revesz_translit": "fe-es-tu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB07",
+    "AB01"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "na",
+   "target": "-i/jiHungarian (possessive case plural suffix)",
+   "gloss": "POSS. plural",
+   "revesz_translit": "ji",
+   "sign_ids_from_pdf_glyphs": [
+    "AB06"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*34",
+   "target": "-en/on/önHungarian (“on” suffix)",
+   "gloss": "PREP. on",
+   "revesz_translit": "-in",
+   "sign_ids_from_pdf_glyphs": [
+    "AB34"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "si",
+   "target": "",
+   "gloss": "PREP. on",
+   "revesz_translit": "-ŋ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB41"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "mi",
+   "target": "-mHungarian (1st SG, acc/dat/poss. pronoun suffix)",
+   "gloss": "PRN",
+   "revesz_translit": "-mi",
+   "sign_ids_from_pdf_glyphs": [
+    "AB73"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja-sa-sa-ra-me",
+   "target": "katteHattic (king) + *iβkkePFU (old woman); kattahhaHattic (queen) <mother goddess>; *kattePFU (reach, invade) > χătKhanty (go elsewhere); hatHung. (reach, affect) > hatalomHungarian (power)",
+   "gloss": "queen",
+   "revesz_translit": "ke-ta-ta-xa-i",
+   "sign_ids_from_pdf_glyphs": [
+    "AB57",
+    "AB31",
+    "AB31",
+    "AB60",
+    "AB13"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-pi",
+   "target": "*käläPFU (rise, stand up); külKhanty (stand up); kälMansi (rise, land on shore); kelHungarian (rise); kerkibEstonian (rise <sun>)",
+   "gloss": "rise",
+   "revesz_translit": "ku-le",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB39"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*314-*122",
+   "target": "jušurVotyak (river); jäMansi (river); jóHungarian (river)",
+   "gloss": "river",
+   "revesz_translit": "ju-su",
+   "sign_ids_from_pdf_glyphs": [
+    "A314",
+    "AB122"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-pa",
+   "target": "pagemaEstonian (flee); futHungarian (run); vojlZyrian (run)",
+   "gloss": "run",
+   "revesz_translit": "fe-ɟ",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB03"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ta-sa",
+   "target": "látHungarian (see); litobizYenisei (watch); letampāYurak (protect)",
+   "gloss": "see",
+   "revesz_translit": "lu-ta",
+   "sign_ids_from_pdf_glyphs": [
+    "AB59",
+    "AB31"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": null,
+   "target": "cf. light",
+   "gloss": "shine",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-su-de",
+   "target": "sütHungarian (bake, shine <sun>) + jönHungarian (IMP) > süssön; šitiMansi (bake)",
+   "gloss": "shine-IMP 3rd SG",
+   "revesz_translit": "se-su-na",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB58",
+    "AB45"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*301-u",
+   "target": "*seppaPFU (clever)",
+   "gloss": "spirit",
+   "revesz_translit": "∫e-pa",
+   "sign_ids_from_pdf_glyphs": [
+    "A301",
+    "AB10"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "te-u",
+   "target": "ashaf Hattic (god); szépanyaHung. (ancestor mother); σπεοςGreek (cave) Pre-Greek (Beekes [4]); ασπαλαξGreek (mole) Pre-Greek (Beekes [4])",
+   "gloss": "spirit",
+   "revesz_translit": "se-pa",
+   "sign_ids_from_pdf_glyphs": [
+    "AB04",
+    "AB10"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*301-wa-ja",
+   "target": "cf. spirit + NOUN plural (with *f/p > w root change)",
+   "gloss": "spirits",
+   "revesz_translit": "∫e-wa-ke",
+   "sign_ids_from_pdf_glyphs": [
+    "A301",
+    "AB54",
+    "AB57"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-da-a",
+   "target": "cf. well + head",
+   "gloss": "spring",
+   "revesz_translit": null,
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB01",
+    "AB08"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja-di-ki",
+   "target": "kiškaSelkup (star); χusKhanty (star); kōńśMansi (star); húgyHungarian (star); kuškuHattic (moon god)",
+   "gloss": "star",
+   "revesz_translit": "ke-es-ki",
+   "sign_ids_from_pdf_glyphs": [
+    "AB57",
+    "AB07",
+    "AB67"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "pa3-e",
+   "target": "csillagHungarian (star)",
+   "gloss": "star",
+   "revesz_translit": "za-la",
+   "sign_ids_from_pdf_glyphs": [
+    "AB56",
+    "AB38"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*302-*344-i",
+   "target": "paikeEstonian (sun); fényHungarian (light); fehérHungarian (white)",
+   "gloss": "sunlight",
+   "revesz_translit": "pj-ai-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "A302",
+    "A344",
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "qa-mi-*47",
+   "target": "TamuzAkkadian (a vegetation god)",
+   "gloss": "Tamuz",
+   "revesz_translit": "te-mi-zi",
+   "sign_ids_from_pdf_glyphs": [
+    "AB16",
+    "AB73",
+    "AB47"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ti-ri",
+   "target": "*Tiri > Akrotiri",
+   "gloss": "Thera",
+   "revesz_translit": "ti-ri",
+   "sign_ids_from_pdf_glyphs": [
+    "B37(LinB glyph)",
+    "AB53"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "nu",
+   "target": "eHungarian (this); eťeMordvinian (this); etajeZyrian (this)",
+   "gloss": "this",
+   "revesz_translit": "e",
+   "sign_ids_from_pdf_glyphs": [
+    "AB55"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ni-ki-na",
+   "target": "-näMansi (locativus suffix)",
+   "gloss": "toward",
+   "revesz_translit": "ni-ki-ji",
+   "sign_ids_from_pdf_glyphs": [
+    "AB30",
+    "AB67",
+    "AB06"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ni-ja",
+   "target": "-nekHungarian (towards something); nekiHungarian (for him/her)",
+   "gloss": "toward",
+   "revesz_translit": "ni-ke",
+   "sign_ids_from_pdf_glyphs": [
+    "AB30",
+    "AB57"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a",
+   "target": "faHungarian (tree)",
+   "gloss": "tree",
+   "revesz_translit": "fe",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "u",
+   "target": "puuFinnish (tree)",
+   "gloss": "tree",
+   "revesz_translit": "pa",
+   "sign_ids_from_pdf_glyphs": [
+    "AB10"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-ja",
+   "target": "cf. tree + NOUN plural",
+   "gloss": "trees",
+   "revesz_translit": "fe-ke",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB57"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i",
+   "target": "-k/ikHungarian (3rd person, SING. of verbs ending with –ik)",
+   "gloss": "VERB suffix",
+   "revesz_translit": "-ku",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "za",
+   "target": "-jHungarian (3rd person, SING.)",
+   "gloss": "VERB suffix",
+   "revesz_translit": "-j",
+   "sign_ids_from_pdf_glyphs": [
+    "AB17"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ma-*648",
+   "target": "-nøMansi (2nd person, PLURAL)",
+   "gloss": "VERB suffix",
+   "revesz_translit": "- -pu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB80",
+    "A648"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ti",
+   "target": "-t/ttHungarian (VERB past tense suffix)",
+   "gloss": "VERB past",
+   "revesz_translit": "-ti",
+   "sign_ids_from_pdf_glyphs": [
+    "B37(LinB glyph)"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ti",
+   "target": "-nHungarian (arch. VERB past tense), e.g. teszen, lőn, vagyon",
+   "gloss": "VERB past",
+   "revesz_translit": "-na",
+   "sign_ids_from_pdf_glyphs": [
+    "AB37"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "di",
+   "target": "LOGOGRAM < esőHungarian (rain)",
+   "gloss": "water",
+   "revesz_translit": "es",
+   "sign_ids_from_pdf_glyphs": [
+    "AB07"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "wi-te",
+   "target": "vesiEstonian (water); vesiFinnish (water); vízHungarian (water); witMansi (water)",
+   "gloss": "water",
+   "revesz_translit": "wi-se",
+   "sign_ids_from_pdf_glyphs": [
+    "AB40",
+    "AB04"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "i-da",
+   "target": "kútHungarian (well); koloFinnish (hole)",
+   "gloss": "well",
+   "revesz_translit": "ku-tu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB28",
+    "AB01"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ja-su",
+   "target": "kissjaSami (willing); készHungarian (willing, ready)",
+   "gloss": "willing",
+   "revesz_translit": "ke-su",
+   "sign_ids_from_pdf_glyphs": [
+    "AB57",
+    "AB58"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "*648-ru-sa",
+   "target": "votKhanty (wind)",
+   "gloss": "wind",
+   "revesz_translit": "pu-u-ta",
+   "sign_ids_from_pdf_glyphs": [
+    "A648",
+    "AB26",
+    "AB31"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "a-da",
+   "target": "wōtMansi (wind)",
+   "gloss": "wind",
+   "revesz_translit": "fe-tu",
+   "sign_ids_from_pdf_glyphs": [
+    "AB08",
+    "AB01"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  },
+  {
+   "la": "ni-nu-ni",
+   "target": "nēnMansi (you, dual plural); naŋMansi (you, singular)",
+   "gloss": "you",
+   "revesz_translit": "ni-e-ni",
+   "sign_ids_from_pdf_glyphs": [
+    "AB30",
+    "AB55",
+    "AB30"
+   ],
+   "source_table": "Table 13, pp. 323-326"
+  }
+ ],
+ "notes": "sign_values from Table 12 (p. 320), transcribed by hand from pdftotext layout output, keyed by the GORILA number printed in each grid cell; most values DIFFER from Linear B (e.g. AB08 a->fe, AB31 sa->ta, AB60 ra->xa, AB13 me->i, AB06 na->ji). Grid uses only vowels a,e,i,u (no o) and consonant classes (k/g/x, p/f/w/v, r/l, s/ʃ/z, t/d); value letters chosen as in Revesz's own transliterations in Table 13. Lexicon from Table 13: 'la' is the standard Linear-B-value transliteration computed from the Unicode Linear A code points in the PDF text (so e.g. a-sa-sa-ra-me 'chief queen' = Revesz fe-ta-ta-xa-i); 'revesz_translit' is Revesz's own reading. Known source inconsistencies: AB37 glyph is read 'na' in the dictionary while 'ti' is written with the Linear B B037 glyph; the 'pj' sign is labelled 344 but encoded as A302 (also the OIL logogram); AB58 read su and sa. Row-meaning continuation lines were re-attached by hand (IMP. mood (indefinite case), ancestor (father)). Translations of 28 inscriptions (Figs. 3-7) not extracted. Not obtained: Revesz's later papers (e.g. 2016 Cretan Script Family tree, 2017 'Minoan and Finno-Ugric regular sound changes'); core.ac.uk copies are behind a bot challenge."
+}

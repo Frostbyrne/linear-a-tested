@@ -1,0 +1,50 @@
+{
+ "claim": "Miscellaneous earlier readings (Woudhuizen 2016 Luwian/Semitic; Peruzzi 1958; Steiner 1992 Keftiu spell) as cited by kaphtor",
+ "citation": "secondary: plasma-ai/kaphtor lexicon.json first_proposed_by",
+ "url": "https://github.com/plasma-ai/kaphtor",
+ "language": "various",
+ "sign_values": {},
+ "lexicon": [
+  {
+   "la": "sa-ru",
+   "target": "śaʿru",
+   "gloss": "barley (a grain kind in grain lists)",
+   "sections": [
+    "p. 226"
+   ],
+   "kaphtor_tier": "CANDIDATE",
+   "citation": "Fred C. Woudhuizen (2016). Documents in Minoan, Luwian, Semitic, and Pelasgian"
+  },
+  {
+   "la": "ru-zu-na",
+   "target": "rāzin(a)",
+   "gloss": "dignitary, prince (title of a recipient)",
+   "sections": [
+    "pp. 223–224"
+   ],
+   "kaphtor_tier": "SPECULATIVE",
+   "citation": "Fred C. Woudhuizen (2016). Documents in Minoan, Luwian, Semitic, and Pelasgian"
+  },
+  {
+   "la": "p3-wr",
+   "target": "pꜣ wr",
+   "gloss": "the Great One (Egyptian pꜣ wr, epithet of the god r-p-y)",
+   "sections": [
+    "p. 198"
+   ],
+   "kaphtor_tier": "PROBABLE",
+   "citation": "Richard C. Steiner (1992). Northwest Semitic Incantations in an Egyptian Medical Papyrus of the Fourteenth Century B.C.E."
+  },
+  {
+   "la": "sa+mu+ku",
+   "target": "ṣammūqu",
+   "gloss": "raisins (a commodity ligature spelling the word)",
+   "sections": [
+    "p. 13"
+   ],
+   "kaphtor_tier": "CANDIDATE",
+   "citation": "Emilio Peruzzi (1958). Note minoiche"
+  }
+ ],
+ "notes": "SECONDARY; originals not accessed. P3-WR is from the London Medical Papyrus Keftiu spell, not Linear A."
+}

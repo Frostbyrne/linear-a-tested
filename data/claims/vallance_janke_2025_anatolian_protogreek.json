@@ -1,0 +1,725 @@
+{
+  "claim": "The Minoan Linear A libation invocations (PK Za 4-PK Za 18 and others, with PK Za 11 as template) are written in 'Anatolian proto-Greek', a basilect adstrate of cuneiform Hittite (acrolect) and Luwian (mesolect): partly Hittite/Luwian loans (e.g. piteri, kitu, sirute, (j)asasara), partly proto-Greek vocabulary (e.g. aDikitete, Ida, unarukanati, ipinamina(te)), described as the earliest Greek dialect on record. Linear A *301 is a syllabogram, read 'no'.",
+  "citation": "Richard Vallance Janke, with Francesco Perono Cacciafoco and Brian McVeigh (editorial consultants), \"Are the Minoan Linear A PK Za 4-PK Za 18 libation invocations in Anatolian proto-Greek?\", monograph, Konoso Press, Ottawa, 2025. ISBN 978-0-9868289-3-5.",
+  "url": "https://scholar.xjtlu.edu.cn/ws/portalfiles/portal/61668201/AretheMinoanLinearAPKZa418libationinvocationsinAnatolianproto-Greek.pdf",
+  "language": "Anatolian proto-Greek (with Hittite/Luwian loans)",
+  "sign_values": {
+    "*301": "no"
+  },
+  "lexicon": [
+    {
+      "la": "a-ta-i-*301-wa-e",
+      "la_as_written": "Atai*301wae (= Atainowae)",
+      "target": "GR Athainowaie = Athainogaie (Greek-font text romanized; w = digamma) | with *301 = we: Ataiwewae = GR Athaiwewaie",
+      "gloss": "to Athena (dat. sing.) | (with *301 = we) to Athena Gaia",
+      "inscriptions": ["PK Za 11"],
+      "page": 53,
+      "other_pages": [27, 51, 68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "a-ta-i-*301-wa-ja",
+      "la_as_written": "Atai*301waja (= Atainowaja)",
+      "target": "GR Athainowaia = Athainogaia (Greek-font text romanized; w = digamma)",
+      "gloss": "Athena (vocative) | from Athena (genitive) | (of, from) Athena",
+      "inscriptions": ["IO Za 2", "IO Za 3", "IO Za 7", "KN Ze 44", "KO Za 1", "PK Za 12", "SY Za 1", "SY Za 2", "SY Za 3", "SY Za 4", "SY Za 8", "SY Za 11", "TL Za 1"],
+      "page": 53,
+      "other_pages": [8, 27, 51, 67],
+      "author_confidence": "+"
+    },
+    {
+      "la": "a-ta-i-*301-de-ka",
+      "la_as_written": "Atai*301deka (= Atainodeka)",
+      "target": "GR Athaindexia (Greek-font text romanized)",
+      "gloss": "just Athena (vocative)",
+      "inscriptions": [],
+      "page": 53,
+      "other_pages": [68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "wa-a-na-ti-*301-wa-ja",
+      "la_as_written": "(wa)anati*301waja = (wa)natinowaja; also '… Anati*301waja …', restored (ta)natinowaja",
+      "target": "LU wanatti",
+      "gloss": "to the queen",
+      "inscriptions": ["IO Za 8"],
+      "page": 52,
+      "other_pages": [51, 67],
+      "notes": "Initial (wa) is the author's restoration. In the grammar synopsis (p. 67) it is listed as genitive singular with gloss 'fill' (placeholder)."
+    },
+    {
+      "la": "a-di-ki-te-te",
+      "la_as_written": "aDikitete / aDiketete / ADikitete / Adikitete; aDikete(te) in Table 1",
+      "target": "GR aDikitete (Greek-font text romanized; 'primordial ablative'); cf. LU anta = GR anta 'into, towards'; cf. GR anothen; LB Dikatade = GR Diktande; LB Dikatajo = GR Diktaiou; MM hieroglyphic Dikatare",
+      "gloss": "from Mount Dikte (primordial ablative / allative)",
+      "inscriptions": ["PK Za 11", "PK Za 12"],
+      "page": 53,
+      "other_pages": [8, 11, 27, 68, 70],
+      "author_confidence": "!",
+      "notes": "Also in the author's conjectural restoration of SY Za 3."
+    },
+    {
+      "la": "ja-di-ki-te-te",
+      "la_as_written": "jadikitete",
+      "target": "GR iaDikitete (Greek-font text romanized)",
+      "gloss": "on Mount Dikte (loc. sing.)",
+      "inscriptions": ["PK Za 8", "PK Za 15"],
+      "page": 68,
+      "other_pages": [9]
+    },
+    {
+      "la": "ja-di-ki-te-te-du-pu2-re",
+      "la_as_written": "jadikitetedupu2re / jadikitete.dupu2re / jaDikitete.dupu2re",
+      "target": "GR iaDikitete laborinthei (Greek-font text romanized)",
+      "gloss": "in the labyrinth (loc. sing.) on Mount Dikte (loc. sing., orthographic variant)",
+      "inscriptions": ["PK Za 8", "PK Za 15"],
+      "page": 58,
+      "other_pages": [9, 45, 51],
+      "author_confidence": "+"
+    },
+    {
+      "la": "di-ki-te-te-du-pu2-re",
+      "la_as_written": "Dikitetedupu2re",
+      "target": "GR Dikitetelaborinthei (Greek-font text romanized); cf. LB Dapuritijo (gen. sing.) = GR daphurinthoio",
+      "gloss": "in the labyrinth on Mount Dikte (loc. sing.)",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [68],
+      "author_confidence": "!"
+    },
+    {
+      "la": "du-pu2-re",
+      "la_as_written": "dupu2re (also printed dupu3re on pp. 57, 68)",
+      "target": "LB dapu2rito = GR laburinthos (p. 46) / laborinthos (p. 57) (Greek-font text romanized)",
+      "gloss": "in the labyrinth (loc. sing.) | labyrinth",
+      "inscriptions": ["KO Za 1", "PK Za 8", "PK Za 15"],
+      "page": 46,
+      "other_pages": [9, 57, 68],
+      "author_confidence": "!"
+    },
+    {
+      "la": "i-da",
+      "la_as_written": "Ida, (I)da; 'Ida+/Idi + variants' in Table 1",
+      "target": "GR Ida (proto-Greek, Doric) / Idē (Greek-font text romanized); Thracian Ida",
+      "gloss": "Mount Ida, i.e. 'Mount Forest' (oronym)",
+      "inscriptions": ["CR Zg 4", "IO Za 2", "IO Za 11", "IO Za 14", "PH 6", "KO Za 1", "PK Za 9", "PK Za 11", "PK Za 17", "PK Za 18", "SY Za 1", "Za 21", "ZA 24"],
+      "page": 54,
+      "other_pages": [8, 29, 42, 67],
+      "author_confidence": "!",
+      "notes": "Inscription list is the author's Table 1 count for Ida+/Idi+ and variants; 'Za 21' is given without site prefix."
+    },
+    {
+      "la": "i-da-a",
+      "la_as_written": "Idaa",
+      "target": "GR Idaa (Greek-font text romanized); cf. LB Idaijo",
+      "gloss": "Mount Ida, i.e. Mount Forest",
+      "inscriptions": ["KO Za 1"],
+      "page": 54,
+      "other_pages": [45, 67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "i-di",
+      "la_as_written": "Idi… (truncated)",
+      "target": "GR Idē (Greek-font text romanized)",
+      "gloss": "forested mountain, i.e. Mount Forest",
+      "inscriptions": [],
+      "page": 54,
+      "author_confidence": "+"
+    },
+    {
+      "la": "i-da-mi",
+      "la_as_written": "Idami",
+      "target": "GR Idami (Greek-font text romanized)",
+      "gloss": "probably 'my Mount Ida' | to my (goddess) of Ida (dat. sing.)",
+      "inscriptions": ["SY Za 1"],
+      "page": 54,
+      "other_pages": [51, 67],
+      "author_confidence": "+?"
+    },
+    {
+      "la": "i-da-ma-te-re",
+      "la_as_written": "Idamate(re); Idamatere",
+      "target": "GR Idamatere (Greek-font text romanized); cf. Idaia mater",
+      "gloss": "to the mother goddess of Mount Ida (dat. sing.)",
+      "inscriptions": ["AR Zf 1", "AR Zf 2"],
+      "page": 54,
+      "other_pages": [9, 29, 67],
+      "author_confidence": "!",
+      "notes": "Author also cites Idamate on KY Za 2 (p. 29) and Ida(mate/matere?) on PK Za 17, Ida(mi/mete/matere) on IO Za 2 (p. 45, restorations). Final -re is bracketed by the author."
+    },
+    {
+      "la": "ma-te-re",
+      "la_as_written": "matere (in Idamatere)",
+      "target": "GR matere (Greek-font text romanized)",
+      "gloss": "to the mother goddess",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "ma-te",
+      "la_as_written": "mate",
+      "target": "GR mater (proto-Greek, Doric) / mētēr (Greek-font text romanized)",
+      "gloss": "mother",
+      "inscriptions": ["AR Zf 1", "AR Zf 2"],
+      "page": 42,
+      "other_pages": [43]
+    },
+    {
+      "la": "i-da-pa3-i-sa-ri",
+      "la_as_written": "Idapa3isari (agglutinative)",
+      "target": "GR Idapai isari (Greek-font text romanized)",
+      "gloss": "at the river by Mount Ida (loc. sing. x 2)",
+      "inscriptions": [],
+      "page": 54,
+      "other_pages": [68],
+      "author_confidence": "+",
+      "notes": "Split in the grammar synopsis (p. 68) as Idapa3 'by Mount Ida' + isari 'at the river' (see next two entries)."
+    },
+    {
+      "la": "i-da-pa3",
+      "la_as_written": "Idapa3",
+      "target": "GR Idapai (Greek-font text romanized)",
+      "gloss": "by Mount Ida",
+      "inscriptions": [],
+      "page": 68
+    },
+    {
+      "la": "i-sa-ri",
+      "la_as_written": "isari",
+      "target": "GR isari (Greek-font text romanized)",
+      "gloss": "at the river",
+      "inscriptions": [],
+      "page": 68
+    },
+    {
+      "la": "pi-te-ri",
+      "la_as_written": "piteri",
+      "target": "HI LÚpatili (called 'Luwian LÚpatili' on p. 2 and in the appendix); cf. GR pisteuō, pistis, pistotēs, pistoō (Greek-font text romanized)",
+      "gloss": "a kind of priest; priest",
+      "inscriptions": ["PK Za 11"],
+      "page": 54,
+      "other_pages": [2, 8, 11, 30, 62, 67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "ki-tu",
+      "la_as_written": "kitu",
+      "target": "HI LÚkīta; cf. LB ikeu = GR ikeus, classical GR hiketēs 'supplicant' (Greek-font text romanized)",
+      "gloss": "a kind of priest; priest | supplicant (pp. 62-63)",
+      "inscriptions": ["IO Za 2"],
+      "page": 54,
+      "other_pages": [2, 8, 11, 62, 63, 67],
+      "author_confidence": "!",
+      "notes": "Author's IO Za 2 transcription shows 'jadikitu' (p. 45); he does not segment it explicitly."
+    },
+    {
+      "la": "ja-di-ti-ku",
+      "la_as_written": "Jaditiku",
+      "target": "",
+      "gloss": "appears to be a variant of Mount Dikte (by no means certain)",
+      "inscriptions": [],
+      "page": 59,
+      "author_confidence": "?#",
+      "notes": "Spelled 'Jaditiku' in the glossary; the IO Za 2 transcription on p. 45 has 'jadikitu'. Recorded as printed."
+    },
+    {
+      "la": "a-ko-a-ne",
+      "la_as_written": "akoane / Akoane; a(ko)ane on PK Za 12",
+      "target": "LB ako = GR agos 'holy place, grove, valley'; GR hagios 'holy, sacred, venerable', hagnos 'pure, chaste; holy, sacred; purifying', hagnotēs 'purity', hagneusi 'they purify' (Greek-font text romanized); possibly HI arkuwar/rkur 'prayer', HI arkuwai 'to pray' (author: 'somewhat dubious')",
+      "gloss": "in a/the sacred grove/precinct (loc. sing.) | in Archanes (loc. sing.) | prayer (p. 70)",
+      "inscriptions": ["PK Za 11", "PK Za 12"],
+      "page": 55,
+      "other_pages": [8, 11, 30, 41, 68, 70],
+      "author_confidence": "+",
+      "notes": "Also in the author's conjectural restoration of SY Za 3."
+    },
+    {
+      "la": "a-sa-sa-ra",
+      "la_as_written": "Asasara, Asasara+",
+      "target": "HI hassusara 'queen'; HI ishassara 'lady'; LU išarwiliya 'favourable'; LU šiwanna 'deity, goddess'; Laconian Asana; cf. HI asiya 'to love', LU asi 'to love'",
+      "gloss": "the goddess Asasara (theonym; 'queen goddess')",
+      "inscriptions": ["PK Za 4", "PK Za 12", "PR Za 1"],
+      "page": 56,
+      "other_pages": [3, 5, 8, 31],
+      "author_confidence": "!",
+      "notes": "Inscription list from Table 1 ('Asasa… PK Za 4, … rame … PK Za 12, PR Za 1 + fragments')."
+    },
+    {
+      "la": "a-sa-sa-ra-me",
+      "la_as_written": "Asasara(me), Asasarame; (Asasa)rame on PK Za 12",
+      "target": "GR Asasara(me) (Greek-font text romanized); HI hassusara 'queen', HI ishassara 'lady'",
+      "gloss": "(to the) goddess Asasara",
+      "inscriptions": ["PK Za 11", "PK Za 12"],
+      "page": 56,
+      "other_pages": [31, 67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "a-sa-sa-ra-me-ne",
+      "la_as_written": "Asasara(mene)",
+      "target": "",
+      "gloss": "to my Asasara",
+      "inscriptions": ["PK Za 4"],
+      "page": 60
+    },
+    {
+      "la": "ja-sa-sa-ra",
+      "la_as_written": "jasasara; Jasasa(ra)+",
+      "target": "HI hassusara 'queen'; HI ishassara 'lady'",
+      "gloss": "queen; lady (nom. sing.)",
+      "inscriptions": ["IO Za 2", "IO Za 6", "IO Za 12", "IO Za 16", "KN Za 6", "KN Zc 7", "KN Za 10", "PK Za 14", "PK Za 27", "PL Zf 1", "PS Za 2", "SY Za 11", "TL Za 1"],
+      "page": 67,
+      "other_pages": [8, 9],
+      "notes": "Inscription list is the author's Table 1 count for Jasasa(ra)+ (all jasasa- forms)."
+    },
+    {
+      "la": "ja-sa-sa-ra-me",
+      "la_as_written": "jasasarame",
+      "target": "HI hassusara 'queen'; HI ishassara 'lady'",
+      "gloss": "to my queen (dat. sing. invocation)",
+      "inscriptions": ["PS Za 2"],
+      "page": 56,
+      "other_pages": [50, 51, 67],
+      "author_confidence": "!",
+      "notes": "Also restored by the author on SY Za 1 (ja(sasarame))."
+    },
+    {
+      "la": "ja-sa-sa-ra-ma-na",
+      "la_as_written": "jasasaramana",
+      "target": "HI hassusara 'queen'",
+      "gloss": "the queen (alternate orthography)",
+      "inscriptions": ["KN Za 10"],
+      "page": 14,
+      "author_confidence": "+"
+    },
+    {
+      "la": "ja-sa-sa-ra-me-na",
+      "la_as_written": "jasasaramena",
+      "target": "jasasara (HI hassusara 'queen', HI ishassara 'lady') + GR mena 'being' (active participle) (Greek-font text romanized)",
+      "gloss": "being the queen",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [68],
+      "author_confidence": "+?#"
+    },
+    {
+      "la": "ja-sa-ra-a-na-ne",
+      "la_as_written": "jasaraanane",
+      "target": "HI hassusara 'queen'; HI ishassara 'lady'",
+      "gloss": "variant of jasasara (queen/lady); syntax doubtful",
+      "inscriptions": [],
+      "page": 58,
+      "author_confidence": "+?#"
+    },
+    {
+      "la": "ja-sa-ja",
+      "la_as_written": "jasaja",
+      "target": "HI hassusara 'queen'; HI ishassara 'lady'",
+      "gloss": "abbreviation for jasasara? (queen/lady); cannot be definitively confirmed",
+      "inscriptions": [],
+      "page": 58,
+      "author_confidence": "?#"
+    },
+    {
+      "la": "tu-me-i.ja-sa-sa-ri",
+      "la_as_written": "tumei.jasasa(ri); tumei. jasasa(sari) on p. 60",
+      "target": "GR thūmei + 'HI' jasasa(ri)",
+      "gloss": "through a sacrifice/offering (instr. sing.) to the queen (dat. sing.) | in an offering to the queen",
+      "inscriptions": ["PK Za 14"],
+      "page": 58,
+      "other_pages": [60],
+      "author_confidence": "+"
+    },
+    {
+      "la": "tu-me-i",
+      "la_as_written": "tumei",
+      "target": "GR thūmei",
+      "gloss": "through a sacrifice/offering (instr. sing.)",
+      "inscriptions": ["PK Za 14"],
+      "page": 68,
+      "other_pages": [58, 60]
+    },
+    {
+      "la": "u-na-ru-ka-na-ti",
+      "la_as_written": "unarukanati (also misprinted unarkanati, p. 33)",
+      "target": "GR onaronkanati = onaron + kanati (Greek-font text romanized); alternatively onaron + ganatin 'to shine' or + gananti 'shining' (neut. participle)",
+      "gloss": "with resplendence, in a dream / in a vision | in a resplendent dream (instr. sing.) | in a shining dream",
+      "inscriptions": ["PK Za 11"],
+      "page": 32,
+      "other_pages": [33, 38, 56, 68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "u-na-ru-ka-na-si",
+      "la_as_written": "unarukanasi; 'unarukanasi/ti+' in Table 1; unakanasi (KO Za 1), unakana.si (IO Za 2), (unaru)kana..si (PK Za 10)",
+      "target": "GR onaron + ganasin 'they shine' (Greek-font text romanized); GR onarokanasi",
+      "gloss": "they (the gods) shine/are resplendent in a dream/vision | in resplendent dreams (instr. pl.)",
+      "inscriptions": ["AP Za 2", "IO Za 2", "IO Za 9", "IO Za 16", "KO Za 1", "PK Za 8", "PK Za 11", "PK Za 12", "PK Za 20", "PK Za 27", "TL Za 1"],
+      "page": 33,
+      "other_pages": [8, 13, 38, 56, 60, 68],
+      "author_confidence": "+",
+      "notes": "Inscription list is Table 1 count for unarukanasi/ti+ (both -si and -ti forms combined)."
+    },
+    {
+      "la": "u-na-ru-ka-na-ja-si",
+      "la_as_written": "unaruka(na)jasi",
+      "target": "GR onarokanaiasi (Greek-font text romanized)",
+      "gloss": "in resplendent dreams (instr. pl.)",
+      "inscriptions": ["PK Za 12"],
+      "page": 56,
+      "other_pages": [60, 68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "i-pi-na-mi-na-te",
+      "la_as_written": "ipinamina(te); ipinaminate; ipinamina",
+      "target": "GR ēpinaminasthe 'you have drunk' (proto-Greek medio-passive/middle aorist) | GR ipi(epi)naminasthe / epinaminasthe 'you consume to the brim / distribute among' (middle present); cf. GR pinō 'I drink'; ipinamina = GR ēpinamina (Greek-font text romanized)",
+      "gloss": "you have drunk (2nd pers. pl.) | you consume to the brim / you have distributed among, you have consumed (2nd pers. pl.) | (ipinamina) I have drunk",
+      "inscriptions": ["AP Za 2", "IO Za 2", "IO Za 15", "KO Za 1", "PK Za 8", "PK Za 10", "PK Za 11", "SY Za 11", "TL Za 1", "VRY Za 1"],
+      "page": 56,
+      "other_pages": [8, 11, 16, 17, 39, 69, 70],
+      "author_confidence": "+",
+      "notes": "Final -te is the author's restoration (attested forms are right-truncated ipinama/ipinamina...). Inscription list is Table 1 count for ipinama/ipinamina.... The author also gives a fully conjectural paradigm (pp. 17): ipinaminamei, ipinamw, ipinato, ipinamimeta, ipinaminate, ipinaminanato, not separately listed here."
+    },
+    {
+      "la": "i-pi-na-ma",
+      "la_as_written": "ipinama",
+      "target": "",
+      "gloss": "I have drunk to the hilt",
+      "inscriptions": ["VRY Za 1", "KO Za 1", "IO Za 2"],
+      "page": 60,
+      "other_pages": [8, 45]
+    },
+    {
+      "la": "si-ru-te",
+      "la_as_written": "sirute; siru(te); si(rute)",
+      "target": "LU sarlatt(a) (neuter sing.) 'praise offering'; cf. LU šrlateš 'praise offerings' (common plural) | LU šarlātta 'exaltation, worship' (feminine); cf. HI sarninkuēš 'prayers' | HI sitriea 'seal'",
+      "gloss": "with a praise offering / by means of a praise offering (instr. sing.) | with/in exaltation/worship/prayers (instr. sing.) | with a seal (instr. sing.)",
+      "inscriptions": ["IO Za 2", "IO Za 14", "IO Za 15", "KO Za 1", "PK Za 10", "PK Za 11", "SY Za 3", "TL Za 1"],
+      "page": 56,
+      "other_pages": [2, 8, 12, 13, 14, 16, 40, 50, 62, 63, 68, 70],
+      "author_confidence": "+",
+      "notes": "Inscription list is Table 1 count for siru(te) & si(rute); author also reads sirute on VRY Za 1 (p. 60) and siru(te) on PK Za 12 (p. 60). Additional cf. given: HI sarlai 'to raise', HI ser 'up', HI sihill(iy)as watar 'pure water', HI siu 'god', HI sara 'portion'."
+    },
+    {
+      "la": "si-ru",
+      "la_as_written": "siru (unattested)",
+      "target": "LU sarlatt(a)",
+      "gloss": "praise offering (unattested neuter noun underlying sirute)",
+      "inscriptions": [],
+      "page": 12
+    },
+    {
+      "la": "ta-na-ra-te",
+      "la_as_written": "tanarate; written 'tanara.teutinu.si(rute)' for IO Za 2 line 2; 'tanara' in Table 1",
+      "target": "(a) HI tarna 'to forgive'; (b) HI Étarnu(zan) 'house of ablutions'; (c) LU tan (neuter) 'a type of ritual'; (d) LU dānit 'cult object'; (e) GR tanarate 'you stretch out' from tanō/teinō (Greek-font text romanized); (f) from GR naos 'temple'",
+      "gloss": "(a) to forgive | (b) house of ablutions | (c) a type of ritual | (d) cult object | (e) you bow down / you stretch out (2nd pers. pl.) | (f) in the temple (loc. sing.) | (g) (in) the place of worship, in a rite",
+      "inscriptions": ["IO Za 2"],
+      "page": 15,
+      "other_pages": [13, 16, 68, 69],
+      "author_confidence": "#"
+    },
+    {
+      "la": "ta-na-ra-ti",
+      "la_as_written": "tanarati",
+      "target": "GR tanarati (Greek-font text romanized)",
+      "gloss": "by means of/with a ritual (instr. sing.) | with a cult object (instr. sing.)",
+      "inscriptions": [],
+      "page": 57,
+      "other_pages": [68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "ta-na-su-te",
+      "la_as_written": "tanasute",
+      "target": "GR tanasute (Greek-font text romanized); LU tan 'a type of ritual'; LU dānit 'cult object'",
+      "gloss": "by means of/with a ritual (instr. sing.) | with a cult object (instr. sing.)",
+      "inscriptions": [],
+      "page": 57,
+      "other_pages": [68],
+      "author_confidence": "+?#"
+    },
+    {
+      "la": "ta-na-i-*301-u-ti-nu",
+      "la_as_written": "tanai*301utinu = tanainotinu / tanainoutinu = tanaino + tinu (agglutinative)",
+      "target": "GR [garbled Greek in PDF text: 'tanainoutònw']",
+      "gloss": "I bow down from the ritual | I bow down from the cult object (noun gen. sing. + verb 1st pers. sing.)",
+      "inscriptions": ["IO Za 6"],
+      "page": 57,
+      "other_pages": [51, 67],
+      "author_confidence": "+?#"
+    },
+    {
+      "la": "ta-na-i-*301-ti",
+      "la_as_written": "tanai*301ti = tanainoti (also 'taninoti') | tanaiweti; 'taniweti' on p. 50",
+      "target": "GR tanainoti (Greek-font text romanized)",
+      "gloss": "by means of/with a ritual | with a cult object | (taniweti) with a cult object built",
+      "inscriptions": ["PS Za 2"],
+      "page": 68,
+      "other_pages": [50, 51]
+    },
+    {
+      "la": "u-ti-nu",
+      "la_as_written": "utinu; teutinu (IO Za 2)",
+      "target": "GR eu + tanō/teinō (Greek-font text romanized) | LU utar/utn 'spell' (CLL)",
+      "gloss": "I stretch out/bow down well/gracefully | spell",
+      "inscriptions": ["IO Za 2", "IO Za 6"],
+      "page": 16,
+      "other_pages": [9, 13, 67, 69],
+      "author_confidence": "+#",
+      "notes": "Table 1: 'teutinu (IO Za 2), utinu (IO Za 6), (utinu) (restored) Sy Za 3'. Author does not gloss the te- of teutinu separately."
+    },
+    {
+      "la": "da-wa-si",
+      "la_as_written": "dawa(si)",
+      "target": "HI tawal (neuter) 'a drink'",
+      "gloss": "with drinks (instr. pl.)",
+      "inscriptions": ["KN Za 10"],
+      "page": 14,
+      "other_pages": [15],
+      "author_confidence": "+"
+    },
+    {
+      "la": "du-wa-to",
+      "la_as_written": "duwato",
+      "target": "HI tawal (neuter) 'a drink'",
+      "gloss": "a drink (nom. sing.)",
+      "inscriptions": ["KN Za 10"],
+      "page": 14,
+      "other_pages": [15],
+      "author_confidence": "+"
+    },
+    {
+      "la": "du-wa-jo",
+      "la_as_written": "(duwajo?)",
+      "target": "HI tawal (neuter) 'a drink'",
+      "gloss": "from a drink (gen. sing.)",
+      "inscriptions": ["KN Za 10"],
+      "page": 15,
+      "author_confidence": "+",
+      "notes": "Reading queried by the author."
+    },
+    {
+      "la": "i-ja",
+      "la_as_written": "i(ja), ija",
+      "target": "HI iya",
+      "gloss": "to celebrate with a feast / to heal with a ritual",
+      "inscriptions": ["KN Za 10"],
+      "page": 14,
+      "other_pages": [15],
+      "author_confidence": "+"
+    },
+    {
+      "la": "i-na-ja-pa-qa",
+      "la_as_written": "inajapaqa / Inajapaqa; (ina)japaqa on PK Za 12",
+      "target": "cf. LB Inanija (eponym), LB Inija qe 'and Inaia' | GR hina + ia + paga (Minoan, Doric) / pēgē (Greek-font text romanized)",
+      "gloss": "and Inaia (priestess' name?) | there/where one spring (is)... (right-truncated); author prefers the second reading",
+      "inscriptions": ["PK Za 11", "PK Za 12"],
+      "page": 58,
+      "other_pages": [40, 59],
+      "author_confidence": "?#"
+    },
+    {
+      "la": "i-na",
+      "la_as_written": "ina",
+      "target": "GR hina (Greek-font text romanized)",
+      "gloss": "there/where/to what place (adverb)",
+      "inscriptions": [],
+      "page": 69,
+      "other_pages": [40, 59]
+    },
+    {
+      "la": "pa-qa",
+      "la_as_written": "paqa",
+      "target": "GR paga (Minoan, Doric) / pēgē (Greek-font text romanized)",
+      "gloss": "spring (of water)",
+      "inscriptions": [],
+      "page": 67,
+      "other_pages": [40, 59]
+    },
+    {
+      "la": "a-ja",
+      "la_as_written": "aja, (aja)",
+      "target": "GR aia gaia (Greek-font text romanized)",
+      "gloss": "land (isolate; liable to doubt)",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [67],
+      "author_confidence": "+?#"
+    },
+    {
+      "la": "a-ta-na-te",
+      "la_as_written": "Atana(te)",
+      "target": "GR Atanate (Greek-font text romanized)",
+      "gloss": "to, for Atana (Athena) (dat. sing.)",
+      "inscriptions": ["Za 9", "Za 10"],
+      "page": 57,
+      "other_pages": [67],
+      "author_confidence": "!",
+      "notes": "Inscriptions given only as '(Za 9, Za 10)' without site prefix."
+    },
+    {
+      "la": "da-ma-te",
+      "la_as_written": "Damate",
+      "target": "LB Damate = Demeter; GR Damatēr (Greek-font text romanized)",
+      "gloss": "Demeter (goddess)",
+      "inscriptions": [],
+      "page": 57,
+      "other_pages": [67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "se-ka-na-si",
+      "la_as_written": "sekanasi",
+      "target": "GR skēnēsi (Greek-font text romanized)",
+      "gloss": "in the temples (loc. pl. / instr. pl.)",
+      "inscriptions": ["SY Za 3"],
+      "page": 58,
+      "other_pages": [51, 68],
+      "author_confidence": "!"
+    },
+    {
+      "la": "se-to-i-ja",
+      "la_as_written": "Setoija",
+      "target": "LB Setoija = GR Sētoia (Greek-font text romanized)",
+      "gloss": "Setoija (toponym)",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "tu-ru-sa",
+      "la_as_written": "Turusa",
+      "target": "LB Tylissos = GR Tulissos (Greek-font text romanized)",
+      "gloss": "Tylissos (toponym)",
+      "inscriptions": ["KO Za 1"],
+      "page": 58,
+      "other_pages": [45, 67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "to-sa.pu2-re-ja",
+      "la_as_written": "tosa.pu2reja",
+      "target": "GR tosa puraia (Greek-font text romanized); HI, LU puri 'tray'",
+      "gloss": "so many trays | from so many trays",
+      "inscriptions": ["PK Za 16"],
+      "page": 58,
+      "other_pages": [49, 67, 68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "pu2-re-ja",
+      "la_as_written": "pu2reja",
+      "target": "HI, LU puri 'tray'",
+      "gloss": "trays (n. pl.)",
+      "inscriptions": ["PK Za 16"],
+      "page": 67,
+      "other_pages": [49, 58]
+    },
+    {
+      "la": "to-sa",
+      "la_as_written": "tosa",
+      "target": "cf. LB toso 'so much'",
+      "gloss": "so many (attributive, n. pl.)",
+      "inscriptions": ["PK Za 16"],
+      "page": 68
+    },
+    {
+      "la": "wa-sa-to",
+      "la_as_written": "wasato",
+      "target": "GR wastu (digamma) ; cf. LB wato = GR watos (Greek-font text romanized)",
+      "gloss": "town",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [12, 67],
+      "author_confidence": "!"
+    },
+    {
+      "la": "o-su-qa-re",
+      "la_as_written": "osuqare",
+      "target": "GR hosios barei (Greek-font text romanized)",
+      "gloss": "sanctioned by divine law with power (instr. sing.)",
+      "inscriptions": ["KN As 1516", "SY Za 11", "TL Za 1"],
+      "page": 58,
+      "other_pages": [9, 52, 68],
+      "author_confidence": "+"
+    },
+    {
+      "la": "te-ja-re",
+      "la_as_written": "tejare",
+      "target": "LU teshare",
+      "gloss": "in a dream (instr. sing.)",
+      "inscriptions": [],
+      "page": 58,
+      "other_pages": [68],
+      "author_confidence": "+?#"
+    },
+    {
+      "la": "pa3-ni-wi",
+      "la_as_written": "pa3niwi, (pa3niwi)",
+      "target": "HI parnuwai",
+      "gloss": "to extend (isolate; cannot be confirmed)",
+      "inscriptions": ["SY Za 4"],
+      "page": 59,
+      "other_pages": [51, 69],
+      "author_confidence": "?#"
+    },
+    {
+      "la": "a-ja-me-na",
+      "la_as_written": "ajamena (in 'ajamena jati')",
+      "target": "GR aiasmena (Greek-font text romanized)",
+      "gloss": "decorated objects (neuter plural; passive participle used as substantive)",
+      "inscriptions": [],
+      "page": 50,
+      "other_pages": [67, 70],
+      "notes": "Inscription not named on p. 50 (figure lost in text extraction); the same passage discusses jati and jasasarame, which p. 51 assigns to PS Za 2."
+    },
+    {
+      "la": "ja-ti",
+      "la_as_written": "jati (in 'ajamena jati', 'jati.jasasarame')",
+      "target": "GR [garbled Greek in PDF text: 'i}Çestin']",
+      "gloss": "they are (verb; neuter plural subject with singular verb)",
+      "inscriptions": ["PS Za 2"],
+      "page": 50,
+      "other_pages": [51]
+    },
+    {
+      "la": "a-sa-su-ra",
+      "la_as_written": "assasura",
+      "target": "HI aššurašura (Sumerogram ŠA.MUŠEN)",
+      "gloss": "oracle bird (author: 'must be taken with a large grain of salt'; Asasara reading far more plausible)",
+      "inscriptions": [],
+      "page": 39,
+      "notes": "Double s makes CV segmentation ambiguous (a-sa-su-ra vs a-sa-sa-su-ra); kept as written."
+    },
+    {
+      "la": "i-je",
+      "la_as_written": "(I?)JE",
+      "target": "acronym for IJERU = GR hieros (Greek-font text romanized)",
+      "gloss": "priest",
+      "inscriptions": ["Malia tablet (no siglum given)"],
+      "page": 46
+    },
+    {
+      "la": "ka-pa",
+      "la_as_written": "KAPA",
+      "target": "",
+      "gloss": "(the priest's) follower",
+      "inscriptions": ["Malia tablet (no siglum given)"],
+      "page": 46
+    },
+    {
+      "la": "mi-nu",
+      "la_as_written": "MINU (right-truncated)",
+      "target": "GR minu(tauros) (proto-Greek, Doric) (Greek-font text romanized)",
+      "gloss": "Minotaur",
+      "inscriptions": ["Malia tablet (no siglum given)"],
+      "page": 46
+    }
+  ],
+  "notes": "Extracted from pdftotext -layout output of the PDF (71 numbered pages + appendix glossary of linguistic terms and bibliography). Page numbers are the printed page numbers. author_confidence reproduces the author's key where given: ! = definite, + = (highly) probable, ? = possible, # = syntactic ambiguity. Greek cognates were set in a legacy Greek font (Atene, Latin-keyboard mapping) that pdftotext output as Latin letters (q = theta, h = eta, w = omega, v/z = final sigma, # = digamma); these have been romanized letter by letter with accents and breathings dropped, which can make transliterations ambiguous where the font used diacritic glyphs (e.g. 'ò' in Aqaòno#aie was ignored); two forms that could not be transliterated with confidence are marked as garbled. Sign values: the author otherwise uses standard Linear B values throughout (incl. pu2, pa3, na2; he claims RI, SI and TA2 occur 'only in Linear A', but proposes no new values for them). The only non-standard proposal is *301 (an unassigned sign in Linear B terms): concluded as 'no' (pp. 26-27, 66), but he also entertains *301 = jo (p. 26, figure only) and *301 = we (Ataiwewae 'to Athena Gaia', p. 27; tanaiweti, p. 51); DWE/DWO are rejected. Not included as lexicon entries: Dikatare (Cretan hieroglyphic, 'on Mount Dikte' / 'sanctuary of Mt. Dikte') and LB forms (Dikatajo, Dikatade) cited as comparanda; LA forms with no stated meaning (jatai*301uja AP Za 1, Atai*301waja.au IO Za 3, tanumuti and tana2ti KN Za 10 'uncertain', apadupa, ja PK Za 12, jasumatu SY Za 2, jainwaza SY Za 4, jaupamaIda PK Za 9, jati*321 IO Za 7); and the author's conjectural (unattested) paradigm of ipinamina(te). Caveats: all figures and tables reproduced as images (inscription drawings and transcriptions, Table 5 *301 grid, Tables 6-7, Figures 8-9, 13, 22, 25-31) were not available in the text layer, so any glosses given only inside figures are missing; the promised full monograph (15 more inscriptions) is not part of this text. Inscription lists for frequent words come from the author's Table 1 and can lump variant forms. Some glosses are inconsistent across the text (e.g. kitu 'priest' vs 'supplicant'; akoane 'sacred grove' vs 'prayer'); all variants are kept with ' | '."
+}
