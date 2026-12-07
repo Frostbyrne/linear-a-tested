@@ -250,8 +250,13 @@ def reduce_types(types, mode):
 
 
 # ---------------------------------------------------------------- test
+LEXSUB = int(os.environ.get('LEXSUB', 0))   # if >0, use a random subsample of this many lexicon entries
+
+
 def tribunal(corpus_types, lang, mode, minsyl, R, rng, value_perm=None):
     lex = load_lexicon(lang)
+    if LEXSUB and len(lex) > LEXSUB:
+        lex = rng.sample(lex, LEXSUB)
     keys = lex_keys(lex, mode)
     ctypes = reduce_types(corpus_types, mode)
     cset = {k for k in ctypes if k and len(units(k, mode)) >= (minsyl if mode == 'exact' else 2)}

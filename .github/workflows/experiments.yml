@@ -16,7 +16,7 @@ jobs:
       max-parallel: 3
       fail-fast: false
       matrix:
-        group: [values, tribunal, power]
+        group: [values, tribunal, power, lexsize]
         # size sweep runs inside 'power'
     steps:
       - uses: actions/checkout@v4
@@ -56,6 +56,13 @@ jobs:
                 python -I src/exp3_tribunal.py --corpus LBs --mult $mu --scramble $sc --reps 20 --minsyl 4 --modes exact \
                   --langs AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl --out out/exp3_size_m${mu}_s$sc.json > out/size_m${mu}_s$sc.log
               done; done ;;
+            lexsize)
+              for n in 300 1000 3000 10000; do
+                LEXSUB=$n python -I src/exp3_tribunal.py --corpus LBs --mult 20 --reps 10 --minsyl 4 --modes exact \
+                  --langs AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl --out out/exp3_lexsize_n${n}_m20.json > out/lexsize_n${n}_m20.log
+                LEXSUB=$n python -I src/exp3_tribunal.py --corpus LBs --mult 1 --reps 20 --minsyl 4 --modes exact \
+                  --langs AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl --out out/exp3_lexsize_n${n}_m1.json > out/lexsize_n${n}_m1.log
+              done ;;
           esac
       - uses: actions/upload-artifact@v4
         if: always()
