@@ -148,7 +148,8 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              f'(z = {g4["z"]:.1f}; every one of 20 unrelated lexicons |z| ≤ {ctrl4:.1f}). But on a Linear B sample the size of the readable Linear A corpus, with <i>perfect</i> sign values, '
              f'it detects Greek in only {p1[0]} of {p1[1]} replicates; with 20–30% wrong values almost never. '
              f'Reaching 80% power would take about <b>{n0:g}× more readable text with perfect values, ~{n2:g}× if a fifth of the values are wrong</b> '
-             f'(control false-positive rate {tot_fp}/{tot_ct}).</li>'
+             f'(control false-positive rate {tot_fp}/{tot_ct}). And the lexicon matters as much as the corpus: with a 3,000-word Greek lexicon even the <i>entire</i> Linear B corpus does not reveal Greek - '
+             f'while the open lexicons of Hittite, Luwian, Hurrian, Akkadian or Etruscan hold 17-560 words.</li>'
              f'<li><b>Under that test, no language passes for Linear A</b> - not with the standard values, not with Di Mino\'s 2026 Semitic values, not with Revesz\'s 2017 Ugric values. '
              f'Given the power analysis, this is <i>uninformative</i> about the true language - and that is the point: no lexical "decipherment" of Linear A can currently be statistically supported.</li>'
              f'<li><b>Lenient methods produce false decipherments.</b> Consonant-root ("skeleton") matching, the kind of root comparison common in Semitic-style readings, applied to <i>Linear B</i> - which is Greek - '
@@ -175,6 +176,19 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
     rows = [[f'{int(s*100)}%', f'{g}/{n}', f'{fp}/{nc}'] for (m, s), (g, n, fp, nc) in sorted(pw_scr.items())]
     H.append(tbl(rows, ['sign values scrambled', 'Greek detected (Linear-A-sized corpus)', 'control false positives']))
 
+    ls_rows = []
+    for n in [300, 1000, 3000, 10000]:
+        cells = [f'{n:,}']
+        for m in ['m1', 'm20']:
+            f = os.path.join(RES, f'exp3_lexsize_n{n}_{m}.json')
+            if os.path.exists(f):
+                (g, k, fp, nc), = power_rows([f], thr).values(); cells.append(f'{g}/{k}')
+            else: cells.append('-')
+        ls_rows.append(cells)
+    ls_rows.append(['32,294 (full)', f'{p1[0]}/{p1[1]}', f'{pw.get((20.0, 0.0), (0, 0))[0]}/{pw.get((20.0, 0.0), (0, 1))[1]}'])
+    H.append('<p><b>Lexicon size is the second bottleneck.</b> Repeating the test with the Greek lexicon (and every control) randomly cut down shows that even the <i>whole</i> Linear B corpus '
+             'cannot reveal Greek with a lexicon of a few thousand entries. The open lexicons of the ancient candidates are far smaller (Hittite ≈300, Akkadian ≈560, Etruscan ≈290, Luwian 57, Hurrian 17).</p>')
+    H.append(tbl(ls_rows, ['Greek lexicon entries', 'Greek detected: Linear-A-sized corpus', 'Greek detected: full Linear B corpus (20×)']))
     H.append('<h2>3. Linear A under the pre-registered test</h2>')
     rows = []
     for n, r in la.items():
