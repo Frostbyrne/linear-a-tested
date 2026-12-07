@@ -7,9 +7,10 @@
   "minsyl": 4,
   "R": 0,
   "scramble": 0.0,
+  "mult": 1.0,
   "reps": 1,
   "seed": 20261206,
-  "out": "results/exp3_LA_standard_P4.json"
+  "out": "out/exp3_LA_standard_m4.json"
  },
  "runs": [
   {
@@ -158,7 +159,7 @@
    "lang": "Hittite",
    "mode": "exact",
    "minsyl": 4,
-   "lexicon_size": 313,
+   "lexicon_size": 297,
    "corpus_types": 147,
    "K_obs": 0,
    "null_mean": 0.0,
@@ -189,6 +190,38 @@
      "p_chance": 0.07023944758129752
     }
    ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hurrian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 17,
+   "corpus_types": 147,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Luwian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 57,
+   "corpus_types": 147,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
    "corpus": "LA"
   },
   {
@@ -1702,59 +1735,59 @@
    "lang": "Hittite",
    "mode": "skeleton",
    "minsyl": 4,
-   "lexicon_size": 312,
+   "lexicon_size": 297,
    "corpus_types": 140,
    "K_obs": 11,
-   "null_mean": 9.320997934315875,
-   "null_sd": 1.8384936714403002,
-   "z": 0.9132487599855446,
-   "p": 0.2563625313565839,
-   "ratio": 1.1801311487799786,
+   "null_mean": 8.616154949849669,
+   "null_sd": 1.7150949829798379,
+   "z": 1.3899201349237198,
+   "p": 0.1337556178986287,
+   "ratio": 1.2766715622021076,
    "null": "analytic",
    "hits": [
     {
      "key": "rprn",
-     "p_chance": 0.09951326621415801
+     "p_chance": 0.10612871387029121
     },
     {
      "key": "rsn",
-     "p_chance": 0.4059192463840209
+     "p_chance": 0.39238152262689796
     },
     {
      "key": "kmn",
-     "p_chance": 0.49810761611222065
+     "p_chance": 0.47761876803026604
     },
     {
      "key": "ts",
-     "p_chance": 0.5041071757726961
+     "p_chance": 0.5056924754062282
     },
     {
      "key": "kst",
-     "p_chance": 0.5323587449196414
-    },
-    {
-     "key": "md",
-     "p_chance": 0.6631822826188349
-    },
-    {
-     "key": "mws",
-     "p_chance": 0.6719811591939775
+     "p_chance": 0.5425971345304401
     },
     {
      "key": "skr",
-     "p_chance": 0.7552922114803502
+     "p_chance": 0.6290248774401936
+    },
+    {
+     "key": "md",
+     "p_chance": 0.6669493803656739
+    },
+    {
+     "key": "mws",
+     "p_chance": 0.673403631427655
     },
     {
      "key": "prn",
-     "p_chance": 0.87253340450292
+     "p_chance": 0.8894912326985467
     },
     {
      "key": "krk",
-     "p_chance": 0.9489906095095332
+     "p_chance": 0.9662562658409392
     },
     {
      "key": "kn",
-     "p_chance": 0.9998261696735907
+     "p_chance": 0.9998927879544438
     }
    ],
    "corpus": "LA"
@@ -2078,6 +2111,43 @@
      "p_chance": 1.0
     }
    ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hurrian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 17,
+   "corpus_types": 140,
+   "K_obs": 1,
+   "null_mean": 0.9705988058881418,
+   "null_sd": 0.16892828033415538,
+   "z": 0.17404542361823572,
+   "p": 0.9705988058881418,
+   "ratio": 1.0302918094824511,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kn",
+     "p_chance": 0.9705988058881418
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Luwian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 55,
+   "corpus_types": 140,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
    "corpus": "LA"
   },
   {

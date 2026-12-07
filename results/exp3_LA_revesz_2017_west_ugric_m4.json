@@ -7,9 +7,10 @@
   "minsyl": 4,
   "R": 0,
   "scramble": 0.0,
+  "mult": 1.0,
   "reps": 1,
   "seed": 20261206,
-  "out": "results/exp3_LA_revesz_2017_west_ugric_P4.json"
+  "out": "out/exp3_LA_revesz_2017_west_ugric_m4.json"
  },
  "runs": [
   {
@@ -149,7 +150,7 @@
    "lang": "Hittite",
    "mode": "exact",
    "minsyl": 4,
-   "lexicon_size": 313,
+   "lexicon_size": 297,
    "corpus_types": 73,
    "K_obs": 0,
    "null_mean": 0.0,
@@ -173,6 +174,38 @@
    "z": -0.19988553616426166,
    "p": 1.0,
    "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hurrian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 17,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Luwian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 57,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
    "null": "analytic",
    "hits": [],
    "corpus": "LA"
@@ -1665,67 +1698,67 @@
    "lang": "Hittite",
    "mode": "skeleton",
    "minsyl": 4,
-   "lexicon_size": 312,
+   "lexicon_size": 297,
    "corpus_types": 98,
    "K_obs": 13,
-   "null_mean": 12.509726463440044,
-   "null_sd": 1.7886929313480413,
-   "z": 0.2740959769939176,
-   "p": 0.49801085788220983,
-   "ratio": 1.0391913874370309,
+   "null_mean": 12.124840223590287,
+   "null_sd": 1.8242597086192653,
+   "z": 0.4797342024684079,
+   "p": 0.41355014094903025,
+   "ratio": 1.0721790770246182,
    "null": "analytic",
    "hits": [
     {
      "key": "rnk",
-     "p_chance": 0.12866831272835488
+     "p_chance": 0.12662564452413128
     },
     {
      "key": "skk",
-     "p_chance": 0.27805893227703915
+     "p_chance": 0.2788690820450622
     },
     {
      "key": "pprn",
-     "p_chance": 0.37040434208344053
+     "p_chance": 0.39069915526205634
     },
     {
      "key": "pk",
-     "p_chance": 0.427499409041462
+     "p_chance": 0.42685776098562134
     },
     {
      "key": "rkn",
-     "p_chance": 0.6406418428667531
+     "p_chance": 0.5476748148970687
     },
     {
      "key": "nn",
-     "p_chance": 0.7444413287823183
-    },
-    {
-     "key": "prn",
-     "p_chance": 0.87253340450292
+     "p_chance": 0.6062501899553285
     },
     {
      "key": "kk",
-     "p_chance": 0.8848896132694817
+     "p_chance": 0.8241943499084078
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.8894912326985467
     },
     {
      "key": "tk",
-     "p_chance": 0.9182883358417089
+     "p_chance": 0.9168158032165694
     },
     {
      "key": "ps",
-     "p_chance": 0.9787222872453615
+     "p_chance": 0.9797638628705947
     },
     {
      "key": "rk",
-     "p_chance": 0.9875467861642049
+     "p_chance": 0.984859504105703
     },
     {
      "key": "sk",
-     "p_chance": 0.9994875698209039
+     "p_chance": 0.9993983938912038
     },
     {
      "key": "kr",
-     "p_chance": 0.9999952785693417
+     "p_chance": 0.9999878751371941
     }
    ],
    "corpus": "LA"
@@ -2011,6 +2044,72 @@
     {
      "key": "rnk",
      "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hurrian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 17,
+   "corpus_types": 98,
+   "K_obs": 2,
+   "null_mean": 1.330204046639232,
+   "null_sd": 0.6674448619860205,
+   "z": 1.0035225252431366,
+   "p": 0.44236070142384704,
+   "ratio": 1.5035287293351807,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "knr",
+     "p_chance": 0.6651020233196159
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.6651020233196161
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Luwian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 55,
+   "corpus_types": 98,
+   "K_obs": 6,
+   "null_mean": 3.599837080302435,
+   "null_sd": 1.05860052706643,
+   "z": 2.267298058455386,
+   "p": 0.0259773588454831,
+   "ratio": 1.6667420958661605,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pk",
+     "p_chance": 0.22222834349849063
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.3976564497424102
+    },
+    {
+     "key": "js",
+     "p_chance": 0.623195776269668
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.6435592824750379
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.8281203896270329
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.8850768386897949
     }
    ],
    "corpus": "LA"

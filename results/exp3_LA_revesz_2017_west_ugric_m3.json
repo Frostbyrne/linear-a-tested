@@ -1,0 +1,6941 @@
+{
+ "args": {
+  "corpus": "LA",
+  "map": "data/claims/revesz_2017_west_ugric.json",
+  "langs": "all",
+  "modes": "exact,skeleton",
+  "minsyl": 3,
+  "R": 0,
+  "scramble": 0.0,
+  "mult": 1.0,
+  "reps": 1,
+  "seed": 20261206,
+  "out": "out/exp3_LA_revesz_2017_west_ugric_m3.json"
+ },
+ "runs": [
+  {
+   "lang": "Akkadian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 558,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 32294,
+   "corpus_types": 183,
+   "K_obs": 11,
+   "null_mean": 6.7443553456628615,
+   "null_sd": 1.6933701225994489,
+   "z": 2.5131213770350502,
+   "p": 0.014805760072095069,
+   "ratio": 1.6309935399643265,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ta-ke-nu",
+     "p_chance": 0.12713359240940114
+    },
+    {
+     "key": "tu-ru-ka",
+     "p_chance": 0.13396635601754525
+    },
+    {
+     "key": "pe-ne-ta-i",
+     "p_chance": 0.14719549628786321
+    },
+    {
+     "key": "te-te-u",
+     "p_chance": 0.16725996086600348
+    },
+    {
+     "key": "i-tu-ne",
+     "p_chance": 0.205930820829481
+    },
+    {
+     "key": "pe-ri-su",
+     "p_chance": 0.30189595905112776
+    },
+    {
+     "key": "ka-ki-u",
+     "p_chance": 0.3797594641005262
+    },
+    {
+     "key": "ku-ru-ke",
+     "p_chance": 0.6374184039511059
+    },
+    {
+     "key": "ru-ta-i",
+     "p_chance": 0.7359048342352352
+    },
+    {
+     "key": "ke-ne-mi",
+     "p_chance": 0.78611081796183
+    },
+    {
+     "key": "pa-na-i",
+     "p_chance": 0.9768643288936559
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Aramaic",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 738,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 12403,
+   "corpus_types": 183,
+   "K_obs": 4,
+   "null_mean": 1.6384476385319484,
+   "null_sd": 1.0285356295927572,
+   "z": 2.296033597205665,
+   "p": 0.03985286934093485,
+   "ratio": 2.4413352651196143,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-na-u",
+     "p_chance": 0.00574284791467905
+    },
+    {
+     "key": "pe-ki-ka",
+     "p_chance": 0.1624170797784501
+    },
+    {
+     "key": "pe-ri-su",
+     "p_chance": 0.20877318882459106
+    },
+    {
+     "key": "na-ki-na",
+     "p_chance": 0.4835265475395151
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Egyptian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 69,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Etruscan",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 288,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 19311,
+   "corpus_types": 183,
+   "K_obs": 3,
+   "null_mean": 1.488402997452855,
+   "null_sd": 1.1318266926539027,
+   "z": 1.335537509724884,
+   "p": 0.17715202188790583,
+   "ratio": 2.0155831486055744,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ke-wa-re",
+     "p_chance": 0.0325467378662293
+    },
+    {
+     "key": "ku-ke-di",
+     "p_chance": 0.14685497101770706
+    },
+    {
+     "key": "ku-ke-se",
+     "p_chance": 0.2280643375537844
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 6515,
+   "corpus_types": 183,
+   "K_obs": 2,
+   "null_mean": 1.6851760592716993,
+   "null_sd": 0.9539922796581954,
+   "z": 0.33000680135598004,
+   "p": 0.5512358654127762,
+   "ratio": 1.186819613889104,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "za-ka-na",
+     "p_chance": 0.20353172345502435
+    },
+    {
+     "key": "pa-na-i",
+     "p_chance": 0.7400251417731094
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hittite",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 297,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.39089529778237675,
+   "null_sd": 0.4879509851962631,
+   "z": -0.8010954166331917,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 39528,
+   "corpus_types": 183,
+   "K_obs": 5,
+   "null_mean": 5.222983104882777,
+   "null_sd": 1.7030196687052623,
+   "z": -0.13093395747584197,
+   "p": 0.6515389674977043,
+   "ratio": 0.9573073279378755,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ki-ru-ku",
+     "p_chance": 0.0641926672964307
+    },
+    {
+     "key": "pe-nu-ke",
+     "p_chance": 0.09805756275561095
+    },
+    {
+     "key": "za-ri-ke",
+     "p_chance": 0.11781514508828383
+    },
+    {
+     "key": "te-ta-ka",
+     "p_chance": 0.28353498409404876
+    },
+    {
+     "key": "ka-ki-u",
+     "p_chance": 0.3489954734839391
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hurrian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 17,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Luwian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 57,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 3275,
+   "corpus_types": 183,
+   "K_obs": 2,
+   "null_mean": 0.41194261909110574,
+   "null_sd": 0.5606225240923495,
+   "z": 2.8326678159782586,
+   "p": 0.03431705891624733,
+   "ratio": 4.85504511383824,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ta-ka-ka",
+     "p_chance": 0.04112325703182784
+    },
+    {
+     "key": "te-te-u",
+     "p_chance": 0.3020295392517661
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldGeorgian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 589,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldPersian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 365,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "ProtoSemitic",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 118,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 6608,
+   "corpus_types": 183,
+   "K_obs": 1,
+   "null_mean": 0.5772029475689793,
+   "null_sd": 0.5953818487841885,
+   "z": 0.7101275480507206,
+   "p": 0.5219830270814708,
+   "ratio": 1.7324928852351258,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "tu-ru-ka",
+     "p_chance": 0.45614517012389544
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sumerian",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 437,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Syriac",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 1252,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 6871,
+   "corpus_types": 183,
+   "K_obs": 8,
+   "null_mean": 5.673754089749309,
+   "null_sd": 1.3945193070318462,
+   "z": 1.6681346027413353,
+   "p": 0.09306160500126592,
+   "ratio": 1.4100011867721738,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ku-tu-mi",
+     "p_chance": 0.163051551546176
+    },
+    {
+     "key": "ku-ri-i",
+     "p_chance": 0.3032668033296897
+    },
+    {
+     "key": "tu-ru-ka",
+     "p_chance": 0.37668974510046704
+    },
+    {
+     "key": "te-te-tu",
+     "p_chance": 0.6816081631632784
+    },
+    {
+     "key": "ta-ka-i",
+     "p_chance": 0.745770826929085
+    },
+    {
+     "key": "ki-ru-ku",
+     "p_chance": 0.7882954973505907
+    },
+    {
+     "key": "pa-na-i",
+     "p_chance": 0.9061898904673454
+    },
+    {
+     "key": "ta-ta-i",
+     "p_chance": 0.941214558863589
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Ugaritic",
+   "mode": "exact",
+   "minsyl": 3,
+   "lexicon_size": 32,
+   "corpus_types": 183,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Akkadian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 557,
+   "corpus_types": 174,
+   "K_obs": 58,
+   "null_mean": 53.21123129713677,
+   "null_sd": 2.747658652188975,
+   "z": 1.7428543021703824,
+   "p": 0.056825050404590925,
+   "ratio": 1.089995449947818,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "knp",
+     "p_chance": 0.2086478260507706
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.29460659903481456
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.35428936876213835
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.3889013542382176
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.4347754204702303
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.43506859372877826
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.49505230916097587
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.5000478617581456
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.5594462183750699
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.5941868758367737
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.641317799285379
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.6457964223300977
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.6676172109325096
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.7245887137543949
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.769008208754927
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.7793851244427946
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.7833915100489767
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.7969677222868482
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.7990177090042365
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.848518128677558
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.8624254258375053
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.8821865647415177
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.8874199880101417
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9158664321787344
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9299312872507207
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9320134495404797
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.9373008330274593
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9513121006383504
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9526065310580772
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.957018004152759
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9619971972204922
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.9623161326602577
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9659658543441725
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9660591286101081
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9665237225954396
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9775005983455635
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.978259273298772
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9799415744169335
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9813064113405501
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9857500944604477
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9869463072787868
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.98884530437005
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9939868231551665
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.9951365037705036
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9951788514725155
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9965938376459345
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9971305884773438
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9976781269218691
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9977244443552452
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9979218313458339
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9981298632995756
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9981573403038259
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9991850764547966
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9996327812906922
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9999939289113468
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999984702793634
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9999993347330494
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999326417149
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 32250,
+   "corpus_types": 174,
+   "K_obs": 133,
+   "null_mean": 131.11107657021262,
+   "null_sd": 2.2117880065366773,
+   "z": 0.8540255323769247,
+   "p": 0.2657742444906591,
+   "ratio": 1.0144070469040487,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "nnr",
+     "p_chance": 0.09812721153726744
+    },
+    {
+     "key": "psrw",
+     "p_chance": 0.24196270630504624
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.42121627939087747
+    },
+    {
+     "key": "knnn",
+     "p_chance": 0.4232431031105651
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.45868025489449094
+    },
+    {
+     "key": "tmsk",
+     "p_chance": 0.5873931036389729
+    },
+    {
+     "key": "nnn",
+     "p_chance": 0.66979781563241
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.6755386092747382
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.702105735614975
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.7748760736617357
+    },
+    {
+     "key": "pnrn",
+     "p_chance": 0.8554222454346903
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.8742489760508607
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.8767280621029655
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.8804105445063399
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.9061025255278491
+    },
+    {
+     "key": "rkspn",
+     "p_chance": 0.9185449510424876
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.9280558864158868
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9320601518145313
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.9600641268693969
+    },
+    {
+     "key": "dtsn",
+     "p_chance": 0.9604321091041365
+    },
+    {
+     "key": "nstn",
+     "p_chance": 0.9604954326417978
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9639142942495087
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.9767961097215454
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.97905633808934
+    },
+    {
+     "key": "nnks",
+     "p_chance": 0.9814575153105636
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.9821410218988079
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.9827754456842807
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.9852974545272614
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.9898729676507039
+    },
+    {
+     "key": "pmr",
+     "p_chance": 0.9918051359606906
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9937363158969333
+    },
+    {
+     "key": "tnk",
+     "p_chance": 0.995093866976685
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9952226220363974
+    },
+    {
+     "key": "kmtn",
+     "p_chance": 0.9963258146848065
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.9992499076999403
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.9993339626977733
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.9994733852671058
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9995609037754514
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.9996322321901981
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.999888366432925
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.9999541945682152
+    },
+    {
+     "key": "knnt",
+     "p_chance": 0.9999863367671719
+    },
+    {
+     "key": "ttt",
+     "p_chance": 0.9999926398345035
+    },
+    {
+     "key": "tnts",
+     "p_chance": 0.9999927645698077
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9999929061295231
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9999933471060609
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9999963093772567
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.9999994665850463
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.9999994780751659
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.9999997013006645
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9999999215122638
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9999999859115636
+    },
+    {
+     "key": "nkns",
+     "p_chance": 0.9999999925396609
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9999999988691981
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.9999999990724442
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.9999999993404945
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.9999999995792466
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9999999997860771
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9999999999137268
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.9999999999564678
+    },
+    {
+     "key": "ktns",
+     "p_chance": 0.9999999999784878
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.999999999980487
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.9999999999813143
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.9999999999980215
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.999999999999138
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.9999999999999182
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.999999999999994
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9999999999999951
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.9999999999999994
+    },
+    {
+     "key": "dk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "dkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "dr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "dt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kks",
+     "p_chance": 1.0
+    },
+    {
+     "key": "km",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krns",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ks",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "mr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ms",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nkr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ns",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pnt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ptk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "skn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "trk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "trn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "trt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ts",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tt",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Aramaic",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 734,
+   "corpus_types": 174,
+   "K_obs": 71,
+   "null_mean": 62.579311087149705,
+   "null_sd": 2.996685825282019,
+   "z": 2.8100005819121265,
+   "p": 0.0033866481822723313,
+   "ratio": 1.1345602686664833,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ktrk",
+     "p_chance": 0.06701932707731484
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.22192055913295627
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.27110891026576356
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.34400192718408773
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.36563978772799755
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.43983862087498216
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.4568066416454688
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.5298232875567599
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.5318700823979334
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.5641348447156826
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.5754658739385445
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.5801790660717898
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.5825765338508699
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.6105770453011444
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.6312143899008184
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.6563233129352499
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.6563233129352499
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.6675210460854195
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.6854271457699136
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.7066579708997145
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.7097513698259392
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.7626362955438015
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.7794466082381442
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.7836160120785945
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.7963538516117383
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.7987348443792669
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.8071243031890616
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.816482359264433
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.8346014755592801
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.8747360851590318
+    },
+    {
+     "key": "js",
+     "p_chance": 0.8880187951090913
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.9041441767995124
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9102684270766669
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9225351451937686
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.9367851688108682
+    },
+    {
+     "key": "kj",
+     "p_chance": 0.9404269348820805
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.9456705218105756
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9490893398785649
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9723878247140367
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9783097071936641
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9832839333119687
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9842856212442613
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9898817313899364
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9910035125585661
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9919524184533234
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9940653594071726
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9943577475603615
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9947278271721453
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.996318306782432
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9969543226088617
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9973075204842502
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.997419618648409
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9977638625098028
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.9978871842454752
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9988234630710425
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.9991815465021965
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9997918961833596
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9998296862578039
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9998683852655207
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.9999448599557195
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9999490321440938
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9999926743682964
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999959440492536
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9999978661775554
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9999994519536689
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9999999380218221
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9999999990847432
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.999999999298653
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999926829
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999999875
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9999999999999917
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Basque",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 12392,
+   "corpus_types": 174,
+   "K_obs": 116,
+   "null_mean": 110.45126688418482,
+   "null_sd": 3.275678394857198,
+   "z": 1.693918769475865,
+   "p": 0.06114119279584648,
+   "ratio": 1.0502369350062175,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kkp",
+     "p_chance": 0.033443867576668174
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.05080568408073227
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.1532646719606704
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.15367681451584703
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.2314406393224716
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.2872053028119401
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.29607149691680046
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.3141530381535782
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.39635394092273935
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.40217157097054634
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.4348953750085369
+    },
+    {
+     "key": "nnr",
+     "p_chance": 0.43917146518201955
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.43959660051274674
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.44981795072268627
+    },
+    {
+     "key": "knnn",
+     "p_chance": 0.4575182130722003
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.5385231415447711
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.5650019201235341
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.6153816680538026
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.6175716851520376
+    },
+    {
+     "key": "nnn",
+     "p_chance": 0.6978173387530586
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.7076305620768102
+    },
+    {
+     "key": "dtsn",
+     "p_chance": 0.7293670948863982
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.7752450615891218
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.8045614963320452
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.8357616649472208
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.8398152950389006
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.8533002162498735
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.8610360554933895
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.8668046628741894
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.876355265166432
+    },
+    {
+     "key": "js",
+     "p_chance": 0.8773495036771417
+    },
+    {
+     "key": "pnrn",
+     "p_chance": 0.8894307471823253
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.8910907110652359
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9195652762758921
+    },
+    {
+     "key": "pmr",
+     "p_chance": 0.9297267118107733
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9357186079929249
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.9513628103281889
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.9582133744225093
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.9582258087016715
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9651822776372533
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9671089397873219
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.9751380480851582
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.9782843077525569
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.9876072299663726
+    },
+    {
+     "key": "dtrk",
+     "p_chance": 0.9889103327809778
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.9906016055512793
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.993716152160836
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.994869851855144
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9955753872828909
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9962266153571593
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9963825251681898
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9969215649412534
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9973966658111056
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9979087876087198
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.9983864469404624
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.9985678991626271
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9991145998853773
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.9997635204011746
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9997652224657114
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9998720829121243
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9999513863341757
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9999552588132444
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9999629136498118
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.999972146278058
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999913906682997
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.9999953043620812
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9999963710661018
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.999997060113098
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.999997918649913
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9999994222686546
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9999996575174946
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9999998376985093
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.9999999031056149
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9999999959276614
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9999999965299544
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9999999970372857
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9999999977412913
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.9999999997555868
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9999999998789668
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999854479
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9999999999895309
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999999999953108
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.9999999999973591
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.9999999999991207
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.999999999999384
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9999999999999244
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9999999999999245
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9999999999999366
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9999999999999988
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999999993
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9999999999999997
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "dk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "dr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "dt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "zkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "zn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "zrk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "zz",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Egyptian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 67,
+   "corpus_types": 174,
+   "K_obs": 14,
+   "null_mean": 10.079410068413798,
+   "null_sd": 1.8066296087392841,
+   "z": 2.170112740664146,
+   "p": 0.02465576215950313,
+   "ratio": 1.3889701783115553,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pn",
+     "p_chance": 0.38015120269561553
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.470931724740727
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.470931724740727
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.4727313777776241
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.5747167732760331
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.6198497521257202
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.6198497521257202
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.6198497521257202
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.7278762527827332
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.7694321820942795
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.8210554684832364
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.8383284759441105
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.8840122165319362
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9483435239412878
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Etruscan",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 287,
+   "corpus_types": 174,
+   "K_obs": 49,
+   "null_mean": 42.973510075650424,
+   "null_sd": 2.691235873822105,
+   "z": 2.2393020184405943,
+   "p": 0.016904573479214823,
+   "ratio": 1.1402373209388892,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "zrk",
+     "p_chance": 0.459679923529865
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.5120531219996733
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.5181483152988673
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.5413071377913155
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.5472597591581786
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.5581222295807313
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.5840062786190116
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.5989321115621649
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.6005438909126808
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.6028382000008569
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.6060119434391058
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.6741748709436858
+    },
+    {
+     "key": "km",
+     "p_chance": 0.7273373815006402
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.7303967964316562
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.7560034011142556
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.7634722233118788
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.7634763197082992
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.7682572794441249
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.7737674872976783
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.7909576240926602
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.8046471141532106
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.80715791439091
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.8081821473946955
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.893054965883886
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9033651145130367
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9106257498753135
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.9117320877677245
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9162296585829452
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.9211316459555275
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.9222066046385907
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.947534983033978
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9498471229751433
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.953248282736474
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9680903596483854
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9698116293291531
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9765619762846977
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9790724626159156
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.980799005749372
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9853210824136
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9911114238098975
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9970703049213211
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9970783856583492
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9986331394390786
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9997344397867534
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9997796610728541
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9999975314449441
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9999990879167865
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9999992469316149
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999752535
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 19307,
+   "corpus_types": 174,
+   "K_obs": 128,
+   "null_mean": 127.29416598496483,
+   "null_sd": 2.794488557677509,
+   "z": 0.2525807497389726,
+   "p": 0.47262523875887064,
+   "ratio": 1.0055449046668685,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "nnks",
+     "p_chance": 0.13069425045584304
+    },
+    {
+     "key": "tmsk",
+     "p_chance": 0.3945936301017079
+    },
+    {
+     "key": "ktns",
+     "p_chance": 0.4610141410775621
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.4858972426585948
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.5322677837407827
+    },
+    {
+     "key": "pskrp",
+     "p_chance": 0.5396891782145198
+    },
+    {
+     "key": "dtrk",
+     "p_chance": 0.549114435005591
+    },
+    {
+     "key": "psrw",
+     "p_chance": 0.6071025447476273
+    },
+    {
+     "key": "nnr",
+     "p_chance": 0.619287104947731
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.6388367339701664
+    },
+    {
+     "key": "nstn",
+     "p_chance": 0.6720884381944362
+    },
+    {
+     "key": "kmtn",
+     "p_chance": 0.6861857094217475
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.6870498033223111
+    },
+    {
+     "key": "kdtk",
+     "p_chance": 0.7455048633931032
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.7809377632407423
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.8430911994264134
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.8784286000503096
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.8792242242294157
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.8849971800636459
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.8967343982085817
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.9153534541691082
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.9257420482163381
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9261337679824402
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.9466626003510227
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.953258136107158
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.9600239143923442
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9608333043087787
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.9676676686275486
+    },
+    {
+     "key": "pmr",
+     "p_chance": 0.9698346314935921
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9724210733031077
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9739901273470084
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.9800407371207942
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.9840490080061943
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.9885705843991676
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.9900083079646035
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9907650486098846
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.9937689119240446
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.9945394743154755
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.9947339658193584
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.9955342806074269
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9965084346925405
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9974717969970992
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9974730101072563
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9976206917325107
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.9981646642333735
+    },
+    {
+     "key": "tnk",
+     "p_chance": 0.9983160448984182
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9987902646268659
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9989506530637549
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.9990225265419183
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.9991428678312041
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.999166912049224
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9994359850051648
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.999489077566909
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.9996457598925467
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.9996503678956528
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.9997894983522141
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.9998015075448697
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.9998636142782867
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9998881968736827
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.9999061467271977
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.9999402938223104
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999497078929889
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9999497322607155
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.9999504469352406
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9999646594497279
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.999973056619486
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.999976261136102
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9999772931340306
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.999986684780192
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.9999924758037964
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.9999943439960967
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.9999957715508866
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9999984390219387
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.9999990081712317
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9999995676680915
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.9999996999473828
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9999997878444395
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.9999998747496007
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9999998951224465
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.9999999436771521
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9999999518809032
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9999999870577923
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9999999999062794
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.9999999999683635
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999999894111
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.999999999998269
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9999999999988423
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9999999999993189
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9999999999996715
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.999999999999863
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9999999999998668
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9999999999999529
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999999978
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9999999999999997
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9999999999999998
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "dk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "dr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "km",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ks",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kw",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kwr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "mr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ms",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nkr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ntr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 6515,
+   "corpus_types": 174,
+   "K_obs": 124,
+   "null_mean": 120.99515581733357,
+   "null_sd": 3.070639273915004,
+   "z": 0.9785728360190337,
+   "p": 0.20692692306501148,
+   "ratio": 1.024834417232396,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kkkk",
+     "p_chance": 0.1523237259930741
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.3383112576167778
+    },
+    {
+     "key": "nkns",
+     "p_chance": 0.34081334134186325
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.3675205287435397
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.4223003222401488
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.5771361330837802
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.5867232396410447
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.5947015925058232
+    },
+    {
+     "key": "kjk",
+     "p_chance": 0.6347548507515324
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.6806243578365546
+    },
+    {
+     "key": "znw",
+     "p_chance": 0.6900156918115621
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.7085653205158595
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.7417251003151839
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.7538441506060526
+    },
+    {
+     "key": "knnt",
+     "p_chance": 0.76808803161766
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.7752616577379908
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.8181983409577035
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.8210324120273143
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.8253855461549553
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.8275689743361605
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.8535751454434841
+    },
+    {
+     "key": "dkj",
+     "p_chance": 0.8547814416394133
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.856952502774613
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.8616590181029741
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.8741295616892526
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.8939225565066302
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.8983065403712566
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.8989593901477507
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.9247258673860055
+    },
+    {
+     "key": "pmr",
+     "p_chance": 0.9293438722051329
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.9310698576556964
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.932244016762718
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.937033315691851
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.9399170675319789
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.949035773550439
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9642213511923055
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9652652128126131
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.968761941774159
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9708353703871635
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9758470485731057
+    },
+    {
+     "key": "drj",
+     "p_chance": 0.979080717034994
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.9823849028934957
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.9866274165317459
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9875523866556601
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9890055163986629
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.9909969955341964
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.991446222595241
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.9921753551072293
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.9941834913117116
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9955803829227231
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.9962487685416536
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.9963975026967127
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.9967984970635866
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.9980876140803976
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.9982942202826628
+    },
+    {
+     "key": "tnk",
+     "p_chance": 0.9990241951164721
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9990430906902561
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.9993703110658051
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9993872312058878
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9995211891411229
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.9996123493277488
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.9997835717743258
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9998975019102617
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9999156153348113
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999610173830431
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9999671454581182
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.999976242827784
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.9999840498299778
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.9999888097373008
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9999943792361208
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.9999947480885497
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9999975364567656
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.9999976549680045
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.9999989919401627
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999992036597434
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.9999997759469047
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.9999997941308644
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.9999998492432235
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9999999582194312
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9999999854150621
+    },
+    {
+     "key": "js",
+     "p_chance": 0.9999999920584297
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9999999928349113
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999934249463
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.999999995192711
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.999999995415381
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9999999971975515
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9999999974037018
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9999999995015292
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.999999999828252
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.9999999998707468
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999998945961
+    },
+    {
+     "key": "kj",
+     "p_chance": 0.9999999999242362
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.9999999999290625
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9999999999587708
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9999999999601594
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.9999999999764977
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9999999999937801
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999999999971263
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.9999999999987148
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999990336
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9999999999997923
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9999999999998977
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.9999999999999966
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9999999999999981
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9999999999999997
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9999999999999998
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "dr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ks",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kw",
+     "p_chance": 1.0
+    },
+    {
+     "key": "mr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ms",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hittite",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 297,
+   "corpus_types": 174,
+   "K_obs": 47,
+   "null_mean": 39.27418323625689,
+   "null_sd": 3.086156100254758,
+   "z": 2.503378478847961,
+   "p": 0.009213139030641384,
+   "ratio": 1.1967148932739826,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "rnk",
+     "p_chance": 0.12662564452413128
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.2788690820450622
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.2864453647796218
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.30320274341915365
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.3058755501218664
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.3198526522470464
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.33815026656409763
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.39069915526205634
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.42685776098562134
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.4349571984022531
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.44915885074746487
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.462003037561859
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.49626312961686814
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.5056924754062282
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.5405397212059094
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.5476748148970687
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.6062501899553285
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.6366205662325068
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.7006664037741763
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.7099708310176789
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.7250108510637796
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.728072382950411
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.7520716170505316
+    },
+    {
+     "key": "km",
+     "p_chance": 0.7697833831535963
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.8241943499084078
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.835041653281189
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.8370499575615982
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.8894912326985467
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9014040678805235
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9168158032165694
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9227785861502689
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9255233730251573
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9446055874177574
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.9498501549266888
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.9662562658409392
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9708285240513864
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9728540234651779
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9784036447783453
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9797638628705947
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9809427294561994
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.984859504105703
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9900137232216106
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9910931959025222
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9993983938912038
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9998927879544438
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999878751371941
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.999999875197189
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 39524,
+   "corpus_types": 174,
+   "K_obs": 140,
+   "null_mean": 139.1267444389136,
+   "null_sd": 2.9166646585387066,
+   "z": 0.29940211279685613,
+   "p": 0.44888684603426915,
+   "ratio": 1.0062766908304235,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "wttj",
+     "p_chance": 0.08913584364377347
+    },
+    {
+     "key": "nstn",
+     "p_chance": 0.14828646053012207
+    },
+    {
+     "key": "prkswk",
+     "p_chance": 0.17833188401043076
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.3140331983812097
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.36927954351171643
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.3795715777234966
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.4341581791873145
+    },
+    {
+     "key": "ktns",
+     "p_chance": 0.5575919341407272
+    },
+    {
+     "key": "znw",
+     "p_chance": 0.6019367767944355
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.6362186112449566
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.6589888383602971
+    },
+    {
+     "key": "pkrrs",
+     "p_chance": 0.6926971614897133
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.7070301454620576
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.7308363158316438
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.7312929706377069
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.7364658562775797
+    },
+    {
+     "key": "dkj",
+     "p_chance": 0.7409287035405685
+    },
+    {
+     "key": "nnks",
+     "p_chance": 0.8408794172943281
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.8678368520335091
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.8854774623302468
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.8905281247025196
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.8930215177449852
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.9144770309434406
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.9303140686772379
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.9323527520122256
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.935769461898259
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.941453048974008
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9567913181029257
+    },
+    {
+     "key": "pmr",
+     "p_chance": 0.9706180685969863
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.9739244522343188
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9836064652910571
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9884278924464611
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.9892901512405894
+    },
+    {
+     "key": "drj",
+     "p_chance": 0.9895149005582501
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9898035094895299
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.99248286518643
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.9928593914110172
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.9936381696204518
+    },
+    {
+     "key": "ttt",
+     "p_chance": 0.9957743446253325
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9958764354546991
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9964249655283774
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9964424804239683
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.9970298319453845
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.997378645723424
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9974386235495517
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.9977177908691373
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.9980322507867792
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.9981493384306399
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.9984925468645517
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.998959779456629
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9990044908491854
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.9992048357873271
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.99934521529779
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.999388232664827
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.999395143734873
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.9994012931461775
+    },
+    {
+     "key": "tnts",
+     "p_chance": 0.9995136232502654
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.9995300726826544
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9995610494597458
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.9995693868472151
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9997512994568664
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.999777250522884
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.9998473302346773
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.9998708790709625
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.999930787707442
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.999969292439692
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9999701618904946
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.9999704923557476
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.9999726655127694
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.9999737887916437
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.9999834145075676
+    },
+    {
+     "key": "rkspn",
+     "p_chance": 0.9999897490246153
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9999934029886455
+    },
+    {
+     "key": "js",
+     "p_chance": 0.9999939170772909
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.9999951245245966
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.9999990645614414
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999996135241092
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.99999990313696
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.99999992082397
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.9999999634662411
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.99999996589209
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999999762459972
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9999999877173388
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9999999885445805
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.9999999941505517
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.9999999946777148
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9999999991166454
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999999992516918
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.999999999375653
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.9999999996429993
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.9999999996620466
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9999999996838532
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.999999999817508
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.9999999999025228
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.9999999999981265
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.99999999999839
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9999999999987623
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9999999999988565
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.9999999999997276
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.9999999999997669
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999999998557
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9999999999998691
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.9999999999999337
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9999999999999434
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9999999999999983
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9999999999999992
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9999999999999994
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.9999999999999997
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.9999999999999998
+    },
+    {
+     "key": "kj",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kjk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ks",
+     "p_chance": 1.0
+    },
+    {
+     "key": "mr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ms",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rnk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tnk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "trn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "trt",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hurrian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 17,
+   "corpus_types": 174,
+   "K_obs": 4,
+   "null_mean": 2.9659048758469897,
+   "null_sd": 0.8347219474675156,
+   "z": 1.2388498077597914,
+   "p": 0.2855647253003777,
+   "ratio": 1.3486609205083484,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "knr",
+     "p_chance": 0.6651020233196159
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.6651020233196161
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.6651020233196161
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9705988058881418
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Luwian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 55,
+   "corpus_types": 174,
+   "K_obs": 17,
+   "null_mean": 10.284456219282717,
+   "null_sd": 1.990123699612901,
+   "z": 3.3744353589797074,
+   "p": 0.0003314829347196737,
+   "ratio": 1.6529799570857286,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pk",
+     "p_chance": 0.22222834349849063
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.3521943442799452
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.38126459290723447
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.3976564497424102
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.4745917165394401
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.5745695459320634
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.5939659781827651
+    },
+    {
+     "key": "js",
+     "p_chance": 0.623195776269668
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.623195776269668
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.623195776269668
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.6299193308429993
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.6435592824750379
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.6435592824750379
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.6435592824750379
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.6435592824750379
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.8281203896270329
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.8850768386897949
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 3273,
+   "corpus_types": 174,
+   "K_obs": 79,
+   "null_mean": 75.29967071401506,
+   "null_sd": 3.5644801812861986,
+   "z": 1.038111897889615,
+   "p": 0.18382809203511088,
+   "ratio": 1.0491413740710585,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "zn",
+     "p_chance": 0.171312124626659
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.17651942953437516
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.2648272318588879
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.30016235839302285
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.3057052242082283
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.30786263428129057
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.345168069547534
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.3800799911259808
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.4043626775323582
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.40457697683815663
+    },
+    {
+     "key": "nnn",
+     "p_chance": 0.4407425090681364
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.48521738381739754
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.4933529856940183
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.4945713204289095
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.5196297050937091
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.6061583938964218
+    },
+    {
+     "key": "tnk",
+     "p_chance": 0.6497098100257079
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.6829352988888759
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.6956554032834572
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.7200696932268656
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.7243079191027977
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.7674635202205604
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.7877871339382371
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.8036968414098142
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.8451308807376188
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.8614146696159789
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.8784633405774506
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.8818487379716877
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.8846548132131584
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.887168657602661
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.8939696139691423
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.8939928370969188
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9099023767720615
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9315047352849523
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.9349088143541745
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.9374773013736976
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9618089717562794
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9621702367844486
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9626031786451636
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9738343901847297
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.9810632706254279
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9815840641630047
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9835969860274089
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9851947482226489
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.9918836882123142
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.9921201067915375
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9944753975130125
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9967874536353423
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.9968825210343157
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9974584061475567
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9982232607426538
+    },
+    {
+     "key": "ttt",
+     "p_chance": 0.9989182512672043
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.9991484250662958
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.9992703825014221
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9994074138799269
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.9995510563740527
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9995888198294239
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9997698795152791
+    },
+    {
+     "key": "kj",
+     "p_chance": 0.9997913788623067
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9998158050796973
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9999610827989966
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9999836713470182
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999905423354573
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.999991403053461
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9999970574989275
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9999991965795361
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9999995655165859
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.999999897361165
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9999999075511502
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9999999747105593
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.999999995778202
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.9999999998767332
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9999999999827109
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999999927
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9999999999999972
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tt",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldGeorgian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 589,
+   "corpus_types": 174,
+   "K_obs": 71,
+   "null_mean": 61.89154429714037,
+   "null_sd": 3.418622468587698,
+   "z": 2.6643643123958394,
+   "p": 0.005104152955030063,
+   "ratio": 1.147168014731222,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "skrr",
+     "p_chance": 0.2041985657828671
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.32320069229356085
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.32614244157442274
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.3527176562811545
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.380990372967407
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.40294601717442635
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.41061301031782627
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.4215572420832153
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.4316480454996914
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.44126442604369553
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.45882486002826806
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.475788458095028
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.47814122694634464
+    },
+    {
+     "key": "dkj",
+     "p_chance": 0.5187157586196327
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.579992237853819
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.5899660947103893
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.6226009423592065
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.6439649527555845
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.6458688241165587
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.6513065333728012
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.6756255130654382
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.6832939927438837
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.6981332914375518
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.7212283535318903
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.7407221338522645
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.7423973796545089
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.753723029534082
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.764454974455152
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.7646143195276751
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.7782454929180419
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.797347056644182
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.7974770008316114
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.8003947054801159
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.8009195497573198
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.8075327044097087
+    },
+    {
+     "key": "kj",
+     "p_chance": 0.8270922644737114
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.8425769247498888
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.8652447083944538
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.8684292525402615
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.8890184305167539
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9160446306346448
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.9269730514685357
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.9314884986128917
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9461899751728488
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9491807024164177
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9505084593714953
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.9666315423938988
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9787767028651314
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9793109060646213
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9834349679408791
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.985030986191111
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.987110984889435
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.9906268992300666
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9933072087323251
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9940270451982018
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9957011361816923
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9974096669665488
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9986226395823116
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9986322181852468
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9987945932971317
+    },
+    {
+     "key": "km",
+     "p_chance": 0.999676737450806
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.9997108974163481
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.999809849503029
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9998122628679171
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9998718679748121
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.999878425109768
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9998871212101901
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.99999962823196
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9999998381603299
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9999999360190951
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999999885
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldPersian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 365,
+   "corpus_types": 174,
+   "K_obs": 42,
+   "null_mean": 41.67752879482386,
+   "null_sd": 3.2153429561636995,
+   "z": 0.10029138713118517,
+   "p": 0.5227509420219225,
+   "ratio": 1.0077372918812832,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kmtn",
+     "p_chance": 0.014795508051667738
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.1751147037456391
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.34198621545221974
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.4077381739439837
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.42293620328557024
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.42393036958375896
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.446689194003443
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.47146267918069107
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.5148459804680663
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.5476802786118344
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.6181597279970001
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.6427593816227657
+    },
+    {
+     "key": "km",
+     "p_chance": 0.6571864130728311
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.6573569049382839
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.6577603583900913
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.6741614310392106
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.7507354844783809
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.7865174545249647
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.7869391200585475
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.8335644270217943
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.8336431155184079
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.8787595254631412
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.8864134002501045
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.8867120419794888
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.8943070619281984
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9001611526367946
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9007764116989593
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.914670070830625
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9349943770836523
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.939755885683689
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9414425833258101
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9536420728999094
+    },
+    {
+     "key": "drj",
+     "p_chance": 0.9684751536950001
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9740118816417117
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.9880046620957667
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9910150396293902
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9959710299487217
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.9993354854408385
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9994837795543301
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.999520301306091
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9999528076317581
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9999994414584792
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "ProtoSemitic",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 118,
+   "corpus_types": 174,
+   "K_obs": 35,
+   "null_mean": 25.355785261749546,
+   "null_sd": 2.435653182146521,
+   "z": 3.9596009846324214,
+   "p": 4.530389695225586e-06,
+   "ratio": 1.3803555929620224,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "krk",
+     "p_chance": 0.4595152937980349
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.5308907318106773
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.5309762793547277
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.5357848841236135
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.5367762821410298
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.5715510194191281
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.5743618678669914
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.6233688984451344
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.6329642780317689
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.6473138217052717
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.7230282461706747
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.7580363910493476
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.7860020286219482
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.7863503734835494
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.7920323056230775
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.7920323056230775
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.7920323056230775
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.8013629002530678
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.8175379276951001
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.8358982859254993
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.8875452987842537
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9092654129975727
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.924648729729817
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9725416848288783
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9725821932814432
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9845932887469829
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9845987322630846
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9847464885887276
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.999193167203289
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 6597,
+   "corpus_types": 174,
+   "K_obs": 120,
+   "null_mean": 114.25467655654847,
+   "null_sd": 3.4779646616627926,
+   "z": 1.6519211672221887,
+   "p": 0.06503745215824086,
+   "ratio": 1.0502852366013042,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "wttj",
+     "p_chance": 0.06333556608032376
+    },
+    {
+     "key": "ptmj",
+     "p_chance": 0.10348285811475189
+    },
+    {
+     "key": "wskm",
+     "p_chance": 0.1190426669114456
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.29527535660700455
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.30705080378719496
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.31026800377087427
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.38599873333688306
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.3999017596650224
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.48182080193547383
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.5064666541137586
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.5714159070883844
+    },
+    {
+     "key": "kjk",
+     "p_chance": 0.5901505173839475
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.593530054555127
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.6121451806003816
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.6199417380610845
+    },
+    {
+     "key": "rsr",
+     "p_chance": 0.6410539455003046
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.681654051461018
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.6982835195936619
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.7142176089568861
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.7647536499818268
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.7666304496986287
+    },
+    {
+     "key": "dkj",
+     "p_chance": 0.7708220482963591
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.7869325412588171
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.8036392676900105
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.8159036566692711
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.8281121185452812
+    },
+    {
+     "key": "pmr",
+     "p_chance": 0.8317172670032953
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.83172386678689
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.8318340564109681
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.8339966249676023
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.8663630543285772
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.8663850074938905
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.8742147731159677
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.877856935494989
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.895620314665064
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.9019467524459907
+    },
+    {
+     "key": "tnk",
+     "p_chance": 0.9153441927328549
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.9220862167901919
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.9401519973429515
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9416945433694576
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9471728681404415
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9490812508021487
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.952073794148251
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9565413701744665
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.9619938658731166
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9645537870460903
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9707980682913042
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.9719486432163339
+    },
+    {
+     "key": "kdt",
+     "p_chance": 0.9729755808508722
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.9828284559345668
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.9840117085166362
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.9904657464940706
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.9921045593912272
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.9944863295756008
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.9953670570041504
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9976544023853321
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9981937043899304
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.998465979608867
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9985638826918679
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.9986675595652126
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.999145519127221
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9992595859951826
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.999614461034336
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.999791752948601
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9998838189701372
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9999439895576717
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.999972253536518
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.999973370260394
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.9999756208471132
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9999758254629227
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.999984552512407
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9999864921128854
+    },
+    {
+     "key": "drj",
+     "p_chance": 0.9999933795221564
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9999949580416168
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9999951495166097
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.999995824820598
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.999996497302183
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9999973918267449
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9999986327090699
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.999999316212072
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9999996159888173
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9999998838658285
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999104334714
+    },
+    {
+     "key": "js",
+     "p_chance": 0.999999918770729
+    },
+    {
+     "key": "wn",
+     "p_chance": 0.9999999707592487
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999999723546712
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9999999884122213
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.9999999970821282
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.9999999976543781
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.999999998732057
+    },
+    {
+     "key": "kj",
+     "p_chance": 0.9999999987822035
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9999999996315565
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9999999999459102
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.9999999999623516
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9999999999817273
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9999999999878642
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.9999999999954055
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9999999999965247
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9999999999984368
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9999999999995488
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9999999999999464
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999999987
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9999999999999993
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.9999999999999997
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999999998
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "dr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ks",
+     "p_chance": 1.0
+    },
+    {
+     "key": "mr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pj",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sumerian",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 434,
+   "corpus_types": 174,
+   "K_obs": 53,
+   "null_mean": 44.55237553979382,
+   "null_sd": 2.6983545985926303,
+   "z": 3.1306576476687575,
+   "p": 0.0012541354808241836,
+   "ratio": 1.1896110893718974,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "zkn",
+     "p_chance": 0.0928268707440848
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.28034585279635305
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.3202717237549386
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.3203764883853375
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.33627513316444035
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.42191701702177753
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.4228288881286013
+    },
+    {
+     "key": "nnn",
+     "p_chance": 0.44256867098104913
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.48261951355926924
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.5089432960452005
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.5305175582009181
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.5461380796141162
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.5932108369895199
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.6305068706398151
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.6480235460480862
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.683679040152289
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.6849147793878518
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.7079726604516052
+    },
+    {
+     "key": "dt",
+     "p_chance": 0.7410760974322173
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.7527476799241964
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.7805901106733014
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.7805901106733014
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.8397537694000261
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.847985168975598
+    },
+    {
+     "key": "js",
+     "p_chance": 0.8926941069459559
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.8958452672160371
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9277896040351417
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9317831580022452
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9363920075615721
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9406575240189895
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9542385145188524
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9737507201776521
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9845199795276199
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9873751056214713
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9899262767484373
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9900292862996267
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9955290004999354
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9955544352544852
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9956688501529519
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9968045510270754
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.998107690829039
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.998109382397084
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.9986337161746618
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.9993216662394716
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9995406512333975
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9996759690136949
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9999001332658536
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9999048118650864
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9999135841926747
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9999340298124019
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9999956064207953
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999957999837882
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9999996598905763
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Syriac",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 1249,
+   "corpus_types": 174,
+   "K_obs": 86,
+   "null_mean": 76.87238097944432,
+   "null_sd": 3.2152698070053654,
+   "z": 2.838834551510611,
+   "p": 0.0034069899235377697,
+   "ratio": 1.118737300760808,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ktrk",
+     "p_chance": 0.1161057198964881
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.20204289974076228
+    },
+    {
+     "key": "tsr",
+     "p_chance": 0.28833046189967615
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.3743128785936216
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.3762181791121779
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.3821930796037767
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.3909518074417019
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.4136831782387197
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.42657218782386186
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.4313577414473546
+    },
+    {
+     "key": "pdk",
+     "p_chance": 0.43732401045686486
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.4636007496368362
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.49237585892624736
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.498288970020597
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.4991013459653728
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.5464965157871293
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.5592569442789949
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.5655726282202473
+    },
+    {
+     "key": "dkn",
+     "p_chance": 0.6570277723308482
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.7033122100988094
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.7179161283121727
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.7236160096911365
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.7388370690866544
+    },
+    {
+     "key": "zz",
+     "p_chance": 0.7406444999003179
+    },
+    {
+     "key": "tns",
+     "p_chance": 0.7782605191984417
+    },
+    {
+     "key": "drj",
+     "p_chance": 0.7866103550529253
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.7924991557261973
+    },
+    {
+     "key": "ktr",
+     "p_chance": 0.7951013097325126
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.7998929906645946
+    },
+    {
+     "key": "zn",
+     "p_chance": 0.8060607455394243
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.8683069456272301
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.9084573496894557
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.9152051686943342
+    },
+    {
+     "key": "spk",
+     "p_chance": 0.9162016716327691
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.9276616521175066
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9402322165940756
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.9574593225199123
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9624867941159946
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9656949106416908
+    },
+    {
+     "key": "js",
+     "p_chance": 0.9719313823753849
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9730404563281312
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9740527315365912
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.9772757176268989
+    },
+    {
+     "key": "dk",
+     "p_chance": 0.9796786738786265
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9800179881880492
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9850800177011009
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9865223759317823
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.989400464000479
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9913945024642777
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9915866621821429
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9916088297945431
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.9931874189984389
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9942827681882456
+    },
+    {
+     "key": "pt",
+     "p_chance": 0.995654003864356
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.9971409788937197
+    },
+    {
+     "key": "skn",
+     "p_chance": 0.9972992537125798
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9977577795641376
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9977878973266789
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9978802353999653
+    },
+    {
+     "key": "nk",
+     "p_chance": 0.9980945528971874
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9986973870155659
+    },
+    {
+     "key": "krk",
+     "p_chance": 0.999131864413034
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.9992289845290876
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.9993369176555886
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.999607222739202
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.9998633667193295
+    },
+    {
+     "key": "tn",
+     "p_chance": 0.9999182519228528
+    },
+    {
+     "key": "km",
+     "p_chance": 0.9999479860844306
+    },
+    {
+     "key": "kj",
+     "p_chance": 0.9999738600436854
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9999819516626124
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.999997703551424
+    },
+    {
+     "key": "kw",
+     "p_chance": 0.9999979734141289
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999981520506269
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9999991379370812
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9999994198708266
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9999999084034488
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.9999999464241005
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9999999943965295
+    },
+    {
+     "key": "dr",
+     "p_chance": 0.9999999993611657
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9999999996583994
+    },
+    {
+     "key": "tr",
+     "p_chance": 0.9999999999997785
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.9999999999998501
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sr",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 6867,
+   "corpus_types": 174,
+   "K_obs": 106,
+   "null_mean": 102.96905047101168,
+   "null_sd": 2.6099340443394743,
+   "z": 1.1613126912390588,
+   "p": 0.16465591664861148,
+   "ratio": 1.029435539272469,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "rksn",
+     "p_chance": 0.14293671664371244
+    },
+    {
+     "key": "kmtn",
+     "p_chance": 0.30161745269496243
+    },
+    {
+     "key": "ns",
+     "p_chance": 0.32232994158447814
+    },
+    {
+     "key": "nsn",
+     "p_chance": 0.444099587674345
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.4877310278369722
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.5049412849289403
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.5220085466770529
+    },
+    {
+     "key": "kks",
+     "p_chance": 0.5515252843202072
+    },
+    {
+     "key": "psk",
+     "p_chance": 0.5608879801134125
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.6876892149317063
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.7102886123825103
+    },
+    {
+     "key": "sp",
+     "p_chance": 0.778456372701907
+    },
+    {
+     "key": "pnrn",
+     "p_chance": 0.7819580954813833
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.7893210407431099
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.7989583402533449
+    },
+    {
+     "key": "ms",
+     "p_chance": 0.8261458534346934
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.8660907268865855
+    },
+    {
+     "key": "ts",
+     "p_chance": 0.869808611273289
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.8873238600770647
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.9045368515821002
+    },
+    {
+     "key": "rtp",
+     "p_chance": 0.926047303080675
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.936374450813794
+    },
+    {
+     "key": "pp",
+     "p_chance": 0.9378461985727696
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.9502083224806714
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9543424516629354
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.9565728342124415
+    },
+    {
+     "key": "jrn",
+     "p_chance": 0.9620465777616893
+    },
+    {
+     "key": "tkk",
+     "p_chance": 0.9628788590893765
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.9718920161169177
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9863713498737039
+    },
+    {
+     "key": "ttt",
+     "p_chance": 0.98753574102153
+    },
+    {
+     "key": "kjk",
+     "p_chance": 0.9881644887634919
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.9925397093199017
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9930673453327037
+    },
+    {
+     "key": "pwr",
+     "p_chance": 0.9941452824575804
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.9955889278845652
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.9969476123924622
+    },
+    {
+     "key": "knn",
+     "p_chance": 0.9972581103699013
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9987001445581697
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9987750594990265
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.9987985893971627
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.9989043234854091
+    },
+    {
+     "key": "tkn",
+     "p_chance": 0.9992050364767926
+    },
+    {
+     "key": "mtn",
+     "p_chance": 0.9993102658233184
+    },
+    {
+     "key": "nkn",
+     "p_chance": 0.9996521092915605
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9996801142830885
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9996946365179463
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9997972635371325
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9999082818522254
+    },
+    {
+     "key": "nnr",
+     "p_chance": 0.9999410918786543
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9999655091770899
+    },
+    {
+     "key": "ktp",
+     "p_chance": 0.9999734788878949
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9999759758705891
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9999968078433635
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9999983223680866
+    },
+    {
+     "key": "ktt",
+     "p_chance": 0.9999986608845559
+    },
+    {
+     "key": "rr",
+     "p_chance": 0.9999996841884501
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9999996866561086
+    },
+    {
+     "key": "trt",
+     "p_chance": 0.9999998413927381
+    },
+    {
+     "key": "mtk",
+     "p_chance": 0.999999846769082
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9999998568526443
+    },
+    {
+     "key": "tnk",
+     "p_chance": 0.9999999266100826
+    },
+    {
+     "key": "tp",
+     "p_chance": 0.9999999459299838
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.9999999874021614
+    },
+    {
+     "key": "ntr",
+     "p_chance": 0.9999999981445342
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9999999987877091
+    },
+    {
+     "key": "trn",
+     "p_chance": 0.999999999483625
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999999998468966
+    },
+    {
+     "key": "tm",
+     "p_chance": 0.9999999999753515
+    },
+    {
+     "key": "rn",
+     "p_chance": 0.9999999999983169
+    },
+    {
+     "key": "kwr",
+     "p_chance": 0.9999999999994128
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.999999999999573
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.999999999999824
+    },
+    {
+     "key": "knm",
+     "p_chance": 0.9999999999998583
+    },
+    {
+     "key": "prr",
+     "p_chance": 0.9999999999999389
+    },
+    {
+     "key": "rt",
+     "p_chance": 0.9999999999999815
+    },
+    {
+     "key": "tt",
+     "p_chance": 0.999999999999996
+    },
+    {
+     "key": "ktm",
+     "p_chance": 0.9999999999999981
+    },
+    {
+     "key": "ktk",
+     "p_chance": 0.9999999999999988
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999999999999992
+    },
+    {
+     "key": "pj",
+     "p_chance": 0.9999999999999992
+    },
+    {
+     "key": "trk",
+     "p_chance": 0.9999999999999992
+    },
+    {
+     "key": "pnk",
+     "p_chance": 0.9999999999999994
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kj",
+     "p_chance": 1.0
+    },
+    {
+     "key": "km",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ktr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kw",
+     "p_chance": 1.0
+    },
+    {
+     "key": "mr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "wn",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Ugaritic",
+   "mode": "skeleton",
+   "minsyl": 3,
+   "lexicon_size": 32,
+   "corpus_types": 174,
+   "K_obs": 13,
+   "null_mean": 9.514004558700062,
+   "null_sd": 1.5304517310016252,
+   "z": 2.2777558878112933,
+   "p": 0.014442730990830063,
+   "ratio": 1.3664067448982014,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "js",
+     "p_chance": 0.6399206107144774
+    },
+    {
+     "key": "ks",
+     "p_chance": 0.6399206107144774
+    },
+    {
+     "key": "nr",
+     "p_chance": 0.6399206107144774
+    },
+    {
+     "key": "rm",
+     "p_chance": 0.6399206107144774
+    },
+    {
+     "key": "sr",
+     "p_chance": 0.6399206107144774
+    },
+    {
+     "key": "km",
+     "p_chance": 0.660083322910886
+    },
+    {
+     "key": "mr",
+     "p_chance": 0.660083322910886
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.660083322910886
+    },
+    {
+     "key": "pr",
+     "p_chance": 0.660083322910886
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.8776030105057877
+    },
+    {
+     "key": "rs",
+     "p_chance": 0.8776030105057877
+    },
+    {
+     "key": "kn",
+     "p_chance": 0.9594310962362776
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9594310962362776
+    }
+   ],
+   "corpus": "LA"
+  }
+ ],
+ "map_size": 52,
+ "map": {
+  "A712": "a",
+  "AB55": "e",
+  "AB13": "i",
+  "AB17": "ji",
+  "AB26": "u",
+  "AB29": "u",
+  "A344": "ai",
+  "AB24": "je",
+  "A363": "je",
+  "AB06": "ji",
+  "A314": "ju",
+  "AB44": "ka",
+  "AB60": "ka",
+  "AB57": "ke",
+  "AB67": "ki",
+  "AB28": "ku",
+  "AB73": "mi",
+  "AB23": "mu",
+  "AB37": "na",
+  "AB45": "na",
+  "AB27": "ne",
+  "AB30": "ni",
+  "AB34": "in",
+  "A310": "in",
+  "AB41": "n",
+  "AB81": "n",
+  "AB80": "nu",
+  "AB10": "pa",
+  "AB54": "wa",
+  "AB08": "fe",
+  "AB40": "wi",
+  "A302": "pj",
+  "AB69": "pu",
+  "A648": "pu",
+  "AB38": "la",
+  "AB39": "le",
+  "AB50": "li",
+  "AB53": "ri",
+  "AB77": "r",
+  "AB78": "r",
+  "AB59": "lu",
+  "AB56": "za",
+  "AB04": "se",
+  "AB07": "es",
+  "A301": "se",
+  "AB47": "zi",
+  "AB58": "su",
+  "A122": "su",
+  "AB31": "ta",
+  "AB16": "te",
+  "AB03": "d",
+  "AB01": "tu"
+ }
+}

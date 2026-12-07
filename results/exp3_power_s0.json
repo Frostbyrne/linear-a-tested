@@ -1,0 +1,3567 @@
+{
+ "args": {
+  "corpus": "LBs",
+  "map": "standard",
+  "langs": "AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl",
+  "modes": "exact",
+  "minsyl": 4,
+  "R": 0,
+  "scramble": 0.0,
+  "mult": 1.0,
+  "reps": 20,
+  "seed": 20261206,
+  "out": "out/exp3_power_s0.json"
+ },
+ "runs": [
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 213,
+   "K_obs": 10,
+   "null_mean": 3.653812840356439,
+   "null_sd": 1.4224807203914116,
+   "z": 4.46135196679315,
+   "p": 0.0002147554943877172,
+   "ratio": 2.7368670583095533,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "po-se-da-o-no",
+     "p_chance": 0.027271396148023763
+    },
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "a-pi-o-to",
+     "p_chance": 0.1021996630760662
+    },
+    {
+     "key": "e-re-pa-to",
+     "p_chance": 0.10552112513298006
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "de-do-me-na",
+     "p_chance": 0.13960680217164734
+    },
+    {
+     "key": "de-de-me-no",
+     "p_chance": 0.180932462826896
+    },
+    {
+     "key": "de-ka-sa-to",
+     "p_chance": 0.582624193873207
+    },
+    {
+     "key": "e-ke-ta-i",
+     "p_chance": 0.9739258808117259
+    }
+   ],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 213,
+   "K_obs": 0,
+   "null_mean": 0.0018562302217968174,
+   "null_sd": 0.04306397441728439,
+   "z": -0.04310401552374578,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 213,
+   "K_obs": 1,
+   "null_mean": 0.33094010440714927,
+   "null_sd": 0.5355380163116327,
+   "z": 1.249322877581712,
+   "p": 0.2991377802618492,
+   "ratio": 3.021694822364953,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 213,
+   "K_obs": 2,
+   "null_mean": 1.8754590956414878,
+   "null_sd": 1.0505359763949893,
+   "z": 0.11854987088199086,
+   "p": 0.6251626128439571,
+   "ratio": 1.0664055561904504,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    },
+    {
+     "key": "e-re-pa-to",
+     "p_chance": 0.5890464514862122
+    }
+   ],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 213,
+   "K_obs": 0,
+   "null_mean": 0.11634611735782463,
+   "null_sd": 0.32146818036381086,
+   "z": -0.36192109970620984,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 213,
+   "K_obs": 1,
+   "null_mean": 0.8196882879805281,
+   "null_sd": 0.7891755192797625,
+   "z": 0.22848112696657472,
+   "p": 0.6116757923585733,
+   "ratio": 1.2199759526437877,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ko-ro-we",
+     "p_chance": 0.16829849410857833
+    }
+   ],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 213,
+   "K_obs": 0,
+   "null_mean": 0.05152188497676746,
+   "null_sd": 0.22275698629280896,
+   "z": -0.2312918927222472,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 213,
+   "K_obs": 0,
+   "null_mean": 0.3383562237863995,
+   "null_sd": 0.47315038794384123,
+   "z": -0.715113486975645,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs0"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 191,
+   "K_obs": 12,
+   "null_mean": 3.0360994668285612,
+   "null_sd": 1.4882742976969696,
+   "z": 6.0230164204559795,
+   "p": 1.429381923288032e-06,
+   "ratio": 3.9524396783136093,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "te-ra-po-ti",
+     "p_chance": 0.0035683608638181763
+    },
+    {
+     "key": "i-pe-ra-ta",
+     "p_chance": 0.005181345008846039
+    },
+    {
+     "key": "ka-ra-i-so",
+     "p_chance": 0.031973133961630484
+    },
+    {
+     "key": "i-e-re-u",
+     "p_chance": 0.0409623334624557
+    },
+    {
+     "key": "a-pi-a-ro",
+     "p_chance": 0.05471800080429201
+    },
+    {
+     "key": "di-da-ka-re",
+     "p_chance": 0.05857077288139878
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "a-na-ki-ti",
+     "p_chance": 0.09373746773017533
+    },
+    {
+     "key": "e-re-pa-to",
+     "p_chance": 0.10552112513298006
+    },
+    {
+     "key": "e-re-u-te-ro",
+     "p_chance": 0.12182423672787468
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "e-u-me-ne",
+     "p_chance": 0.5073801951835253
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.06919138755691712,
+   "null_sd": 0.2545854028413948,
+   "z": 3.6561743212864846,
+   "p": 0.06898649360939228,
+   "ratio": 14.452665791351501,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.18127037177529381,
+   "null_sd": 0.41363419133625295,
+   "z": 1.9793567489664838,
+   "p": 0.17020752718480647,
+   "ratio": 5.516621333130043,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 1.0965475266497884,
+   "null_sd": 0.8462341241231114,
+   "z": -0.11409079815805502,
+   "p": 0.7569791483921099,
+   "ratio": 0.9119531763983236,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-to",
+     "p_chance": 0.5890464514862122
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 191,
+   "K_obs": 0,
+   "null_mean": 0.028739848757738162,
+   "null_sd": 0.16822133235496028,
+   "z": -0.17084544721768588,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.1475252808228119,
+   "null_sd": 0.3784579915578824,
+   "z": 2.2524949616417556,
+   "p": 0.13906905110010842,
+   "ratio": 6.778499213304799,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-na-ki-ti",
+     "p_chance": 0.05637288904121596
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.7946947851862337,
+   "null_sd": 0.6788652280040226,
+   "z": 0.3024241135716996,
+   "p": 0.6543565074806524,
+   "ratio": 1.2583447364206042,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-na-ki-ti",
+     "p_chance": 0.5530180616324882
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.4089288919874631,
+   "null_sd": 0.4971622329118487,
+   "z": 1.188889800720923,
+   "p": 0.40619677571319984,
+   "ratio": 2.445412930203665,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs1"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 190,
+   "K_obs": 3,
+   "null_mean": 2.772975365856027,
+   "null_sd": 1.421811395549917,
+   "z": 0.15967281937290018,
+   "p": 0.5488859685209465,
+   "ratio": 1.0818704114502258,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "po-ro-te-u",
+     "p_chance": 0.06051098503153374
+    },
+    {
+     "key": "e-u-ko-me-no",
+     "p_chance": 0.2324314111017225
+    }
+   ],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 190,
+   "K_obs": 0,
+   "null_mean": 0.02893245095722574,
+   "null_sd": 0.16924632904649392,
+   "z": -0.17094876515329124,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 190,
+   "K_obs": 0,
+   "null_mean": 0.2586078328473056,
+   "null_sd": 0.4877855087109021,
+   "z": -0.5301671087579927,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 190,
+   "K_obs": 2,
+   "null_mean": 1.3180920126830555,
+   "null_sd": 0.8930119110607414,
+   "z": 0.7636045822803835,
+   "p": 0.3915796931962584,
+   "ratio": 1.5173447534431832,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    },
+    {
+     "key": "a-ke-to-ro",
+     "p_chance": 0.37015359784691015
+    }
+   ],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 190,
+   "K_obs": 1,
+   "null_mean": 0.7282231643218794,
+   "null_sd": 0.7000033165107086,
+   "z": 0.38825078291463067,
+   "p": 0.5917088591854611,
+   "ratio": 1.3732054251957213,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "o-ti-ri-ja",
+     "p_chance": 0.44917267003656125
+    }
+   ],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 190,
+   "K_obs": 0,
+   "null_mean": 0.29084787030532555,
+   "null_sd": 0.5241829734706834,
+   "z": -0.5548594384506312,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 190,
+   "K_obs": 0,
+   "null_mean": 0.3036808456434881,
+   "null_sd": 0.5217242962249204,
+   "z": -0.5820715037441313,
+   "p": 1.0000000000000002,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 190,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs2"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 194,
+   "K_obs": 11,
+   "null_mean": 4.229342808298461,
+   "null_sd": 1.5065896048752654,
+   "z": 4.494028878064707,
+   "p": 0.00018134397147276688,
+   "ratio": 2.600876897095389,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-pa-u-ro",
+     "p_chance": 0.03854154841291835
+    },
+    {
+     "key": "po-ro-te-u",
+     "p_chance": 0.06051098503153374
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "a-pi-o-to",
+     "p_chance": 0.1021996630760662
+    },
+    {
+     "key": "ka-na-po-to",
+     "p_chance": 0.13234578933770547
+    },
+    {
+     "key": "e-te-re-ta",
+     "p_chance": 0.13373127291252962
+    },
+    {
+     "key": "a-pi-ko-to",
+     "p_chance": 0.138474951243305
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "a-ke-re-u",
+     "p_chance": 0.7079608946147098
+    },
+    {
+     "key": "e-ke-se-si",
+     "p_chance": 0.9993906136932219
+    }
+   ],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 194,
+   "K_obs": 1,
+   "null_mean": 0.06612621280560471,
+   "null_sd": 0.24851189591625322,
+   "z": 3.7578635169605894,
+   "p": 0.06612389999245567,
+   "ratio": 15.122595980806604,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.20200502276329912,
+   "null_sd": 0.4182589948537516,
+   "z": -0.48296635636953167,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.4176732176633545,
+   "null_sd": 0.6278394729948455,
+   "z": -0.6652547914374023,
+   "p": 0.9999999999999998,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.02036920166113987,
+   "null_sd": 0.14125968032254527,
+   "z": -0.144196855143873,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.28490347226348844,
+   "null_sd": 0.5070509954349568,
+   "z": -0.5618832717586788,
+   "p": 0.9999999999999998,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 194,
+   "K_obs": 1,
+   "null_mean": 0.05505569785402764,
+   "null_sd": 0.23012403059700778,
+   "z": 4.106239142841865,
+   "p": 0.05458944711883818,
+   "ratio": 18.163424295362812,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ti-ri-ti-ja",
+     "p_chance": 0.04460214924530026
+    }
+   ],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 194,
+   "K_obs": 1,
+   "null_mean": 0.40213486209401783,
+   "null_sd": 0.4903288843038345,
+   "z": 1.219314539780431,
+   "p": 0.40213486209401783,
+   "ratio": 2.4867279469199643,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs3"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 193,
+   "K_obs": 10,
+   "null_mean": 5.071464906829217,
+   "null_sd": 1.5514740929821513,
+   "z": 3.1766789503377693,
+   "p": 0.0046936940869688895,
+   "ratio": 1.9718168583862299,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-pi-a-ro",
+     "p_chance": 0.05471800080429201
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "pe-re-ko-no",
+     "p_chance": 0.08680656619303107
+    },
+    {
+     "key": "a-pi-o-to",
+     "p_chance": 0.1021996630760662
+    },
+    {
+     "key": "e-te-re-ta",
+     "p_chance": 0.13373127291252962
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "ka-ra-u-ro",
+     "p_chance": 0.4845218093207191
+    },
+    {
+     "key": "ka-ra-i-no",
+     "p_chance": 0.5103990570249051
+    },
+    {
+     "key": "e-ko-me-no",
+     "p_chance": 0.9283440457362209
+    },
+    {
+     "key": "e-ke-se-si",
+     "p_chance": 0.9993906136932219
+    }
+   ],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.8223084204566878,
+   "null_sd": 0.4010913294255116,
+   "z": -2.0501775035488574,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.2056492915236695,
+   "null_sd": 0.4222232726945556,
+   "z": -0.48706289971003125,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.5797097482656249,
+   "null_sd": 0.7195539557366325,
+   "z": -0.8056515340425804,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.03758808325119478,
+   "null_sd": 0.19239807372624002,
+   "z": -0.19536621403329762,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.7875551127761957,
+   "null_sd": 0.7751537749345753,
+   "z": -1.015998551826271,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 193,
+   "K_obs": 1,
+   "null_mean": 0.5154363480088102,
+   "null_sd": 0.5654465071591133,
+   "z": 0.8569575474534437,
+   "p": 0.4810716596995107,
+   "ratio": 1.940103766183962,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ko-so-ta",
+     "p_chance": 0.4389516331604184
+    }
+   ],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.3383562237863995,
+   "null_sd": 0.47315038794384123,
+   "z": -0.715113486975645,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs4"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 224,
+   "K_obs": 6,
+   "null_mean": 3.4028438545753454,
+   "null_sd": 1.58944246606739,
+   "z": 1.6340045021261806,
+   "p": 0.09756671722054254,
+   "ratio": 1.7632310668421087,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "a-pi-ko-to",
+     "p_chance": 0.138474951243305
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "de-de-me-no",
+     "p_chance": 0.180932462826896
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "de-ka-sa-to",
+     "p_chance": 0.582624193873207
+    }
+   ],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 224,
+   "K_obs": 1,
+   "null_mean": 0.12328309319425168,
+   "null_sd": 0.34152306818393374,
+   "z": 2.567079616225443,
+   "p": 0.1190391355076314,
+   "ratio": 8.11141231202193,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 224,
+   "K_obs": 0,
+   "null_mean": 0.23274221580346777,
+   "null_sd": 0.45295952587749094,
+   "z": -0.5138256345367512,
+   "p": 1.0000000000000002,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 224,
+   "K_obs": 1,
+   "null_mean": 1.2091900371770699,
+   "null_sd": 0.8853941077432528,
+   "z": -0.2362677087497977,
+   "p": 0.7880499147398915,
+   "ratio": 0.8269998670635451,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-ko-so-no",
+     "p_chance": 0.0360198515541339
+    }
+   ],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 224,
+   "K_obs": 0,
+   "null_mean": 0.08688400678715436,
+   "null_sd": 0.29071483026177586,
+   "z": -0.2988633455985687,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 224,
+   "K_obs": 0,
+   "null_mean": 0.20658205475822478,
+   "null_sd": 0.42582882937663197,
+   "z": -0.48512933015981774,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 224,
+   "K_obs": 0,
+   "null_mean": 0.10736058582835384,
+   "null_sd": 0.3213159895387655,
+   "z": -0.3341277413005966,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 224,
+   "K_obs": 1,
+   "null_mean": 0.40213486209401783,
+   "null_sd": 0.4903288843038345,
+   "z": 1.219314539780431,
+   "p": 0.40213486209401783,
+   "ratio": 2.4867279469199643,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs5"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 194,
+   "K_obs": 5,
+   "null_mean": 3.024212009342844,
+   "null_sd": 1.5091852506518946,
+   "z": 1.3091752585070067,
+   "p": 0.16094794555429165,
+   "ratio": 1.6533232407494112,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "i-e-re-u",
+     "p_chance": 0.0409623334624557
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "e-u-ka-ri",
+     "p_chance": 0.09082406575694701
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "e-pe-to-i",
+     "p_chance": 0.4258035467774408
+    }
+   ],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.3706956995047974,
+   "null_sd": 0.485464539025254,
+   "z": -0.7635896542497282,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 194,
+   "K_obs": 2,
+   "null_mean": 0.5947868500198032,
+   "null_sd": 0.7167659484358875,
+   "z": 1.960490942750036,
+   "p": 0.10767171160529346,
+   "ratio": 3.3625491214767282,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    },
+    {
+     "key": "a-ti-ri-ja",
+     "p_chance": 0.22476213263281353
+    }
+   ],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.906261060571327,
+   "null_sd": 0.8415761019615815,
+   "z": -1.0768616866127438,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.4962228702287126,
+   "null_sd": 0.5569134836461567,
+   "z": -0.8910232644753044,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.14344176180987112,
+   "null_sd": 0.369400787912272,
+   "z": -0.38830930118085377,
+   "p": 0.9999999999999998,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.1819060214242143,
+   "null_sd": 0.41014740351958423,
+   "z": -0.4435137705693861,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 194,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs6"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 201,
+   "K_obs": 6,
+   "null_mean": 3.471583146390204,
+   "null_sd": 1.4591516055899503,
+   "z": 1.7327992813930604,
+   "p": 0.0877965946447878,
+   "ratio": 1.7283181035830515,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-po-te-ro-te",
+     "p_chance": 0.049829499802673594
+    },
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "te-ko-to-ne",
+     "p_chance": 0.10275202980002751
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "e-ko-me-no",
+     "p_chance": 0.9283440457362209
+    }
+   ],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 201,
+   "K_obs": 1,
+   "null_mean": 0.07527013683162076,
+   "null_sd": 0.2662127443932166,
+   "z": 3.473649863293105,
+   "p": 0.07463951498493286,
+   "ratio": 13.285481362110438,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 201,
+   "K_obs": 2,
+   "null_mean": 0.29763531251011355,
+   "null_sd": 0.5159790585754142,
+   "z": 3.2992902700160136,
+   "p": 0.026315617609959086,
+   "ratio": 6.719632771840676,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 201,
+   "K_obs": 1,
+   "null_mean": 0.8860074632390015,
+   "null_sd": 0.8856052315711305,
+   "z": 0.1287170995577422,
+   "p": 0.6105137135544453,
+   "ratio": 1.1286586642783718,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    }
+   ],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 201,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 201,
+   "K_obs": 0,
+   "null_mean": 0.8475251152746233,
+   "null_sd": 0.8172616941174322,
+   "z": -1.0370302699551737,
+   "p": 1.0000000000000002,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 201,
+   "K_obs": 1,
+   "null_mean": 0.7232138937474115,
+   "null_sd": 0.713737289143634,
+   "z": 0.3877982984253012,
+   "p": 0.5824552981414506,
+   "ratio": 1.3827167987860287,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ko-so-ta",
+     "p_chance": 0.4389516331604184
+    }
+   ],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 201,
+   "K_obs": 1,
+   "null_mean": 0.7608270790086188,
+   "null_sd": 0.6959886162228571,
+   "z": 0.34364487495410057,
+   "p": 0.6124342429344404,
+   "ratio": 1.3143591068065439,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs7"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 192,
+   "K_obs": 5,
+   "null_mean": 2.925660982067551,
+   "null_sd": 1.1726043771709953,
+   "z": 1.7690015987633978,
+   "p": 0.09282569654793692,
+   "ratio": 1.709015511587581,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-pa-to-re",
+     "p_chance": 0.03794476971575289
+    },
+    {
+     "key": "di-da-ka-re",
+     "p_chance": 0.05857077288139878
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "de-do-me-na",
+     "p_chance": 0.13960680217164734
+    },
+    {
+     "key": "e-ke-ta-i",
+     "p_chance": 0.9739258808117259
+    }
+   ],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 192,
+   "K_obs": 0,
+   "null_mean": 0.04708243178690885,
+   "null_sd": 0.21193933776346854,
+   "z": -0.2221505091209374,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 192,
+   "K_obs": 1,
+   "null_mean": 0.09194392375178329,
+   "null_sd": 0.2947374678175527,
+   "z": 3.080898003813747,
+   "p": 0.09025917305647907,
+   "ratio": 10.87619452373659,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    }
+   ],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 192,
+   "K_obs": 2,
+   "null_mean": 0.4510524361898096,
+   "null_sd": 0.63160257556035,
+   "z": 2.4524085615641815,
+   "p": 0.0640711239749755,
+   "ratio": 4.434074266164411,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-to-po-ko",
+     "p_chance": 0.027914647252924696
+    },
+    {
+     "key": "e-ko-so-no",
+     "p_chance": 0.0360198515541339
+    }
+   ],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 192,
+   "K_obs": 0,
+   "null_mean": 0.00662007409821852,
+   "null_sd": 0.08109407325540269,
+   "z": -0.08163449969233694,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 192,
+   "K_obs": 0,
+   "null_mean": 0.3023710773628955,
+   "null_sd": 0.5060236105904001,
+   "z": -0.5975434170158697,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 192,
+   "K_obs": 0,
+   "null_mean": 0.001575710402434205,
+   "null_sd": 0.03966393247223308,
+   "z": -0.039726529978773246,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 192,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs8"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 203,
+   "K_obs": 6,
+   "null_mean": 2.577283829367573,
+   "null_sd": 1.4343304380236306,
+   "z": 2.3862814870948434,
+   "p": 0.029220444179201145,
+   "ratio": 2.32803229959826,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "a-i-ke-u",
+     "p_chance": 0.06500338733105215
+    },
+    {
+     "key": "a-na-ki-ti",
+     "p_chance": 0.09373746773017533
+    },
+    {
+     "key": "a-pi-o-to",
+     "p_chance": 0.1021996630760662
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "e-pi-zo-ta",
+     "p_chance": 0.2023991960554009
+    }
+   ],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.011839180303681363,
+   "null_sd": 0.10847599030798494,
+   "z": -0.10914102070022659,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 203,
+   "K_obs": 1,
+   "null_mean": 0.29782424829907606,
+   "null_sd": 0.5158459079507159,
+   "z": 1.361212216435785,
+   "p": 0.27045517815877285,
+   "ratio": 3.3576849625615335,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    }
+   ],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 203,
+   "K_obs": 2,
+   "null_mean": 0.620043709117987,
+   "null_sd": 0.7551305096973255,
+   "z": 1.8274407842892386,
+   "p": 0.12241393144734877,
+   "ratio": 3.2255790528783894,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    },
+    {
+     "key": "a-to-po-ko",
+     "p_chance": 0.027914647252924696
+    }
+   ],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.08320294505436276,
+   "null_sd": 0.2851741028215174,
+   "z": -0.29176192449156996,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 203,
+   "K_obs": 1,
+   "null_mean": 0.42149865691816024,
+   "null_sd": 0.6097004908509446,
+   "z": 0.9488287310945726,
+   "p": 0.36218198294594744,
+   "ratio": 2.372486800578735,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-na-ki-ti",
+     "p_chance": 0.05637288904121596
+    }
+   ],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 203,
+   "K_obs": 1,
+   "null_mean": 0.815155749047483,
+   "null_sd": 0.6904302245839764,
+   "z": 0.2677232895820808,
+   "p": 0.6622155071035185,
+   "ratio": 1.226759427469547,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-na-ki-ti",
+     "p_chance": 0.5530180616324882
+    }
+   ],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.0067940298934452414,
+   "null_sd": 0.0821454262345276,
+   "z": -0.0827073423911404,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs9"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 195,
+   "K_obs": 5,
+   "null_mean": 2.985035407451211,
+   "null_sd": 1.469063559483951,
+   "z": 1.371597967658119,
+   "p": 0.14934600284353708,
+   "ratio": 1.6750220072830821,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "pe-re-ko-no",
+     "p_chance": 0.08680656619303107
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "de-de-me-no",
+     "p_chance": 0.180932462826896
+    },
+    {
+     "key": "e-pi-zo-ta",
+     "p_chance": 0.2023991960554009
+    }
+   ],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.04651697707569591,
+   "null_sd": 0.2106018706456215,
+   "z": -0.2208763717677026,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 195,
+   "K_obs": 1,
+   "null_mean": 0.6104403012316967,
+   "null_sd": 0.7034747637685457,
+   "z": 0.5537649946124785,
+   "p": 0.49264380933347235,
+   "ratio": 1.638161828408579,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    }
+   ],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.4076269628573468,
+   "null_sd": 0.6177006433916337,
+   "z": -0.6599102125249102,
+   "p": 1.0000000000000002,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.019562843572749067,
+   "null_sd": 0.13910967942602817,
+   "z": -0.14062891707799272,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.32795809751502236,
+   "null_sd": 0.534812044685784,
+   "z": -0.6132212256133952,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.2917799853612586,
+   "null_sd": 0.4785652470481809,
+   "z": -0.6096973968773851,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs10"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 214,
+   "K_obs": 7,
+   "null_mean": 3.6477506641410655,
+   "null_sd": 1.5796343934355763,
+   "z": 2.1221678571888174,
+   "p": 0.04277454192508368,
+   "ratio": 1.9189908095454455,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "i-pe-ra-ta",
+     "p_chance": 0.005181345008846039
+    },
+    {
+     "key": "po-ro-te-u",
+     "p_chance": 0.06051098503153374
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "de-do-me-na",
+     "p_chance": 0.13960680217164734
+    },
+    {
+     "key": "ka-ra-u-ko",
+     "p_chance": 0.4703819768665254
+    },
+    {
+     "key": "a-ke-re-se",
+     "p_chance": 0.7525594574557347
+    }
+   ],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 214,
+   "K_obs": 0,
+   "null_mean": 0.020816601950389813,
+   "null_sd": 0.1438470373131392,
+   "z": -0.1447134563159223,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 214,
+   "K_obs": 1,
+   "null_mean": 0.5569116809792064,
+   "null_sd": 0.6960523297322121,
+   "z": 0.6365732863666447,
+   "p": 0.44956107046780935,
+   "ratio": 1.7956168530021142,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 214,
+   "K_obs": 1,
+   "null_mean": 1.0232845539934154,
+   "null_sd": 0.8679087636058329,
+   "z": -0.026828342989275653,
+   "p": 0.6984043460252503,
+   "ratio": 0.9772452795241104,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ke-to-ro",
+     "p_chance": 0.37015359784691015
+    }
+   ],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 214,
+   "K_obs": 1,
+   "null_mean": 0.5924314481128456,
+   "null_sd": 0.6141507648116971,
+   "z": 0.6636294786869112,
+   "p": 0.5261590174226095,
+   "ratio": 1.6879590089037968,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "o-ti-ri-ja",
+     "p_chance": 0.44917267003656125
+    }
+   ],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 214,
+   "K_obs": 0,
+   "null_mean": 0.1679159571354647,
+   "null_sd": 0.4043447830919215,
+   "z": -0.41527914828393275,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 214,
+   "K_obs": 0,
+   "null_mean": 0.03418057783487827,
+   "null_sd": 0.18257816811521416,
+   "z": -0.18721065167719805,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 214,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs11"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 200,
+   "K_obs": 7,
+   "null_mean": 2.573968997300105,
+   "null_sd": 1.3750320224181165,
+   "z": 3.2188566742731743,
+   "p": 0.00502510665533398,
+   "ratio": 2.7195354751135157,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-i-so",
+     "p_chance": 0.031973133961630484
+    },
+    {
+     "key": "a-pi-a-ro",
+     "p_chance": 0.05471800080429201
+    },
+    {
+     "key": "a-ne-u-te",
+     "p_chance": 0.06245098733866816
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "a-ke-te-re",
+     "p_chance": 0.24896252463747848
+    },
+    {
+     "key": "ka-ra-u-ro",
+     "p_chance": 0.4845218093207191
+    }
+   ],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.020476869188857827,
+   "null_sd": 0.14205043002111759,
+   "z": -0.1441521098233471,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 200,
+   "K_obs": 1,
+   "null_mean": 0.3875735636889588,
+   "null_sd": 0.5786724464714487,
+   "z": 1.058330044994216,
+   "p": 0.34097131034091255,
+   "ratio": 2.580155340013166,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.5992445509865878,
+   "null_sd": 0.7313930164362952,
+   "z": -0.8193194869516264,
+   "p": 0.9999999999999996,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.2335916767116475,
+   "null_sd": 0.4635367249473345,
+   "z": -0.5039334838856347,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.4610582738064687,
+   "null_sd": 0.6429742380290873,
+   "z": -0.7170711461469332,
+   "p": 1.0000000000000002,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.055017718931352655,
+   "null_sd": 0.23001058620390205,
+   "z": -0.23919646412526424,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.31356134422823445,
+   "null_sd": 0.46394032766511806,
+   "z": -0.6758656782571608,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs12"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 200,
+   "K_obs": 11,
+   "null_mean": 4.33355245360201,
+   "null_sd": 1.6983941741199682,
+   "z": 3.9251474410245457,
+   "p": 0.0004613721627134377,
+   "ratio": 2.5383331845578327,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ku-ke-re-u",
+     "p_chance": 0.04064348131027884
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "a-ki-re-u",
+     "p_chance": 0.09115878676750166
+    },
+    {
+     "key": "te-ko-to-ne",
+     "p_chance": 0.10275202980002751
+    },
+    {
+     "key": "e-re-u-te-ro",
+     "p_chance": 0.12182423672787468
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "a-pi-ko-to",
+     "p_chance": 0.138474951243305
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "ka-ra-u-ko",
+     "p_chance": 0.4703819768665254
+    },
+    {
+     "key": "ke-re-na-i",
+     "p_chance": 0.5032704005912079
+    },
+    {
+     "key": "de-ka-sa-to",
+     "p_chance": 0.582624193873207
+    }
+   ],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 200,
+   "K_obs": 1,
+   "null_mean": 0.1319269317502847,
+   "null_sd": 0.3549985571044443,
+   "z": 2.4452861874430636,
+   "p": 0.12627921525986965,
+   "ratio": 7.5799534388689525,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 200,
+   "K_obs": 2,
+   "null_mean": 0.5640795480957466,
+   "null_sd": 0.7089603178192747,
+   "z": 2.025389032098539,
+   "p": 0.10058016027758764,
+   "ratio": 3.545599209813083,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 200,
+   "K_obs": 1,
+   "null_mean": 0.2930112656059638,
+   "null_sd": 0.5298094689259311,
+   "z": 1.3344207226558182,
+   "p": 0.2587433397942332,
+   "ratio": 3.4128380624954597,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ki-re-u",
+     "p_chance": 0.015725355474173974
+    }
+   ],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.0559886242833495,
+   "null_sd": 0.23244482292206642,
+   "z": -0.24086845032518206,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.14558302213576146,
+   "null_sd": 0.37237403784408035,
+   "z": -0.39095910922962807,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 200,
+   "K_obs": 0,
+   "null_mean": 0.05956432467625339,
+   "null_sd": 0.23876949234054376,
+   "z": -0.24946371536988518,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 200,
+   "K_obs": 1,
+   "null_mean": 0.40213486209401783,
+   "null_sd": 0.4903288843038345,
+   "z": 1.219314539780431,
+   "p": 0.40213486209401783,
+   "ratio": 2.4867279469199643,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs13"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 195,
+   "K_obs": 4,
+   "null_mean": 2.908412728413219,
+   "null_sd": 1.3635318464130493,
+   "z": 0.8005586920894776,
+   "p": 0.31207396058976794,
+   "ratio": 1.3753206210806033,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-pi-ko-to",
+     "p_chance": 0.138474951243305
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "a-ka-me-ne",
+     "p_chance": 0.48324397949123266
+    },
+    {
+     "key": "a-ke-re-se",
+     "p_chance": 0.7525594574557347
+    }
+   ],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.11337193042671967,
+   "null_sd": 0.32749315264412887,
+   "z": -0.3461810713029335,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.06877689602633963,
+   "null_sd": 0.2582557784509055,
+   "z": -0.26631309641504936,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 195,
+   "K_obs": 1,
+   "null_mean": 1.5928621743525015,
+   "null_sd": 1.0362133521245878,
+   "z": -0.5721429598807366,
+   "p": 0.8657340788437023,
+   "ratio": 0.6278007074946708,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-ko-so-no",
+     "p_chance": 0.0360198515541339
+    }
+   ],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.3277151424673852,
+   "null_sd": 0.5400201001002289,
+   "z": -0.6068573047680272,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.5492394337512778,
+   "null_sd": 0.6999020941286147,
+   "z": -0.7847375202314354,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.205606138257041,
+   "null_sd": 0.44010776652894157,
+   "z": -0.4671722561922122,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 195,
+   "K_obs": 0,
+   "null_mean": 0.31356134422823445,
+   "null_sd": 0.46394032766511806,
+   "z": -0.6758656782571608,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs14"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 193,
+   "K_obs": 11,
+   "null_mean": 3.830062578330229,
+   "null_sd": 1.710788948398159,
+   "z": 4.191012239343203,
+   "p": 0.00027536634304879893,
+   "ratio": 2.872015737350069,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "te-ra-po-ti",
+     "p_chance": 0.0035683608638181763
+    },
+    {
+     "key": "di-da-ka-re",
+     "p_chance": 0.05857077288139878
+    },
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "ku-su-pa-ta",
+     "p_chance": 0.07509217329118656
+    },
+    {
+     "key": "e-re-u-te-ro",
+     "p_chance": 0.12182423672787468
+    },
+    {
+     "key": "a-pi-ko-to",
+     "p_chance": 0.138474951243305
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "de-do-me-na",
+     "p_chance": 0.13960680217164734
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "a-ke-ra-te",
+     "p_chance": 0.3345502915252375
+    },
+    {
+     "key": "e-pe-to-i",
+     "p_chance": 0.4258035467774408
+    }
+   ],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 193,
+   "K_obs": 1,
+   "null_mean": 0.20905484439422795,
+   "null_sd": 0.44432721281801185,
+   "z": 1.780096138135317,
+   "p": 0.19355596431965252,
+   "ratio": 4.783433758244974,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 193,
+   "K_obs": 2,
+   "null_mean": 0.40549818962050077,
+   "null_sd": 0.5965524960766283,
+   "z": 2.6728608477311315,
+   "p": 0.050868299443613776,
+   "ratio": 4.932204510880228,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    },
+    {
+     "key": "a-ki-wa-ta",
+     "p_chance": 0.16160209688532068
+    }
+   ],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 193,
+   "K_obs": 1,
+   "null_mean": 1.0501374858035701,
+   "null_sd": 0.800456584263363,
+   "z": -0.0626361089273945,
+   "p": 0.7497522699890028,
+   "ratio": 0.9522562650306643,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    }
+   ],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.16442512476411708,
+   "null_sd": 0.39688292623897714,
+   "z": -0.4142912528948422,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.20903402206403887,
+   "null_sd": 0.44744684304220744,
+   "z": -0.4671706266666425,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 193,
+   "K_obs": 0,
+   "null_mean": 0.17934059510957168,
+   "null_sd": 0.39883694480307247,
+   "z": -0.4496589331716045,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 193,
+   "K_obs": 1,
+   "null_mean": 1.068786994443558,
+   "null_sd": 0.8270917276105723,
+   "z": -0.0831673104049538,
+   "p": 0.7345099204266994,
+   "ratio": 0.935640127732495,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs15"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 202,
+   "K_obs": 8,
+   "null_mean": 4.218784975529937,
+   "null_sd": 1.5987713757020638,
+   "z": 2.365075508566463,
+   "p": 0.024464436882504104,
+   "ratio": 1.896280575189801,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "ra-pa-sa-ko",
+     "p_chance": 0.07824505082473932
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "a-ke-te-re",
+     "p_chance": 0.24896252463747848
+    },
+    {
+     "key": "ka-ra-u-ro",
+     "p_chance": 0.4845218093207191
+    },
+    {
+     "key": "e-u-me-ne",
+     "p_chance": 0.5073801951835253
+    },
+    {
+     "key": "a-ke-re-se",
+     "p_chance": 0.7525594574557347
+    }
+   ],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 202,
+   "K_obs": 1,
+   "null_mean": 0.0836413456293631,
+   "null_sd": 0.2813298211409473,
+   "z": 3.257239672119714,
+   "p": 0.08239702000885428,
+   "ratio": 11.955809563744518,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 202,
+   "K_obs": 1,
+   "null_mean": 0.36647266459494177,
+   "null_sd": 0.5611208319178878,
+   "z": 1.1290390578437233,
+   "p": 0.3265352062552573,
+   "ratio": 2.728716481774402,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 202,
+   "K_obs": 2,
+   "null_mean": 0.936506513110353,
+   "null_sd": 0.8796603992893288,
+   "z": 1.208981884087127,
+   "p": 0.2332350232356898,
+   "ratio": 2.135596466230161,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    },
+    {
+     "key": "a-to-po-ko",
+     "p_chance": 0.027914647252924696
+    }
+   ],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 202,
+   "K_obs": 0,
+   "null_mean": 0.09270752134977678,
+   "null_sd": 0.2987190699794483,
+   "z": -0.3103501941009491,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 202,
+   "K_obs": 0,
+   "null_mean": 0.44403295891210315,
+   "null_sd": 0.6276615522994458,
+   "z": -0.7074401120880879,
+   "p": 1.0000000000000002,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 202,
+   "K_obs": 1,
+   "null_mean": 0.6890691640630299,
+   "null_sd": 0.6843115988099008,
+   "z": 0.454370255418315,
+   "p": 0.5698230274765983,
+   "ratio": 1.4512331303632808,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ko-so-ta",
+     "p_chance": 0.4389516331604184
+    }
+   ],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 202,
+   "K_obs": 1,
+   "null_mean": 0.4089288919874631,
+   "null_sd": 0.4971622329118487,
+   "z": 1.188889800720923,
+   "p": 0.40619677571319984,
+   "ratio": 2.445412930203665,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs16"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 191,
+   "K_obs": 7,
+   "null_mean": 4.728861637806791,
+   "null_sd": 1.372239678886137,
+   "z": 1.655059533066934,
+   "p": 0.09791634214498597,
+   "ratio": 1.480271688229505,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "i-pe-ra-ta",
+     "p_chance": 0.005181345008846039
+    },
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "e-u-ka-ri",
+     "p_chance": 0.09082406575694701
+    },
+    {
+     "key": "e-u-me-ne",
+     "p_chance": 0.5073801951835253
+    },
+    {
+     "key": "ka-ra-ma-to",
+     "p_chance": 0.679664409545935
+    },
+    {
+     "key": "o-ro-me-no",
+     "p_chance": 0.849294310667509
+    },
+    {
+     "key": "e-ke-se-si",
+     "p_chance": 0.9993906136932219
+    }
+   ],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 191,
+   "K_obs": 0,
+   "null_mean": 0.37823635568314273,
+   "null_sd": 0.49314661410646915,
+   "z": -0.7669856080599236,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 191,
+   "K_obs": 2,
+   "null_mean": 0.8484346868638905,
+   "null_sd": 0.8049421887505658,
+   "z": 1.430618657128127,
+   "p": 0.19018099148505752,
+   "ratio": 2.3572822174358468,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pa-i-ti-ja",
+     "p_chance": 0.06832842840452547
+    },
+    {
+     "key": "ti-ta-ma-i",
+     "p_chance": 0.10570983543863344
+    }
+   ],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 191,
+   "K_obs": 2,
+   "null_mean": 1.7107662177338692,
+   "null_sd": 1.0684229699228662,
+   "z": 0.2707109360322081,
+   "p": 0.5482628363537878,
+   "ratio": 1.1690668071814385,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    },
+    {
+     "key": "a-ke-to-ro",
+     "p_chance": 0.37015359784691015
+    }
+   ],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.4132432883901829,
+   "null_sd": 0.6068294039691868,
+   "z": 0.9669220175751587,
+   "p": 0.35476932416179174,
+   "ratio": 2.419882011624599,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ri-ke-u",
+     "p_chance": 0.0871716870534518
+    }
+   ],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 191,
+   "K_obs": 0,
+   "null_mean": 0.5389599612634725,
+   "null_sd": 0.6938101296908381,
+   "z": -0.7768118944928537,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 191,
+   "K_obs": 1,
+   "null_mean": 0.5178145078008153,
+   "null_sd": 0.5657468769859946,
+   "z": 0.8522989906157653,
+   "p": 0.48287410096982586,
+   "ratio": 1.9311934774617483,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-ko-so-ta",
+     "p_chance": 0.4389516331604184
+    }
+   ],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 191,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs17"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 203,
+   "K_obs": 10,
+   "null_mean": 5.079162937685074,
+   "null_sd": 1.6869031779548018,
+   "z": 2.9170832841046277,
+   "p": 0.0072093019417527205,
+   "ratio": 1.9688283527595773,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "ra-pa-sa-ko",
+     "p_chance": 0.07824505082473932
+    },
+    {
+     "key": "e-u-ka-ri",
+     "p_chance": 0.09082406575694701
+    },
+    {
+     "key": "e-re-u-te-ro",
+     "p_chance": 0.12182423672787468
+    },
+    {
+     "key": "a-pi-ko-to",
+     "p_chance": 0.138474951243305
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "ke-sa-me-no",
+     "p_chance": 0.20647469129917784
+    },
+    {
+     "key": "a-ka-me-ne",
+     "p_chance": 0.48324397949123266
+    },
+    {
+     "key": "a-ke-re-se",
+     "p_chance": 0.7525594574557347
+    },
+    {
+     "key": "a-na-ka-te",
+     "p_chance": 0.8433219623604311
+    }
+   ],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.4903490664157819,
+   "null_sd": 0.5930262320373411,
+   "z": -0.826858981821408,
+   "p": 0.9999999999999998,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.1740694180636586,
+   "null_sd": 0.40517641385267167,
+   "z": -0.4296138968418653,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 203,
+   "K_obs": 1,
+   "null_mean": 1.470945871187125,
+   "null_sd": 1.0836089602093735,
+   "z": -0.4346086904782787,
+   "p": 0.8094368078306767,
+   "ratio": 0.6798346693702272,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    }
+   ],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.1648784209739449,
+   "null_sd": 0.40007958643746827,
+   "z": -0.41211405571105064,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.28547429178628825,
+   "null_sd": 0.5202056535708575,
+   "z": -0.5487719901287148,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 203,
+   "K_obs": 1,
+   "null_mean": 0.2872592607210137,
+   "null_sd": 0.5075954903660953,
+   "z": 1.4041510470570437,
+   "p": 0.26178365012090515,
+   "ratio": 3.481175846132948,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ti-ri-ti-ja",
+     "p_chance": 0.04460214924530026
+    }
+   ],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 203,
+   "K_obs": 0,
+   "null_mean": 0.003590598705258463,
+   "null_sd": 0.05983455065442928,
+   "z": -0.06000878532531718,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs18"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 212,
+   "K_obs": 11,
+   "null_mean": 4.294502775115411,
+   "null_sd": 1.6841648303230297,
+   "z": 3.981497003234801,
+   "p": 0.00042970357965445706,
+   "ratio": 2.56141410915828,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "di-da-ka-re",
+     "p_chance": 0.05857077288139878
+    },
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.060051889375151934
+    },
+    {
+     "key": "ku-pe-se-ro",
+     "p_chance": 0.07164963830923587
+    },
+    {
+     "key": "e-re-u-te-ra",
+     "p_chance": 0.08364468481975607
+    },
+    {
+     "key": "e-u-ka-ri",
+     "p_chance": 0.09082406575694701
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.12399568019077156
+    },
+    {
+     "key": "ke-re-ma-o",
+     "p_chance": 0.13885648099574965
+    },
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.1903433890661156
+    },
+    {
+     "key": "e-u-ko-me-no",
+     "p_chance": 0.2324314111017225
+    },
+    {
+     "key": "ka-ra-u-ko",
+     "p_chance": 0.4703819768665254
+    },
+    {
+     "key": "ka-ra-u-ro",
+     "p_chance": 0.4845218093207191
+    }
+   ],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 212,
+   "K_obs": 1,
+   "null_mean": 0.45067639305374585,
+   "null_sd": 0.5578361628578525,
+   "z": 0.9847400429043759,
+   "p": 0.41932268169995207,
+   "ratio": 2.218887022735056,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.06609121854767053
+    }
+   ],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 212,
+   "K_obs": 2,
+   "null_mean": 1.2498084478433031,
+   "null_sd": 0.9989947478355248,
+   "z": 0.7509464426936195,
+   "p": 0.36049953386104006,
+   "ratio": 1.6002452243391727,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ti-ta-ma-i",
+     "p_chance": 0.10570983543863344
+    },
+    {
+     "key": "e-ru-ta-ra",
+     "p_chance": 0.15866506544909698
+    }
+   ],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 212,
+   "K_obs": 1,
+   "null_mean": 0.31434367404873487,
+   "null_sd": 0.5433680121999549,
+   "z": 1.2618636183150018,
+   "p": 0.27704994213489953,
+   "ratio": 3.1812315072863946,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ka-ra-do-ro",
+     "p_chance": 0.014953264878968198
+    }
+   ],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 212,
+   "K_obs": 1,
+   "null_mean": 0.11992417687863344,
+   "null_sd": 0.33788739190125444,
+   "z": 2.6046423874216753,
+   "p": 0.11567741031921991,
+   "ratio": 8.338602157028165,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "a-na-i-ta",
+     "p_chance": 0.0011891917445154832
+    }
+   ],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 212,
+   "K_obs": 0,
+   "null_mean": 0.3728898542129656,
+   "null_sd": 0.572603260683771,
+   "z": -0.6512185309033716,
+   "p": 0.9999999999999997,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 212,
+   "K_obs": 0,
+   "null_mean": 0.0010175115356367836,
+   "null_sd": 0.03188222398001165,
+   "z": -0.03191469755292811,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LBs19"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 212,
+   "K_obs": 1,
+   "null_mean": 0.40213486209401783,
+   "null_sd": 0.4903288843038345,
+   "z": 1.219314539780431,
+   "p": 0.40213486209401783,
+   "ratio": 2.4867279469199643,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "e-re-pa-te",
+     "p_chance": 0.40213486209401783
+    }
+   ],
+   "corpus": "LBs19"
+  }
+ ],
+ "la_valued_tokens": 695,
+ "lb_tokens": 13941
+}

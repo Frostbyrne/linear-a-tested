@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below, and cite the underlying editions (GORILA; lineara.xyz; DAMOS)."
+title: "Linear A, tested: calibrated statistical tests of sign values and language-affiliation claims"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/Frostbyrne/linear-a-tested"
+url: "https://frostbyrne.github.io/linear-a-tested/"
+keywords: [Linear A, Linear B, Minoan, decipherment, Aegean scripts, statistics, power analysis]

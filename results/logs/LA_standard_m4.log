@@ -8,6 +8,8 @@ LA     exact    Georgian      K=   1 null=   0.36± 0.54 z=1.18 p=0.3288
 LA     exact    Hebrew        K=   0 null=   0.06± 0.25 z=-0.25 p=1.0000
 LA     exact    Hittite       K=   0 null=   0.00± 0.00 z=None p=1.0000
 LA     exact    Hungarian     K=   1 null=   0.55± 0.67 z=0.68 p=0.4534
+LA     exact    Hurrian       K=   0 null=   0.00± 0.00 z=None p=1.0000
+LA     exact    Luwian        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LA     exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
 LA     exact    OldGeorgian   K=   0 null=   0.00± 0.00 z=None p=1.0000
 LA     exact    OldPersian    K=   0 null=   0.00± 0.00 z=None p=1.0000
@@ -25,8 +27,10 @@ LA     skeleton Egyptian      K=   0 null=   0.33± 0.47 z=-0.71 p=1.0000
 LA     skeleton Etruscan      K=  11 null=   9.27± 1.82 z=0.95 p=0.2463
 LA     skeleton Georgian      K=  66 null=  71.37± 2.98 z=-1.8 p=0.9767
 LA     skeleton Hebrew        K=  58 null=  61.07± 3.64 z=-0.84 p=0.8373
-LA     skeleton Hittite       K=  11 null=   9.32± 1.84 z=0.91 p=0.2564
+LA     skeleton Hittite       K=  11 null=   8.62± 1.72 z=1.39 p=0.1338
 LA     skeleton Hungarian     K=  76 null=  79.28± 3.44 z=-0.95 p=0.8649
+LA     skeleton Hurrian       K=   1 null=   0.97± 0.17 z=0.17 p=0.9706
+LA     skeleton Luwian        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LA     skeleton Nahuatl       K=  26 null=  23.72± 2.47 z=0.92 p=0.2324
 LA     skeleton OldGeorgian   K=  17 null=  15.95± 2.21 z=0.48 p=0.3971
 LA     skeleton OldPersian    K=  15 null=  13.41± 2.16 z=0.74 p=0.3038

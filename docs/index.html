@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linear A, tested: what the corpus can and cannot tell us</title><style>
+:root{--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--grid:#e4e3df;--link:#1f63b8}
+a{color:var(--link)}
+@media (prefers-color-scheme: dark){:root{--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#3a3936;--link:#7fb2f0}}
+body{background:var(--surface);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem}
+h1{font-size:1.9rem;line-height:1.2} h2{margin-top:2.2rem;border-bottom:1px solid var(--grid);padding-bottom:.2rem}
+.lede{font-size:1.1rem;color:var(--ink2)} code{font-size:.9em}
+table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bottom:1px solid var(--grid);padding:.3rem .6rem;text-align:left}
+.chart{width:100%;height:auto;margin:.6rem 0} .grid{stroke:var(--grid);stroke-width:1} .ref{stroke:var(--ink2);stroke-dasharray:3 3}
+.tick{fill:var(--ink2);font-size:11px} .axis{fill:var(--ink2);font-size:12px} .lab{fill:var(--ink);font-size:12px}
+.box{border-left:3px solid #2a78d6;padding:.4rem .9rem;background:color-mix(in srgb,var(--surface),#2a78d6 6%)}
+</style></head><body>
+<h1>Linear A, tested</h1><p class="lede">Can the language behind the Minoan Linear A script be identified by comparing its words with the vocabularies of candidate languages? We built a calibrated test, checked it on Linear B (where the answer, Greek, is known), measured its power at Linear A's size, and applied it to the standard reading and to two published decipherments.</p>
+<div class="box"><b>Findings in brief</b><ol><li><b>The Linear B sound values do carry over to Linear A</b> (independent replication of Zolden 2026): Linear A words of 3+ signs read with Linear B values match 11 attested Linear B words vs 1.7 expected under frequency-preserving random value maps (z = 7.0, p &lt; 5e-05). Context alone recovers the true value of 13/48 signs in the top 5 of 73 candidates (null 3.7; p = 0.003).</li><li><b>Vocabulary matching cannot currently identify Linear A's language.</b> On the full Linear B corpus our pre-registered test finds Greek decisively (z = 8.1; every one of 20 unrelated lexicons |z| ≤ 2.1). But on a Linear B sample the size of the readable Linear A corpus, with <i>perfect</i> sign values, it detects Greek in only 6 of 20 replicates; with 20–30% wrong values almost never. Reaching 80% power would take about <b>5× more readable text with perfect values, ~20× if a fifth of the values are wrong</b> (control false-positive rate 3/1820).</li><li><b>Under that test, no language passes for Linear A</b> - not with the standard values, not with Di Mino's 2026 Semitic values, not with Revesz's 2017 Ugric values. Given the power analysis, this is <i>uninformative</i> about the true language - and that is the point: no lexical "decipherment" of Linear A can currently be statistically supported.</li><li><b>Lenient methods produce false decipherments.</b> Consonant-root ("skeleton") matching, the kind of root comparison common in Semitic-style readings, applied to <i>Linear B</i> - which is Greek - makes it look Semitic (Aramaic z = 6.3, Proto-Semitic 6.2, Akkadian 5.3) and even more Basque (z = 8.9), while Greek scores z = -1.0. Shorter (3-syllable) exact matches likewise flag unrelated languages. Under Di Mino's own value map, Basque out-scores every Semitic lexicon in skeleton mode.</li></ol></div>
+<h2>1. Data</h2><p>Linear A: the public-domain <a href="https://github.com/mwenge/lineara.xyz">lineara.xyz</a> tabulation (1,722 documents, transcriptions after GORILA), with the AB21/AB22 (sheep/goat) inversion identified by Tsirkas (2026) corrected in 12 documents. Sign identities are taken from Unicode code points, not from any editor's transliteration. Readable words (2+ signs, undamaged, all signs with a Linear B value): 695 tokens, 472 types. Linear B: the DĀMOS corpus (Aurora 2015; CC BY-NC-SA), 14,266 word tokens. Comparison lexicons: 21 languages from Wiktionary via kaikki.org, each rendered into Linear-B-style spelling by one fixed rule set (<code>src/aegean_spell.py</code>; e.g. Phaistos → pa-i-to, khalkeus → ka-ke-u, basileus → pa-si-re-u).</p>
+<h2>2. The positive control and the power problem</h2><p><b>Statistic.</b> K = number of corpus word types of ≥ 4 syllables whose reading is identical to a lexicon entry. <b>Null.</b> The expected K if the lexicon were replaced by pseudo-words of the same size and length profile generated from the lexicon's own syllable-trigram statistics (computed exactly; Monte-Carlo agreement checked). <b>Decision rule</b> (<a href="https://github.com/Frostbyrne/linear-a-tested/blob/master/PREREGISTRATION.md">pre-registered</a> before any Linear A run): p &lt; 0.05/21 and z above every other lexicon's z.</p>
+<svg viewBox="0 0 640 397" role="img" aria-label="z-scores per lexicon" class="chart">
+<text x="102" y="38" class="tick" text-anchor="end">Akkadian</text>
+<text x="102" y="55" class="tick" text-anchor="end">AncientGreek</text>
+<text x="102" y="72" class="tick" text-anchor="end">Aramaic</text>
+<text x="102" y="89" class="tick" text-anchor="end">Basque</text>
+<text x="102" y="106" class="tick" text-anchor="end">Egyptian</text>
+<text x="102" y="123" class="tick" text-anchor="end">Etruscan</text>
+<text x="102" y="140" class="tick" text-anchor="end">Georgian</text>
+<text x="102" y="157" class="tick" text-anchor="end">Hebrew</text>
+<text x="102" y="174" class="tick" text-anchor="end">Hittite</text>
+<text x="102" y="191" class="tick" text-anchor="end">Hungarian</text>
+<text x="102" y="208" class="tick" text-anchor="end">Hurrian</text>
+<text x="102" y="225" class="tick" text-anchor="end">Luwian</text>
+<text x="102" y="242" class="tick" text-anchor="end">Nahuatl</text>
+<text x="102" y="259" class="tick" text-anchor="end">OldGeorgian</text>
+<text x="102" y="276" class="tick" text-anchor="end">OldPersian</text>
+<text x="102" y="293" class="tick" text-anchor="end">ProtoSemitic</text>
+<text x="102" y="310" class="tick" text-anchor="end">Sanskrit</text>
+<text x="102" y="327" class="tick" text-anchor="end">Sumerian</text>
+<text x="102" y="344" class="tick" text-anchor="end">Syriac</text>
+<text x="102" y="361" class="tick" text-anchor="end">Tamil</text>
+<text x="102" y="378" class="tick" text-anchor="end">Ugaritic</text>
+<text x="242.5" y="14" class="lab" text-anchor="middle">Linear B (Greek) - full corpus</text>
+<line x1="176.53846153846155" x2="176.53846153846155" y1="24" y2="391" class="grid"/><text x="176.53846153846155" y="397" class="tick" text-anchor="middle">z=0</text>
+<line x1="270.7692307692308" x2="270.7692307692308" y1="24" y2="391" class="grid"/><text x="270.7692307692308" y="397" class="tick" text-anchor="middle">z=5</text>
+<line x1="365.0" x2="365.0" y1="24" y2="391" class="grid"/><text x="365.0" y="397" class="tick" text-anchor="middle">z=10</text>
+<circle cx="176.5" cy="34" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Akkadian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="329.1" cy="51" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>AncientGreek: K=86 matches vs 45.46 expected, z=8.10, p=1.5e-13</title></circle>
+<circle cx="165.3" cy="68" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Aramaic: K=0 matches vs 0.29 expected, z=-0.60, p=1</title></circle>
+<circle cx="176.8" cy="85" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Basque: K=2 matches vs 1.98 expected, z=0.02, p=0.65</title></circle>
+<circle cx="176.5" cy="102" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Egyptian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="176.5" cy="119" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Etruscan: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="173.5" cy="136" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Georgian: K=3 matches vs 3.28 expected, z=-0.16, p=0.65</title></circle>
+<circle cx="202.1" cy="153" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hebrew: K=4 matches vs 2.21 expected, z=1.36, p=0.16</title></circle>
+<circle cx="196.6" cy="170" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hittite: K=1 matches vs 0.47 expected, z=1.07, p=0.47</title></circle>
+<circle cx="160.6" cy="187" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hungarian: K=8 matches vs 10.35 expected, z=-0.84, p=0.85</title></circle>
+<circle cx="176.5" cy="204" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hurrian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="176.5" cy="221" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Luwian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="166.8" cy="238" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Nahuatl: K=1 matches vs 1.52 expected, z=-0.52, p=0.84</title></circle>
+<circle cx="176.5" cy="255" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>OldGeorgian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="206.9" cy="272" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>OldPersian: K=1 matches vs 0.28 expected, z=1.61, p=0.28</title></circle>
+<circle cx="176.5" cy="289" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>ProtoSemitic: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="196.4" cy="306" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Sanskrit: K=5 matches vs 3.32 expected, z=1.06, p=0.22</title></circle>
+<circle cx="176.5" cy="323" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Sumerian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="196.5" cy="340" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Syriac: K=1 matches vs 0.43 expected, z=1.06, p=0.41</title></circle>
+<circle cx="216.7" cy="357" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Tamil: K=9 matches vs 5.10 expected, z=2.13, p=0.039</title></circle>
+<circle cx="176.5" cy="374" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Ugaritic: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<text x="507.5" y="14" class="lab" text-anchor="middle">Linear A - standard values</text>
+<line x1="441.53846153846155" x2="441.53846153846155" y1="24" y2="391" class="grid"/><text x="441.53846153846155" y="397" class="tick" text-anchor="middle">z=0</text>
+<line x1="535.7692307692307" x2="535.7692307692307" y1="24" y2="391" class="grid"/><text x="535.7692307692307" y="397" class="tick" text-anchor="middle">z=5</text>
+<line x1="630.0" x2="630.0" y1="24" y2="391" class="grid"/><text x="630.0" y="397" class="tick" text-anchor="middle">z=10</text>
+<circle cx="441.5" cy="34" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Akkadian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="457.6" cy="51" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>AncientGreek: K=2 matches vs 1.22 expected, z=0.85, p=0.35</title></circle>
+<circle cx="441.5" cy="68" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Aramaic: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="438.8" cy="85" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Basque: K=0 matches vs 0.02 expected, z=-0.15, p=1</title></circle>
+<circle cx="441.5" cy="102" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Egyptian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="441.5" cy="119" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Etruscan: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="463.7" cy="136" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Georgian: K=1 matches vs 0.36 expected, z=1.18, p=0.33</title></circle>
+<circle cx="436.7" cy="153" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hebrew: K=0 matches vs 0.06 expected, z=-0.25, p=1</title></circle>
+<circle cx="441.5" cy="170" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hittite: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="454.3" cy="187" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hungarian: K=1 matches vs 0.55 expected, z=0.68, p=0.45</title></circle>
+<circle cx="441.5" cy="204" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Hurrian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="441.5" cy="221" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Luwian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="441.5" cy="238" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Nahuatl: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="441.5" cy="255" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>OldGeorgian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="441.5" cy="272" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>OldPersian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="441.5" cy="289" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>ProtoSemitic: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="421.5" cy="306" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Sanskrit: K=0 matches vs 0.95 expected, z=-1.06, p=1</title></circle>
+<circle cx="441.5" cy="323" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Sumerian: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+<circle cx="436.3" cy="340" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Syriac: K=0 matches vs 0.07 expected, z=-0.28, p=1</title></circle>
+<circle cx="432.6" cy="357" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Tamil: K=0 matches vs 0.20 expected, z=-0.47, p=1</title></circle>
+<circle cx="441.5" cy="374" r="5" fill="#8a8984" stroke="var(--surface)" stroke-width="2"><title>Ugaritic: K=0 matches vs 0.00 expected, z=0.00, p=1</title></circle>
+</svg>
+<p>Greek (blue) stands alone on Linear B. On Linear A nothing stands out. Hover a dot for numbers.</p>
+<p><b>Power.</b> We drew Linear B samples matching the readable Linear A corpus (and multiples of it), optionally scrambling a fraction of sign values to mimic imperfect value transfer, and asked how often the same rule detects Greek (20 replicates per point; 7 unrelated control lexicons in each).</p>
+<svg viewBox="0 0 640 300" role="img" aria-label="Detection power versus corpus size" class="chart">
+<line x1="56" x2="490" y1="256" y2="256" class="grid"/><text x="48" y="260" class="tick" text-anchor="end">0%</text>
+<line x1="56" x2="490" y1="197.0" y2="197.0" class="grid"/><text x="48" y="201.0" class="tick" text-anchor="end">25%</text>
+<line x1="56" x2="490" y1="138.0" y2="138.0" class="grid"/><text x="48" y="142.0" class="tick" text-anchor="end">50%</text>
+<line x1="56" x2="490" y1="79.0" y2="79.0" class="grid"/><text x="48" y="83.0" class="tick" text-anchor="end">75%</text>
+<line x1="56" x2="490" y1="20" y2="20" class="grid"/><text x="48" y="24" class="tick" text-anchor="end">100%</text>
+<text x="56.0" y="274" class="tick" text-anchor="middle">1×</text>
+<text x="156.41814451133547" y="274" class="tick" text-anchor="middle">2×</text>
+<text x="289.16371097732906" y="274" class="tick" text-anchor="middle">5×</text>
+<text x="389.5818554886646" y="274" class="tick" text-anchor="middle">10×</text>
+<text x="490.0" y="274" class="tick" text-anchor="middle">20×</text>
+<text x="273.0" y="294" class="axis" text-anchor="middle">corpus size (multiples of the readable Linear A corpus)</text>
+<line x1="56.0" x2="56.0" y1="20" y2="256" class="ref"/><text x="60.0" y="30" class="tick">Linear A today</text>
+<path d="M56.0,185.2 L156.4,149.8 L289.2,20.0 L389.6,20.0 L490.0,20.0" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="56.0" cy="185.2" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>perfect sign values, 1× corpus: Greek detected in 6/20 replicates; control false positives 0/140</title></circle>
+<circle cx="156.4" cy="149.8" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>perfect sign values, 2× corpus: Greek detected in 9/20 replicates; control false positives 1/140</title></circle>
+<circle cx="289.2" cy="20.0" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>perfect sign values, 5× corpus: Greek detected in 20/20 replicates; control false positives 0/140</title></circle>
+<circle cx="389.6" cy="20.0" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>perfect sign values, 10× corpus: Greek detected in 20/20 replicates; control false positives 0/140</title></circle>
+<circle cx="490.0" cy="20.0" r="5" fill="#2a78d6" stroke="var(--surface)" stroke-width="2"><title>perfect sign values, 20× corpus: Greek detected in 20/20 replicates; control false positives 0/140</title></circle>
+<text x="500.0" y="24.0" class="lab">perfect sign values</text>
+<path d="M56.0,244.2 L156.4,232.4 L289.2,161.6 L389.6,102.6 L490.0,67.2" fill="none" stroke="#eb6834" stroke-width="2"/>
+<circle cx="56.0" cy="244.2" r="5" fill="#eb6834" stroke="var(--surface)" stroke-width="2"><title>20% of values wrong, 1× corpus: Greek detected in 1/20 replicates; control false positives 0/140</title></circle>
+<circle cx="156.4" cy="232.4" r="5" fill="#eb6834" stroke="var(--surface)" stroke-width="2"><title>20% of values wrong, 2× corpus: Greek detected in 2/20 replicates; control false positives 0/140</title></circle>
+<circle cx="289.2" cy="161.6" r="5" fill="#eb6834" stroke="var(--surface)" stroke-width="2"><title>20% of values wrong, 5× corpus: Greek detected in 8/20 replicates; control false positives 0/140</title></circle>
+<circle cx="389.6" cy="102.6" r="5" fill="#eb6834" stroke="var(--surface)" stroke-width="2"><title>20% of values wrong, 10× corpus: Greek detected in 13/20 replicates; control false positives 2/140</title></circle>
+<circle cx="490.0" cy="67.2" r="5" fill="#eb6834" stroke="var(--surface)" stroke-width="2"><title>20% of values wrong, 20× corpus: Greek detected in 16/20 replicates; control false positives 0/140</title></circle>
+<text x="500.0" y="71.19999999999999" class="lab">20% of values wrong</text>
+</svg>
+<table><thead><tr><th>sign values scrambled</th><th>Greek detected (Linear-A-sized corpus)</th><th>control false positives</th></tr></thead><tbody><tr><td>0%</td><td>6/20</td><td>0/140</td></tr><tr><td>10%</td><td>3/20</td><td>0/140</td></tr><tr><td>20%</td><td>1/20</td><td>0/140</td></tr><tr><td>30%</td><td>0/20</td><td>0/140</td></tr><tr><td>50%</td><td>0/20</td><td>0/140</td></tr></tbody></table>
+<h2>3. Linear A under the pre-registered test</h2>
+<table><thead><tr><th>value map</th><th>signs valued</th><th>readable types ≥4 syll.</th><th>passes</th><th>lowest p (uncorrected)</th></tr></thead><tbody><tr><td>Linear B values</td><td>58</td><td>147</td><td>none</td><td>Georgian K=1 (exp. 0.36, p=0.33); AncientGreek K=2 (exp. 1.22, p=0.35); Hungarian K=1 (exp. 0.55, p=0.45)</td></tr><tr><td>Di Mino 2026 (Semitic)</td><td>84</td><td>166</td><td>none</td><td>Basque K=1 (exp. 0.02, p=0.024); Hungarian K=2 (exp. 0.64, p=0.12); Georgian K=1 (exp. 0.36, p=0.33)</td></tr><tr><td>Revesz 2017 (Ugric)</td><td>52</td><td>73</td><td>none</td><td>AncientGreek K=1 (exp. 0.16, p=0.16); Georgian K=0 (exp. 0.00, p=1); Akkadian K=0 (exp. 0.00, p=1)</td></tr></tbody></table>
+<h2>4. Why lenient tests mislead (descriptive, not used for decisions)</h2>
+<p>Linear B (Greek!) under consonant-root matching - most lexicons except Greek "match":</p><table><thead><tr><th>lexicon</th><th>K</th><th>expected</th><th>z</th></tr></thead><tbody><tr><td>Basque</td><td>498</td><td>423.5</td><td>8.9</td></tr><tr><td>Aramaic</td><td>276</td><td>226.6</td><td>6.3</td></tr><tr><td>ProtoSemitic</td><td>107</td><td>77.1</td><td>6.2</td></tr><tr><td>Syriac</td><td>402</td><td>349.5</td><td>5.7</td></tr><tr><td>Akkadian</td><td>215</td><td>179.4</td><td>5.3</td></tr><tr><td>Sumerian</td><td>167</td><td>136.5</td><td>5.2</td></tr><tr><td>Hungarian</td><td>1068</td><td>1012.0</td><td>4.7</td></tr><tr><td>OldPersian</td><td>189</td><td>155.9</td><td>4.2</td></tr><tr><td>…</td><td></td><td></td><td></td></tr><tr><td>Sanskrit</td><td>839</td><td>821.1</td><td>1.4</td></tr><tr><td>AncientGreek</td><td>606</td><td>612.2</td><td>-1.0</td></tr></tbody></table>
+<p>Linear B, 3-syllable matches, trigram null - unrelated languages look "significant":</p><table><thead><tr><th>lexicon</th><th>K</th><th>expected</th><th>z</th></tr></thead><tbody><tr><td>AncientGreek</td><td>451</td><td>271.0</td><td>18.1</td></tr><tr><td>Hungarian</td><td>247</td><td>171.5</td><td>8.8</td></tr><tr><td>Sanskrit</td><td>90</td><td>56.8</td><td>6.8</td></tr><tr><td>Tamil</td><td>87</td><td>55.8</td><td>6.1</td></tr><tr><td>Hebrew</td><td>111</td><td>75.3</td><td>5.9</td></tr><tr><td>Basque</td><td>59</td><td>38.3</td><td>4.5</td></tr><tr><td>Syriac</td><td>24</td><td>14.2</td><td>3.8</td></tr><tr><td>Georgian</td><td>88</td><td>66.5</td><td>3.5</td></tr></tbody></table>
+<p>Linear A read with Di Mino's values, consonant-root matching (≥2 consonants) - the Semitic lexicons do not lead:</p><table><thead><tr><th>lexicon</th><th>K</th><th>expected</th><th>z</th><th>p</th></tr></thead><tbody><tr><td>Basque</td><td>174</td><td>149.5</td><td>5.38</td><td>8e-08</td></tr><tr><td>ProtoSemitic</td><td>37</td><td>26.0</td><td>4.20</td><td>3e-06</td></tr><tr><td>Akkadian</td><td>90</td><td>73.9</td><td>4.01</td><td>4e-05</td></tr><tr><td>Sanskrit</td><td>222</td><td>204.2</td><td>3.67</td><td>0.0002</td></tr><tr><td>Nahuatl</td><td>106</td><td>91.9</td><td>3.48</td><td>0.0004</td></tr><tr><td>Aramaic</td><td>98</td><td>84.3</td><td>3.17</td><td>0.001</td></tr><tr><td>Sumerian</td><td>65</td><td>53.6</td><td>3.12</td><td>0.001</td></tr><tr><td>Syriac</td><td>128</td><td>114.7</td><td>3.04</td><td>0.002</td></tr><tr><td>Hittite</td><td>51</td><td>42.1</td><td>2.69</td><td>0.005</td></tr><tr><td>OldGeorgian</td><td>80</td><td>70.3</td><td>2.36</td><td>0.01</td></tr></tbody></table>
+<h2>5. Other results</h2><ul><li><b>Knossos enrichment</b> (replicates Zolden 2026 qualitatively): Linear B tokens of forms shared with Linear A come 78% from Knossos vs 51% for length-matched forms (p = 0.021) - but chance look-alikes under random value maps also lean to Knossos (61%, p = 0.08), so the enrichment is suggestive, not established.</li><li><b>KU-RO arithmetic</b>: 7/11 undamaged totals balance exactly (cf. the more detailed audits of deemkeen and liamepstein, 2026). Corazza et al.'s fraction values balance 1 of 2 fraction-bearing undamaged sections vs 0.06 for permuted values (p = 0.06) - too few sections for a test.</li><li><b>Morphology.</b> An edge-alternation test (prefix vs suffix) failed its positive control (it does not detect Greek suffixing in Linear B) and is not reported as evidence.</li></ul>
+<p><b>Context-based value proposals for unvalued signs</b> (calibrated: on valued signs the true value lands in the top 5 about 27% of the time, so treat these as weak priors, not readings):</p>
+<table><thead><tr><th>sign</th><th>occurrences</th><th>top-5 candidate values</th></tr></thead><tbody><tr><td>AB56</td><td>24</td><td>mi, ru, tu, pa, su</td></tr><tr><td>A301</td><td>24</td><td>je, se, ze, ra, na</td></tr><tr><td>AB79</td><td>19</td><td>mi, do, ma, tu, su</td></tr><tr><td>AB65</td><td>16</td><td>ro, so, na, ta, mo</td></tr><tr><td>A306</td><td>9</td><td>ku, ka, wa, me, a3</td></tr><tr><td>AB86</td><td>7</td><td>po, do, ku, a, pa</td></tr><tr><td>A310</td><td>6</td><td>ra2, da, dwo, ra, mo</td></tr><tr><td>A305</td><td>5</td><td>to, u, ko, te, ne</td></tr></tbody></table>
+<h2>6. Limitations</h2><ul><li>Wiktionary lexicons are uneven (Luwian 57, Hurrian 17 entries; Hungarian and Greek tens of thousands) - small lexicons have little power, and modern Hungarian/Hebrew are proxies for the ancient stages claimants invoke.</li><li>One fixed spelling rule set is applied to all languages; it was validated on Greek only.</li><li>The Linear B sample is a generous stand-in for Linear A: its long words are more numerous (≈200 vs 147 types of ≥4 syllables), so real Linear A power is if anything lower.</li><li>Claim value maps were transcribed from the claimants' public materials; errors are possible and correctable (data/claims/).</li></ul>
+<h2>7. Reproduce</h2><p><code>python -I src/corpus.py; python -I src/exp1_value_transfer.py; ... ; NGRAM=3 python -I src/exp3_tribunal.py --corpus LB --minsyl 4 --out x.json</code> - or run the <code>experiments</code> GitHub Actions workflow. Code MIT; data under source licences (see LICENSE). Repository: <a href="https://github.com/Frostbyrne/linear-a-tested">github.com/Frostbyrne/linear-a-tested</a>.</p>
+<h2>Prior work and credits</h2><p>GORILA (Godart &amp; Olivier); lineara.xyz (R. Mwenge); DĀMOS (F. Aurora); SigLA (Salgarella &amp; Castellan); Tsirkas 2026 (AB21/22 correction); Zolden &amp; Claude 2026 (DecipherLinearA: value-transfer and onomastic permutation tests, replicated here); Corazza et al. 2021 (fractions); Steele &amp; Meißner 2017; Davis 2026; Barber 1974 (decipherment thresholds); Di Mino 2026 (kaphtor, CC BY 4.0); Revesz 2017; kaikki.org/Wiktextract.</p><p style="color:var(--ink2);font-size:.85rem">Built with AI assistance (Claude). All statistics reproduce from code in the repository.</p></body></html>

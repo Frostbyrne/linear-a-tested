@@ -1,0 +1,42 @@
+LB     exact    Akkadian      K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    AncientGreek  K=  86 null=  45.46± 5.01 z=8.1 p=0.0000
+LB     exact    Aramaic       K=   0 null=   0.29± 0.49 z=-0.6 p=1.0000
+LB     exact    Basque        K=   2 null=   1.98± 1.07 z=0.02 p=0.6478
+LB     exact    Egyptian      K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    Etruscan      K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    Georgian      K=   3 null=   3.28± 1.70 z=-0.16 p=0.6516
+LB     exact    Hebrew        K=   4 null=   2.21± 1.31 z=1.36 p=0.1591
+LB     exact    Hittite       K=   1 null=   0.47± 0.50 z=1.07 p=0.4677
+LB     exact    Hungarian     K=   8 null=  10.35± 2.79 z=-0.84 p=0.8484
+LB     exact    Hurrian       K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    Luwian        K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    Nahuatl       K=   1 null=   1.52± 1.01 z=-0.52 p=0.8437
+LB     exact    OldGeorgian   K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    OldPersian    K=   1 null=   0.28± 0.45 z=1.61 p=0.2784
+LB     exact    ProtoSemitic  K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    Sanskrit      K=   5 null=   3.32± 1.59 z=1.06 p=0.2188
+LB     exact    Sumerian      K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     exact    Syriac        K=   1 null=   0.43± 0.54 z=1.06 p=0.4130
+LB     exact    Tamil         K=   9 null=   5.10± 1.83 z=2.13 p=0.0389
+LB     exact    Ugaritic      K=   0 null=   0.00± 0.00 z=None p=1.0000
+LB     skeleton Akkadian      K= 215 null= 179.41± 6.72 z=5.29 p=0.0000
+LB     skeleton AncientGreek  K= 606 null= 612.16± 6.31 z=-0.98 p=0.8543
+LB     skeleton Aramaic       K= 276 null= 226.61± 7.81 z=6.33 p=0.0000
+LB     skeleton Basque        K= 498 null= 423.45± 8.40 z=8.87 p=0.0000
+LB     skeleton Egyptian      K=  39 null=  29.46± 3.36 z=2.84 p=0.0033
+LB     skeleton Etruscan      K= 130 null= 111.16± 5.74 z=3.28 p=0.0007
+LB     skeleton Georgian      K= 784 null= 761.81± 9.34 z=2.38 p=0.0101
+LB     skeleton Hebrew        K= 800 null= 779.28±12.10 z=1.71 p=0.0474
+LB     skeleton Hittite       K= 137 null= 119.05± 6.36 z=2.82 p=0.0032
+LB     skeleton Hungarian     K=1068 null=1012.05±11.86 z=4.72 p=0.0000
+LB     skeleton Hurrian       K=  16 null=  11.28± 1.77 z=2.66 p=0.0032
+LB     skeleton Luwian        K=  40 null=  28.09± 3.35 z=3.55 p=0.0003
+LB     skeleton Nahuatl       K= 342 null= 311.23± 8.76 z=3.51 p=0.0003
+LB     skeleton OldGeorgian   K= 262 null= 228.75± 8.42 z=3.95 p=0.0001
+LB     skeleton OldPersian    K= 189 null= 155.92± 7.82 z=4.23 p=0.0000
+LB     skeleton ProtoSemitic  K= 107 null=  77.08± 4.86 z=6.16 p=0.0000
+LB     skeleton Sanskrit      K= 839 null= 821.11±12.61 z=1.42 p=0.0841
+LB     skeleton Sumerian      K= 167 null= 136.53± 5.82 z=5.23 p=0.0000
+LB     skeleton Syriac        K= 402 null= 349.48± 9.22 z=5.7 p=0.0000
+LB     skeleton Tamil         K= 651 null= 626.23±10.15 z=2.44 p=0.0084
+LB     skeleton Ugaritic      K=  28 null=  20.05± 2.31 z=3.45 p=0.0001

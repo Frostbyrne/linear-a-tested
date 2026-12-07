@@ -1,0 +1,26 @@
+{'doc': 'HT9a', 'n_entries': 7, 'sum': '31', 'total': '127/4', 'balances': False, 'damaged': False, 'uses_fractions': True}
+{'doc': 'HT9b', 'n_entries': 7, 'sum': '24', 'total': '24', 'balances': True, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT11a', 'n_entries': 2, 'sum': '3', 'total': '10', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT11b', 'n_entries': 5, 'sum': '180', 'total': '180', 'balances': True, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT13', 'n_entries': 5, 'sum': '251/2', 'total': '261/2', 'balances': False, 'damaged': True, 'uses_fractions': True}
+{'doc': 'HT25b', 'n_entries': 2, 'sum': '52', 'total': '52', 'balances': True, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT27a', 'n_entries': 7, 'sum': '272', 'total': '335', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT88', 'n_entries': 6, 'sum': '6', 'total': '6', 'balances': True, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT89', 'n_entries': 5, 'sum': '87', 'total': '87', 'balances': True, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT94a', 'n_entries': 5, 'sum': '111', 'total': '110', 'balances': False, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT94b', 'n_entries': 5, 'sum': '5', 'total': '5', 'balances': True, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT100', 'n_entries': 5, 'sum': '93', 'total': '97', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT102', 'n_entries': 6, 'sum': '1037', 'total': '1060', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT104', 'n_entries': 3, 'sum': '95', 'total': '95', 'balances': True, 'damaged': False, 'uses_fractions': True}
+{'doc': 'HT109', 'n_entries': 1, 'sum': '4', 'total': '129', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT110a', 'n_entries': 2, 'sum': '21', 'total': '0', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT117a', 'n_entries': 10, 'sum': '10', 'total': '10', 'balances': True, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT118', 'n_entries': 7, 'sum': '50', 'total': '30', 'balances': False, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT119', 'n_entries': 9, 'sum': '159', 'total': '160', 'balances': False, 'damaged': False, 'uses_fractions': False}
+{'doc': 'HT122a', 'n_entries': 14, 'sum': '18', 'total': '31', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT122b', 'n_entries': 4, 'sum': '8', 'total': '65', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'doc': 'HT123+124a', 'n_entries': 12, 'sum': '1457/12', 'total': '187/2', 'balances': False, 'damaged': True, 'uses_fractions': True}
+{'doc': 'HT123+124b', 'n_entries': 8, 'sum': '1723/60', 'total': '20', 'balances': False, 'damaged': True, 'uses_fractions': True}
+{'doc': 'HT127b', 'n_entries': 6, 'sum': '292', 'total': '292', 'balances': True, 'damaged': False, 'uses_fractions': False}
+{'doc': 'PH(?)31a', 'n_entries': 4, 'sum': '4', 'total': '1', 'balances': False, 'damaged': True, 'uses_fractions': False}
+{'n_kuro_sections': 25, 'n_undamaged': 11, 'undamaged_balancing': 7, 'undamaged_with_fractions': 2, 'undamaged_with_fractions_balancing': 1, 'fraction_perm': {'obs': 1, 'null_mean': 0.0632, 'null_max': 1, 'p': 0.0633873225354929}}

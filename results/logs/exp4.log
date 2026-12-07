@@ -1,0 +1,23 @@
+{
+ "n_matched": 42,
+ "kn_token_share": 0.7806451612903226,
+ "kn_tokens": 121,
+ "tokens": 155,
+ "kn_only_form_share": 0.6428571428571429,
+ "baseline_all_lb_kn_token_share": 0.4037938210340964,
+ "baseline_all_lb_kn_only_form_share": 0.4173710904480135,
+ "value_perm": {
+  "n": 5000,
+  "kn_token_share_mean": 0.6090793671177117,
+  "p_token_share": 0.07818436312737452,
+  "kn_only_form_share_mean": 0.5613489943253885,
+  "p_kn_only_form_share": 0.1943611277744451
+ },
+ "length_matched_forms": {
+  "n": 5000,
+  "kn_token_share_mean": 0.5100105513967081,
+  "p_token_share": 0.020595880823835233,
+  "kn_only_form_share_mean": 0.5183571428571428,
+  "p_kn_only_form_share": 0.06758648270345931
+ }
+}
