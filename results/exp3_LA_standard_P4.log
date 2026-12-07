@@ -23,3 +23,16 @@ LA     skeleton Aramaic       K=  23 null=  18.94± 2.47 z=1.64 p=0.0749
 LA     skeleton Basque        K=  54 null=  45.50± 2.92 z=2.91 p=0.0036
 LA     skeleton Egyptian      K=   0 null=   0.33± 0.47 z=-0.71 p=1.0000
 LA     skeleton Etruscan      K=  11 null=   9.27± 1.82 z=0.95 p=0.2463
+LA     skeleton Georgian      K=  66 null=  71.37± 2.98 z=-1.8 p=0.9767
+LA     skeleton Hebrew        K=  58 null=  61.07± 3.64 z=-0.84 p=0.8373
+LA     skeleton Hittite       K=  11 null=   9.32± 1.84 z=0.91 p=0.2564
+LA     skeleton Hungarian     K=  76 null=  79.28± 3.44 z=-0.95 p=0.8649
+LA     skeleton Nahuatl       K=  26 null=  23.72± 2.47 z=0.92 p=0.2324
+LA     skeleton OldGeorgian   K=  17 null=  15.95± 2.21 z=0.48 p=0.3971
+LA     skeleton OldPersian    K=  15 null=  13.41± 2.16 z=0.74 p=0.3038
+LA     skeleton ProtoSemitic  K=   6 null=   3.70± 1.08 z=2.12 p=0.0377
+LA     skeleton Sanskrit      K=  69 null=  62.02± 3.62 z=1.93 p=0.0371
+LA     skeleton Sumerian      K=  15 null=  11.91± 1.80 z=1.72 p=0.0712
+LA     skeleton Syriac        K=  28 null=  28.28± 2.59 z=-0.11 p=0.6152
+LA     skeleton Tamil         K=  36 null=  38.07± 2.47 z=-0.84 p=0.8520
+LA     skeleton Ugaritic      K=   3 null=   2.28± 0.70 z=1.03 p=0.4180

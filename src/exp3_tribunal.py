@@ -287,6 +287,7 @@ def main():
     ap.add_argument('--minsyl', type=int, default=3)
     ap.add_argument('--R', type=int, default=0)
     ap.add_argument('--scramble', type=float, default=0.0)  # LBs: fraction of sign values scrambled
+    ap.add_argument('--mult', type=float, default=1.0)    # LBs: corpus size as a multiple of Linear A
     ap.add_argument('--reps', type=int, default=1)          # LBs: number of subsample replicates
     ap.add_argument('--seed', type=int, default=20261206)
     ap.add_argument('--out', required=True)
@@ -309,10 +310,11 @@ def main():
             yield 'LB', collections.Counter({f: n for f, n in lb_tokens() if n > 0})
         elif a.corpus == 'LBs':
             la_tok = sum(la_types(standard_map(), 2).values())
+            results['la_valued_tokens'] = la_tok; results['lb_tokens'] = sum(n for _, n in lb_tokens())
             toks = lb_tokens()
             pool = [f for f, n in toks for _ in range(n)]
             for rep in range(a.reps):
-                samp = collections.Counter(rng.sample(pool, min(la_tok, len(pool))))
+                samp = collections.Counter(rng.sample(pool, min(int(la_tok * a.mult), len(pool))))
                 if a.scramble > 0:
                     sy = sorted({s for f in samp for s in f.split('-')})
                     k = int(round(a.scramble * len(sy)))

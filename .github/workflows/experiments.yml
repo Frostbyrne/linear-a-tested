@@ -17,6 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         group: [values, tribunal, power]
+        # size sweep runs inside 'power'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +34,9 @@ jobs:
             values)
               N_PERM=20000 python -I src/exp1_value_transfer.py > out/exp1.log
               N_PERM=1000 python -I src/exp2_context.py > out/exp2.log
-              cp results/exp1_value_transfer.json results/exp2_context.json out/ ;;
+              N_PERM=5000 python -I src/exp4_knossos.py > out/exp4.log
+              N_PERM=5000 python -I src/exp5_kuro.py > out/exp5.log
+              cp results/exp1_value_transfer.json results/exp2_context.json results/exp4_knossos.json results/exp5_kuro.json out/ ;;
             tribunal)
               for ms in 3 4; do
                 python -I src/exp3_tribunal.py --corpus LB --minsyl $ms --modes exact,skeleton --out out/exp3_LB_control_n3_m$ms.json > out/LB_m$ms.log
@@ -48,7 +51,11 @@ jobs:
               for sc in 0 0.1 0.2 0.3 0.5; do
                 python -I src/exp3_tribunal.py --corpus LBs --scramble $sc --reps 20 --minsyl 4 --modes exact \
                   --langs AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl --out out/exp3_power_s$sc.json > out/power_s$sc.log
-              done ;;
+              done
+              for mu in 2 5 10 20; do for sc in 0 0.2; do
+                python -I src/exp3_tribunal.py --corpus LBs --mult $mu --scramble $sc --reps 20 --minsyl 4 --modes exact \
+                  --langs AncientGreek,Basque,Tamil,Hungarian,Hebrew,Georgian,Sanskrit,Nahuatl --out out/exp3_size_m${mu}_s$sc.json > out/size_m${mu}_s$sc.log
+              done; done ;;
           esac
       - uses: actions/upload-artifact@v4
         if: always()

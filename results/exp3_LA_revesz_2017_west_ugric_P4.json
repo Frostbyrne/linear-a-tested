@@ -1,0 +1,3159 @@
+{
+ "args": {
+  "corpus": "LA",
+  "map": "data/claims/revesz_2017_west_ugric.json",
+  "langs": "all",
+  "modes": "exact,skeleton",
+  "minsyl": 4,
+  "R": 0,
+  "scramble": 0.0,
+  "reps": 1,
+  "seed": 20261206,
+  "out": "results/exp3_LA_revesz_2017_west_ugric_P4.json"
+ },
+ "runs": [
+  {
+   "lang": "Akkadian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 558,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32294,
+   "corpus_types": 73,
+   "K_obs": 1,
+   "null_mean": 0.15648559423116315,
+   "null_sd": 0.36712874056056827,
+   "z": 2.297598396902613,
+   "p": 0.15509652023397477,
+   "ratio": 6.390364588594546,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pe-ne-ta-i",
+     "p_chance": 0.14719549628786321
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Aramaic",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 738,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Basque",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 12403,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Egyptian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 69,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Etruscan",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 288,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 19311,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0017560581779436646,
+   "null_sd": 0.04188867151464434,
+   "z": -0.041922030812787746,
+   "p": 0.9999999999999999,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.009717037940383033,
+   "null_sd": 0.09809493928867172,
+   "z": -0.09905748462505226,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hittite",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 313,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 39528,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.03856634740418485,
+   "null_sd": 0.19294216152034058,
+   "z": -0.19988553616426166,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 3275,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldGeorgian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 589,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldPersian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 365,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "ProtoSemitic",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 118,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6608,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sumerian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 437,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Syriac",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 1252,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 6871,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.29116047189315064,
+   "null_sd": 0.4940634255144264,
+   "z": -0.5893180042420463,
+   "p": 1.0,
+   "ratio": 0.0,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Ugaritic",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 32,
+   "corpus_types": 73,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "hits": [],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Akkadian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 557,
+   "corpus_types": 98,
+   "K_obs": 22,
+   "null_mean": 19.6860265002536,
+   "null_sd": 1.9527448249649864,
+   "z": 1.1849850887649338,
+   "p": 0.17485065464622934,
+   "ratio": 1.117543959402706,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "knp",
+     "p_chance": 0.2086478260507706
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.3889013542382176
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.4347754204702303
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.49505230916097587
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.5941868758367737
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.641317799285379
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.6676172109325096
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.7245887137543949
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.7793851244427946
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.7969677222868482
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.8624254258375053
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.8874199880101417
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9158664321787344
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.957018004152759
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9619971972204922
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9659658543441725
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9660591286101081
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9813064113405501
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9977244443552452
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9981573403038259
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999984702793634
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999326417149
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "AncientGreek",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 32250,
+   "corpus_types": 98,
+   "K_obs": 67,
+   "null_mean": 67.36418090631895,
+   "null_sd": 1.9528764177049562,
+   "z": -0.1864843586707548,
+   "p": 0.6738733752403263,
+   "ratio": 0.9945938494104841,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "psrw",
+     "p_chance": 0.24196270630504624
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.42121627939087747
+    },
+    {
+     "key": "knnn",
+     "p_chance": 0.4232431031105651
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.45868025489449094
+    },
+    {
+     "key": "tmsk",
+     "p_chance": 0.5873931036389729
+    },
+    {
+     "key": "pnrn",
+     "p_chance": 0.8554222454346903
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.8742489760508607
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.8767280621029655
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.8804105445063399
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.9061025255278491
+    },
+    {
+     "key": "rkspn",
+     "p_chance": 0.9185449510424876
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9320601518145313
+    },
+    {
+     "key": "dtsn",
+     "p_chance": 0.9604321091041365
+    },
+    {
+     "key": "nstn",
+     "p_chance": 0.9604954326417978
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9639142942495087
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.97905633808934
+    },
+    {
+     "key": "nnks",
+     "p_chance": 0.9814575153105636
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.9821410218988079
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.9827754456842807
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9937363158969333
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9952226220363974
+    },
+    {
+     "key": "kmtn",
+     "p_chance": 0.9963258146848065
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.9992499076999403
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.9993339626977733
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9995609037754514
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.9996322321901981
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.999888366432925
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.9999541945682152
+    },
+    {
+     "key": "knnt",
+     "p_chance": 0.9999863367671719
+    },
+    {
+     "key": "tnts",
+     "p_chance": 0.9999927645698077
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9999929061295231
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9999933471060609
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9999963093772567
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9999999215122638
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9999999859115636
+    },
+    {
+     "key": "nkns",
+     "p_chance": 0.9999999925396609
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9999999988691981
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.9999999993404945
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.9999999995792466
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9999999997860771
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9999999999137268
+    },
+    {
+     "key": "ktns",
+     "p_chance": 0.9999999999784878
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.9999999999999182
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.999999999999994
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9999999999999951
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krns",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nkr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pnt",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ptk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Aramaic",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 734,
+   "corpus_types": 98,
+   "K_obs": 26,
+   "null_mean": 22.186622964842496,
+   "null_sd": 2.277986106189444,
+   "z": 1.67401242035511,
+   "p": 0.07175340556597908,
+   "ratio": 1.1718773082861813,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ktrk",
+     "p_chance": 0.06701932707731484
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.22192055913295627
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.43983862087498216
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.4568066416454688
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.5298232875567599
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.5318700823979334
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.5641348447156826
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.6312143899008184
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.6563233129352499
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.6563233129352499
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.6675210460854195
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.7097513698259392
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.7626362955438015
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.8071243031890616
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.816482359264433
+    },
+    {
+     "key": "js",
+     "p_chance": 0.8880187951090913
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9490893398785649
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9832839333119687
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9842856212442613
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9919524184533234
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9947278271721453
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.997419618648409
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9977638625098028
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9997918961833596
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999926829
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999999875
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Basque",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 12392,
+   "corpus_types": 98,
+   "K_obs": 54,
+   "null_mean": 53.73218790706746,
+   "null_sd": 2.486983077311764,
+   "z": 0.10768553086497938,
+   "p": 0.5363016662853154,
+   "ratio": 1.0049842022698896,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kkp",
+     "p_chance": 0.033443867576668174
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.15367681451584703
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.2314406393224716
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.29607149691680046
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.39635394092273935
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.40217157097054634
+    },
+    {
+     "key": "knnn",
+     "p_chance": 0.4575182130722003
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.6153816680538026
+    },
+    {
+     "key": "dtsn",
+     "p_chance": 0.7293670948863982
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.7752450615891218
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.8357616649472208
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.8533002162498735
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.8610360554933895
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.8668046628741894
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.876355265166432
+    },
+    {
+     "key": "js",
+     "p_chance": 0.8773495036771417
+    },
+    {
+     "key": "pnrn",
+     "p_chance": 0.8894307471823253
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.8910907110652359
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9195652762758921
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.9513628103281889
+    },
+    {
+     "key": "dtrk",
+     "p_chance": 0.9889103327809778
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.9906016055512793
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.993716152160836
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9962266153571593
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9963825251681898
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.9983864469404624
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9991145998853773
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9997652224657114
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9999513863341757
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.999972146278058
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999913906682997
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.9999953043620812
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9999963710661018
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.999997060113098
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9999996575174946
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9999998376985093
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9999999970372857
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999854479
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9999999999895309
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999999999953108
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9999999999999988
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999999993
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "zkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "zrk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Egyptian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 67,
+   "corpus_types": 98,
+   "K_obs": 3,
+   "null_mean": 1.4709326795620628,
+   "null_sd": 0.8487799114455685,
+   "z": 1.8014885835761145,
+   "p": 0.11096876399458899,
+   "ratio": 2.0395222987996857,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pn",
+     "p_chance": 0.38015120269561553
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.470931724740727
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.6198497521257202
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Etruscan",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 287,
+   "corpus_types": 98,
+   "K_obs": 16,
+   "null_mean": 14.726125333032257,
+   "null_sd": 1.4517810681447185,
+   "z": 0.8774564532623856,
+   "p": 0.29708295435253856,
+   "ratio": 1.0865044020853405,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "zrk",
+     "p_chance": 0.459679923529865
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.5181483152988673
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.7634722233118788
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.7737674872976783
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.7909576240926602
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.80715791439091
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9106257498753135
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.947534983033978
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9498471229751433
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.953248282736474
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9680903596483854
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9853210824136
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9970703049213211
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9997344397867534
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9999990879167865
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999752535
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Georgian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 19307,
+   "corpus_types": 98,
+   "K_obs": 61,
+   "null_mean": 60.13733161864392,
+   "null_sd": 2.575854229319803,
+   "z": 0.33490574565000997,
+   "p": 0.4447663821480024,
+   "ratio": 1.0143449727172238,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "nnks",
+     "p_chance": 0.13069425045584304
+    },
+    {
+     "key": "tmsk",
+     "p_chance": 0.3945936301017079
+    },
+    {
+     "key": "ktns",
+     "p_chance": 0.4610141410775621
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.4858972426585948
+    },
+    {
+     "key": "pskrp",
+     "p_chance": 0.5396891782145198
+    },
+    {
+     "key": "dtrk",
+     "p_chance": 0.549114435005591
+    },
+    {
+     "key": "psrw",
+     "p_chance": 0.6071025447476273
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.6388367339701664
+    },
+    {
+     "key": "nstn",
+     "p_chance": 0.6720884381944362
+    },
+    {
+     "key": "kmtn",
+     "p_chance": 0.6861857094217475
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.6870498033223111
+    },
+    {
+     "key": "kdtk",
+     "p_chance": 0.7455048633931032
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.7809377632407423
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.8784286000503096
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.8792242242294157
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.8849971800636459
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.8967343982085817
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.9257420482163381
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9261337679824402
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.953258136107158
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.9600239143923442
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9608333043087787
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9724210733031077
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9739901273470084
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.9800407371207942
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.9840490080061943
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.9885705843991676
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9907650486098846
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9965084346925405
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9974717969970992
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9974730101072563
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9976206917325107
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9987902646268659
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9989506530637549
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.999166912049224
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9994359850051648
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.999489077566909
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.9998015075448697
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9998881968736827
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9999497322607155
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.999986684780192
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.9999924758037964
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9999984390219387
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9999995676680915
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.9999999999683635
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999999894111
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9999999999996715
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999999978
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9999999999999998
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knp",
+     "p_chance": 1.0
+    },
+    {
+     "key": "knr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "nkr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hebrew",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 6515,
+   "corpus_types": 98,
+   "K_obs": 52,
+   "null_mean": 50.74047454646793,
+   "null_sd": 2.678831155526896,
+   "z": 0.470177245375637,
+   "p": 0.3877038682291485,
+   "ratio": 1.0248228946376645,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kkkk",
+     "p_chance": 0.1523237259930741
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.3383112576167778
+    },
+    {
+     "key": "nkns",
+     "p_chance": 0.34081334134186325
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.3675205287435397
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.4223003222401488
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.5867232396410447
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.5947015925058232
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.7417251003151839
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.7538441506060526
+    },
+    {
+     "key": "knnt",
+     "p_chance": 0.76808803161766
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.7752616577379908
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.8181983409577035
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.8210324120273143
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.8253855461549553
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.8275689743361605
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.8535751454434841
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.856952502774613
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.8616590181029741
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.8741295616892526
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.8983065403712566
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.937033315691851
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.9399170675319789
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9642213511923055
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9652652128126131
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.968761941774159
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9708353703871635
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9758470485731057
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9875523866556601
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9890055163986629
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9990430906902561
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9993872312058878
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9998975019102617
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9999156153348113
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999610173830431
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9999943792361208
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.9999947480885497
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999992036597434
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9999999582194312
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9999999854150621
+    },
+    {
+     "key": "js",
+     "p_chance": 0.9999999920584297
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999934249463
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9999999974037018
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999998945961
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9999999999937801
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999990336
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hittite",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 312,
+   "corpus_types": 98,
+   "K_obs": 13,
+   "null_mean": 12.509726463440044,
+   "null_sd": 1.7886929313480413,
+   "z": 0.2740959769939176,
+   "p": 0.49801085788220983,
+   "ratio": 1.0391913874370309,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "rnk",
+     "p_chance": 0.12866831272835488
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.27805893227703915
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.37040434208344053
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.427499409041462
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.6406418428667531
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.7444413287823183
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.87253340450292
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.8848896132694817
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9182883358417089
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9787222872453615
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9875467861642049
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9994875698209039
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999952785693417
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Hungarian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 39524,
+   "corpus_types": 98,
+   "K_obs": 67,
+   "null_mean": 68.03211943793639,
+   "null_sd": 2.508764272341856,
+   "z": -0.41140550721129926,
+   "p": 0.729641997425103,
+   "ratio": 0.984828938941437,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "wttj",
+     "p_chance": 0.08913584364377347
+    },
+    {
+     "key": "nstn",
+     "p_chance": 0.14828646053012207
+    },
+    {
+     "key": "prkswk",
+     "p_chance": 0.17833188401043076
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.3140331983812097
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.36927954351171643
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.4341581791873145
+    },
+    {
+     "key": "ktns",
+     "p_chance": 0.5575919341407272
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.6362186112449566
+    },
+    {
+     "key": "pkrrs",
+     "p_chance": 0.6926971614897133
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.7070301454620576
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.7312929706377069
+    },
+    {
+     "key": "nnks",
+     "p_chance": 0.8408794172943281
+    },
+    {
+     "key": "tkrr",
+     "p_chance": 0.8678368520335091
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.8905281247025196
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.9303140686772379
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.9323527520122256
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.935769461898259
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.941453048974008
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9836064652910571
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9884278924464611
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.9892901512405894
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9898035094895299
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.9928593914110172
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9964249655283774
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9964424804239683
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.9970298319453845
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9974386235495517
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.9977177908691373
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.9980322507867792
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.998959779456629
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9990044908491854
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.99934521529779
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.999388232664827
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.999395143734873
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.9994012931461775
+    },
+    {
+     "key": "tnts",
+     "p_chance": 0.9995136232502654
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.9995300726826544
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9995610494597458
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.999930787707442
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.999969292439692
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9999701618904946
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.9999704923557476
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.9999737887916437
+    },
+    {
+     "key": "rkspn",
+     "p_chance": 0.9999897490246153
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9999934029886455
+    },
+    {
+     "key": "js",
+     "p_chance": 0.9999939170772909
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.99999996589209
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999999762459972
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9999999885445805
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999999992516918
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.999999999375653
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.9999999999981265
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9999999999987623
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9999999999988565
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999999998557
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9999999999999983
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "ps",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rkn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rnk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Nahuatl",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 3273,
+   "corpus_types": 98,
+   "K_obs": 28,
+   "null_mean": 30.407734180726315,
+   "null_sd": 2.5369081539594376,
+   "z": -0.9490821246202721,
+   "p": 0.8763923914223725,
+   "ratio": 0.920818362643658,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "pm",
+     "p_chance": 0.3057052242082283
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.345168069547534
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.4043626775323582
+    },
+    {
+     "key": "pprn",
+     "p_chance": 0.4933529856940183
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.6061583938964218
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.7200696932268656
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.7674635202205604
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.7877871339382371
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.8784633405774506
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.8939928370969188
+    },
+    {
+     "key": "zkn",
+     "p_chance": 0.9099023767720615
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9315047352849523
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9621702367844486
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9626031786451636
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.9810632706254279
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9815840641630047
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9835969860274089
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9851947482226489
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.9918836882123142
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.9921201067915375
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9944753975130125
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9974584061475567
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9982232607426538
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9995888198294239
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9999610827989966
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999999927
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9999999999999972
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldGeorgian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 589,
+   "corpus_types": 98,
+   "K_obs": 24,
+   "null_mean": 21.154059919262988,
+   "null_sd": 2.268666443883566,
+   "z": 1.2544550515170725,
+   "p": 0.149562964858882,
+   "ratio": 1.1345339897683415,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "skrr",
+     "p_chance": 0.2041985657828671
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.32614244157442274
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.3527176562811545
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.41061301031782627
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.4316480454996914
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.579992237853819
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.5899660947103893
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.6439649527555845
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.6513065333728012
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.6981332914375518
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.764454974455152
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.7646143195276751
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.797347056644182
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.8003947054801159
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.8890184305167539
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9461899751728488
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9933072087323251
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9940270451982018
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9957011361816923
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9974096669665488
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9986322181852468
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.999809849503029
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.999878425109768
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999999999999885
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "OldPersian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 365,
+   "corpus_types": 98,
+   "K_obs": 14,
+   "null_mean": 15.464194471455311,
+   "null_sd": 2.1065583119780267,
+   "z": -0.6950647713523082,
+   "p": 0.8256591766379191,
+   "ratio": 0.905317119869515,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "kmtn",
+     "p_chance": 0.014795508051667738
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.1751147037456391
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.5476802786118344
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.6181597279970001
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.6573569049382839
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.6741614310392106
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.7869391200585475
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.8336431155184079
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9349943770836523
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9414425833258101
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9740118816417117
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9910150396293902
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9959710299487217
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9994837795543301
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "ProtoSemitic",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 118,
+   "corpus_types": 98,
+   "K_obs": 11,
+   "null_mean": 7.838614943750438,
+   "null_sd": 1.3889238726401518,
+   "z": 2.27613990840276,
+   "p": 0.01755592431250064,
+   "ratio": 1.4033091405733698,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "knp",
+     "p_chance": 0.5308907318106773
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.5309762793547277
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.53470897309345
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.6233688984451344
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.6473138217052717
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.7860020286219482
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.8175379276951001
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9092654129975727
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.924648729729817
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.999193167203289
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sanskrit",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 6597,
+   "corpus_types": 98,
+   "K_obs": 52,
+   "null_mean": 49.00327072861784,
+   "null_sd": 2.932788481332542,
+   "z": 1.0218020462289061,
+   "p": 0.19587627565535778,
+   "ratio": 1.0611536582522862,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "wttj",
+     "p_chance": 0.06333556608032376
+    },
+    {
+     "key": "ptmj",
+     "p_chance": 0.10348285811475189
+    },
+    {
+     "key": "wskm",
+     "p_chance": 0.1190426669114456
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.29527535660700455
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.30705080378719496
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.31026800377087427
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.3999017596650224
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.48182080193547383
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.5064666541137586
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.593530054555127
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.6199417380610845
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.681654051461018
+    },
+    {
+     "key": "kkd",
+     "p_chance": 0.6982835195936619
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.7142176089568861
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.7647536499818268
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.7869325412588171
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.8036392676900105
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.83172386678689
+    },
+    {
+     "key": "prksn",
+     "p_chance": 0.8339966249676023
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.8663630543285772
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.8663850074938905
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.895620314665064
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9416945433694576
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9471728681404415
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9490812508021487
+    },
+    {
+     "key": "rksn",
+     "p_chance": 0.952073794148251
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9565413701744665
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9645537870460903
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9707980682913042
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.9944863295756008
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.9953670570041504
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9981937043899304
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.998465979608867
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.9985638826918679
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9992595859951826
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.999791752948601
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9998838189701372
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.999984552512407
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.9999951495166097
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9999998838658285
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9999999104334714
+    },
+    {
+     "key": "js",
+     "p_chance": 0.999999918770729
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9999999999459102
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999999999999987
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999999998
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "prs",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "sk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Sumerian",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 434,
+   "corpus_types": 98,
+   "K_obs": 21,
+   "null_mean": 17.283954999472915,
+   "null_sd": 1.797113801687361,
+   "z": 2.067785021203435,
+   "p": 0.03494954964076035,
+   "ratio": 1.2149996919478445,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "zkn",
+     "p_chance": 0.0928268707440848
+    },
+    {
+     "key": "skk",
+     "p_chance": 0.33627513316444035
+    },
+    {
+     "key": "zrk",
+     "p_chance": 0.4228288881286013
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.48261951355926924
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.5089432960452005
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.5461380796141162
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.5932108369895199
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.6305068706398151
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.6480235460480862
+    },
+    {
+     "key": "js",
+     "p_chance": 0.8926941069459559
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.8958452672160371
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9277896040351417
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9317831580022452
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9899262767484373
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9968045510270754
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.998109382397084
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.9995406512333975
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9999001332658536
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9999048118650864
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9999135841926747
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9999957999837882
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Syriac",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 1249,
+   "corpus_types": 98,
+   "K_obs": 31,
+   "null_mean": 27.227187602513432,
+   "null_sd": 2.1295949362955606,
+   "z": 1.7716103345218275,
+   "p": 0.0629366956157478,
+   "ratio": 1.1385678334672469,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "ktrk",
+     "p_chance": 0.1161057198964881
+    },
+    {
+     "key": "skrr",
+     "p_chance": 0.20204289974076228
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.3743128785936216
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.3909518074417019
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.4136831782387197
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.4636007496368362
+    },
+    {
+     "key": "tjs",
+     "p_chance": 0.49237585892624736
+    },
+    {
+     "key": "nrs",
+     "p_chance": 0.498288970020597
+    },
+    {
+     "key": "krns",
+     "p_chance": 0.5592569442789949
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.7236160096911365
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.7924991557261973
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.7998929906645946
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9402322165940756
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.9624867941159946
+    },
+    {
+     "key": "js",
+     "p_chance": 0.9719313823753849
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9730404563281312
+    },
+    {
+     "key": "krm",
+     "p_chance": 0.9800179881880492
+    },
+    {
+     "key": "zp",
+     "p_chance": 0.9850800177011009
+    },
+    {
+     "key": "tk",
+     "p_chance": 0.989400464000479
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9915866621821429
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9916088297945431
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9942827681882456
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9977577795641376
+    },
+    {
+     "key": "kps",
+     "p_chance": 0.9977878973266789
+    },
+    {
+     "key": "pk",
+     "p_chance": 0.9978802353999653
+    },
+    {
+     "key": "pn",
+     "p_chance": 0.9999819516626124
+    },
+    {
+     "key": "rk",
+     "p_chance": 0.999997703551424
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.9999981520506269
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.9999991379370812
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.9999999084034488
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Tamil",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 6867,
+   "corpus_types": 98,
+   "K_obs": 48,
+   "null_mean": 46.40834616945796,
+   "null_sd": 2.0473465233465986,
+   "z": 0.7774227823145059,
+   "p": 0.29389674551936684,
+   "ratio": 1.0342967151798557,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "rksn",
+     "p_chance": 0.14293671664371244
+    },
+    {
+     "key": "kmtn",
+     "p_chance": 0.30161745269496243
+    },
+    {
+     "key": "tmtr",
+     "p_chance": 0.4877310278369722
+    },
+    {
+     "key": "sk",
+     "p_chance": 0.5049412849289403
+    },
+    {
+     "key": "kkkk",
+     "p_chance": 0.5220085466770529
+    },
+    {
+     "key": "kttk",
+     "p_chance": 0.6876892149317063
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.7102886123825103
+    },
+    {
+     "key": "pnrn",
+     "p_chance": 0.7819580954813833
+    },
+    {
+     "key": "rnn",
+     "p_chance": 0.7893210407431099
+    },
+    {
+     "key": "prs",
+     "p_chance": 0.7989583402533449
+    },
+    {
+     "key": "kkp",
+     "p_chance": 0.8660907268865855
+    },
+    {
+     "key": "rnj",
+     "p_chance": 0.8873238600770647
+    },
+    {
+     "key": "pntk",
+     "p_chance": 0.936374450813794
+    },
+    {
+     "key": "nrnk",
+     "p_chance": 0.9502083224806714
+    },
+    {
+     "key": "rrk",
+     "p_chance": 0.9543424516629354
+    },
+    {
+     "key": "pkpt",
+     "p_chance": 0.9565728342124415
+    },
+    {
+     "key": "knp",
+     "p_chance": 0.9718920161169177
+    },
+    {
+     "key": "mrkn",
+     "p_chance": 0.9863713498737039
+    },
+    {
+     "key": "ttk",
+     "p_chance": 0.9930673453327037
+    },
+    {
+     "key": "tjn",
+     "p_chance": 0.9955889278845652
+    },
+    {
+     "key": "pkp",
+     "p_chance": 0.9987001445581697
+    },
+    {
+     "key": "kkk",
+     "p_chance": 0.9987750594990265
+    },
+    {
+     "key": "pnw",
+     "p_chance": 0.9987985893971627
+    },
+    {
+     "key": "prnr",
+     "p_chance": 0.9989043234854091
+    },
+    {
+     "key": "nkm",
+     "p_chance": 0.9996801142830885
+    },
+    {
+     "key": "pm",
+     "p_chance": 0.9996946365179463
+    },
+    {
+     "key": "ptt",
+     "p_chance": 0.9997972635371325
+    },
+    {
+     "key": "ktrk",
+     "p_chance": 0.9999082818522254
+    },
+    {
+     "key": "rkn",
+     "p_chance": 0.9999655091770899
+    },
+    {
+     "key": "pkk",
+     "p_chance": 0.9999759758705891
+    },
+    {
+     "key": "nm",
+     "p_chance": 0.9999968078433635
+    },
+    {
+     "key": "rnk",
+     "p_chance": 0.9999983223680866
+    },
+    {
+     "key": "ptk",
+     "p_chance": 0.9999996866561086
+    },
+    {
+     "key": "pkn",
+     "p_chance": 0.9999998568526443
+    },
+    {
+     "key": "knr",
+     "p_chance": 0.9999999874021614
+    },
+    {
+     "key": "pnr",
+     "p_chance": 0.9999999987877091
+    },
+    {
+     "key": "pnt",
+     "p_chance": 0.9999999998468966
+    },
+    {
+     "key": "nn",
+     "p_chance": 0.999999999999824
+    },
+    {
+     "key": "nkr",
+     "p_chance": 0.9999999999999992
+    },
+    {
+     "key": "kk",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "krn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "prn",
+     "p_chance": 0.9999999999999999
+    },
+    {
+     "key": "kr",
+     "p_chance": 1.0
+    },
+    {
+     "key": "krm",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "pn",
+     "p_chance": 1.0
+    },
+    {
+     "key": "rk",
+     "p_chance": 1.0
+    },
+    {
+     "key": "tk",
+     "p_chance": 1.0
+    }
+   ],
+   "corpus": "LA"
+  },
+  {
+   "lang": "Ugaritic",
+   "mode": "skeleton",
+   "minsyl": 4,
+   "lexicon_size": 32,
+   "corpus_types": 98,
+   "K_obs": 4,
+   "null_mean": 3.137038040367429,
+   "null_sd": 0.7753286959033535,
+   "z": 1.1130272414683606,
+   "p": 0.35566141609108876,
+   "ratio": 1.2750881399995697,
+   "null": "analytic",
+   "hits": [
+    {
+     "key": "js",
+     "p_chance": 0.6399206107144774
+    },
+    {
+     "key": "pdt",
+     "p_chance": 0.660083322910886
+    },
+    {
+     "key": "ps",
+     "p_chance": 0.8776030105057877
+    },
+    {
+     "key": "kr",
+     "p_chance": 0.9594310962362776
+    }
+   ],
+   "corpus": "LA"
+  }
+ ],
+ "map_size": 52,
+ "map": {
+  "A712": "a",
+  "AB55": "e",
+  "AB13": "i",
+  "AB17": "ji",
+  "AB26": "u",
+  "AB29": "u",
+  "A344": "ai",
+  "AB24": "je",
+  "A363": "je",
+  "AB06": "ji",
+  "A314": "ju",
+  "AB44": "ka",
+  "AB60": "ka",
+  "AB57": "ke",
+  "AB67": "ki",
+  "AB28": "ku",
+  "AB73": "mi",
+  "AB23": "mu",
+  "AB37": "na",
+  "AB45": "na",
+  "AB27": "ne",
+  "AB30": "ni",
+  "AB34": "in",
+  "A310": "in",
+  "AB41": "n",
+  "AB81": "n",
+  "AB80": "nu",
+  "AB10": "pa",
+  "AB54": "wa",
+  "AB08": "fe",
+  "AB40": "wi",
+  "A302": "pj",
+  "AB69": "pu",
+  "A648": "pu",
+  "AB38": "la",
+  "AB39": "le",
+  "AB50": "li",
+  "AB53": "ri",
+  "AB77": "r",
+  "AB78": "r",
+  "AB59": "lu",
+  "AB56": "za",
+  "AB04": "se",
+  "AB07": "es",
+  "A301": "se",
+  "AB47": "zi",
+  "AB58": "su",
+  "A122": "su",
+  "AB31": "ta",
+  "AB16": "te",
+  "AB03": "d",
+  "AB01": "tu"
+ }
+}

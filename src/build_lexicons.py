@@ -29,7 +29,10 @@ def kaikki(lang_file):
     for line in open(os.path.join(RAW, 'kaikki', lang_file), encoding='utf-8'):
         w, rom, pos = (line.rstrip('\n').split('\t') + ['', '', ''])[:3]
         if pos in SKIP_POS: continue
+        rom = re.sub(r'\{\{[^}]*$|[{}]', '', rom)
         f = rom if rom and latin(rom) else (w if latin(w) else '')
+        if lang_file in CUNEIFORM and any(ch.isupper() for ch in f):
+            continue        # Sumerograms / Akkadograms are not phonetic words of the language
         if f and f[0] != '-' and f[-1] != '-' or (f and pos in ('noun', 'verb', 'adj', 'name')):
             forms.append(f)
     return forms
@@ -45,7 +48,10 @@ def proto_semitic():
     return out
 
 
+CUNEIFORM = {'Hittite.tsv', 'Luwian.tsv', 'Hurrian.tsv'}
+
 LANGS = {
+    'Luwian': 'Luwian.tsv', 'Hurrian': 'Hurrian.tsv',
     'Hittite': 'Hittite.tsv', 'Akkadian': 'Akkadian.tsv', 'Ugaritic': 'Ugaritic.tsv', 'Hebrew': 'Hebrew.tsv',
     'Aramaic': 'Aramaic.tsv', 'Syriac': 'ClassicalSyriac.tsv', 'Etruscan': 'Etruscan.tsv',
     'AncientGreek': 'AncientGreek.tsv', 'Hungarian': 'Hungarian.tsv', 'Basque': 'Basque.tsv',
