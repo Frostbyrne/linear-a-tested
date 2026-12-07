@@ -3,6 +3,9 @@
 | date (UTC) | target | item | status |
 |---|---|---|---|
 | 2026-12-07 | https://github.com/mwenge/lineara.xyz/issues/16 | AB21/AB22 inversion in 14 documents (credit Tsirkas 2026), with fix | filed |
+| 2026-12-07 | https://github.com/plasma-ai/kaphtor/issues/3 | Controlled test of the kaphtor (Di Mino 2026) value map, with caveats in the claimant's favour | filed |
+| 2026-12-07 | https://github.com/Zolden/DecipherLinearA/issues/2 | Independent replication of value-transfer and Knossos results, plus power analysis | filed |
+| 2026-12-07 | https://github.com/Frostbyrne/linear-a-tested/releases/tag/v1.0 | Release v1.0; Pages write-up https://frostbyrne.github.io/linear-a-tested/ | published |
 
 ## Drafted, needs the user (accounts or personal sending I cannot do)
 
