@@ -24,7 +24,7 @@ import sys, os, json, random, collections, math, csv, argparse, bisect
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load_corpus, D
 from corpus import LB as LBVAL
-from aegean_spell import reduce_translit, skeleton, normalize, VOW
+from aegean_spell import reduce_translit, skeleton, normalize, VOW, spell
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -177,7 +177,7 @@ def _seqprob(P, u):
 
 
 # ---------------------------------------------------------------- corpora
-def la_types(vmap, minsyl):
+def la_types(vmap, minsyl, sep='-'):
     """Linear A word types readable under vmap (sign id -> transliteration value)."""
     types = collections.Counter()
     for r in load_corpus():
@@ -185,7 +185,7 @@ def la_types(vmap, minsyl):
             if t['t'] != 'word' or '?' in t['s']: continue
             if len(t['s']) < minsyl: continue
             if not all(s in vmap for s in t['s']): continue
-            types['-'.join(vmap[s] for s in t['s'])] += 1
+            types[sep.join(vmap[s] for s in t['s'])] += 1
     return types
 
 
@@ -200,25 +200,34 @@ def standard_map():
     return m
 
 
+_LA_EXTRA = {'ju': 65, 'zu': 79, 'pa3': 56, 'pu2': 29, 'ra2': 76, 'ta2': 66, 'a3': 43, 'ai': 43}
+_CLAIM_PRE = {'x': 'k', 'λ': 'r', 'ɟ': 'd', 'ŋ': 'n', 'ʃ': 's'}
+
+
 def claim_map(path):
+    """Claimed sign values -> {sign_id: phonemic value}. Keys may be AB/A numbers ('AB08', '*301') or
+    Linear B value names ('pa3', 'ju') as in the kaphtor table.  Alternatives 'fe/pe' -> first;
+    'j(i)' -> 'ji'.  Logograms and fraction signs are ignored (only word-internal signs matter)."""
     d = json.load(open(path, encoding='utf-8'))
     sv = d.get('sign_values') or {}
+    inv = {v: k for k, v in LBVAL.items()}
+    inv.update(_LA_EXTRA)
     m = {}
     for k, v in sv.items():
         if isinstance(v, dict):
             v = v.get('value') or v.get('primary') or v.get('reading')
         if not v or not isinstance(v, str): continue
-        k2 = k.upper().replace('*', '').strip()
-        if k2.startswith('AB'):
-            k2 = 'AB%02d' % int(''.join(ch for ch in k2[2:] if ch.isdigit()) or 0)
-        elif k2.isdigit():
-            n = int(k2)
-            k2 = ('AB%02d' % n) if n < 100 else ('A%d' % n)
-        elif k2.startswith('A') and k2[1:].isdigit():
-            pass
+        v = v.split('/')[0].replace('(', '').replace(')', '').strip().lower()
+        v = ''.join(_CLAIM_PRE.get(c, c) for c in v)
+        k2 = k.strip().lower().rstrip('?')
+        if k2 in inv:
+            sid = 'AB%02d' % inv[k2]
         else:
-            continue
-        m[k2] = v.lower()
+            num = k2.replace('*', '').replace('ab', '').replace('a', '', 1) if k2[:1] in '*a' else ''
+            if not num.isdigit(): continue
+            n = int(num)
+            sid = ('AB%02d' % n) if n <= 91 else ('A%d' % n)
+        m[sid] = v
     return m
 
 
@@ -288,9 +297,14 @@ def main():
 
     def corpus_variants():
         if a.corpus == 'LA':
-            vm = standard_map() if a.map == 'standard' else claim_map(a.map)
-            results['map_size'] = len(vm)
-            yield 'LA', la_types(vm, a.minsyl if a.minsyl else 2)
+            if a.map == 'standard':
+                vm = standard_map(); results['map_size'] = len(vm)
+                yield 'LA', la_types(vm, a.minsyl)
+            else:
+                vm = claim_map(a.map); results['map_size'] = len(vm); results['map'] = vm
+                # claimed phonemic values: concatenate and re-spell with the same Aegean orthography
+                raw = la_types(vm, a.minsyl, sep='')
+                yield 'LA', collections.Counter({spell(w): n for w, n in raw.items() if spell(w)})
         elif a.corpus == 'LB':
             yield 'LB', collections.Counter({f: n for f, n in lb_tokens() if n > 0})
         elif a.corpus == 'LBs':
