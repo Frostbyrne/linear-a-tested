@@ -36,6 +36,7 @@ jobs:
               N_PERM=1000 python -I src/exp2_context.py > out/exp2.log
               N_PERM=5000 python -I src/exp4_knossos.py > out/exp4.log
               N_PERM=5000 python -I src/exp5_kuro.py > out/exp5.log
+              python -I src/exp7_unvalued.py > out/exp7.log; cp results/exp7_unvalued.json out/
               cp results/exp1_value_transfer.json results/exp2_context.json results/exp4_knossos.json results/exp5_kuro.json out/ ;;
             tribunal)
               for ms in 3 4; do

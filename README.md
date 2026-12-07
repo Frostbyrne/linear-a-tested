@@ -34,6 +34,7 @@ non-lexical evidence such as bilinguals, metrology or onomastics in Linear B rec
   claim value maps.
 - `src/exp4_knossos.py` — tests whether the Linear A/B shared forms are enriched at Knossos.
 - `src/exp5_kuro.py` — KU-RO arithmetic audit and a fraction-value test.
+- `src/exp7_unvalued.py` — assigns values to unvalued signs by Linear B name matching. On signs with known values it is right in only 3 of 28 calls, so it is reported as a negative result.
 - `src/exp6_morphology.py` — edge-alternation test. It failed its positive control and is reported only as a negative.
 - `src/report.py` — builds `docs/index.html` from `results/`.
 - `data/` — corpus, Linear B word list, encoded lexicons, and the claim value maps with citations (`data/claims/`).

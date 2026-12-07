@@ -90,7 +90,7 @@ def tbl(rows, head):
 
 def main():
     e1 = J('exp1_value_transfer.json'); e2 = J('exp2_context.json')
-    e4 = J('exp4_knossos.json'); e5 = J('exp5_kuro.json')
+    e4 = J('exp4_knossos.json'); e5 = J('exp5_kuro.json'); e7 = J('exp7_unvalued.json')
     lb4 = J('exp3_LB_control_n3_m4.json'); lb3 = J('exp3_LB_control_n3_m3.json')
     la = {n: J(f'exp3_LA_{n}_m4.json') for n in ['standard', 'dimino_kaphtor_2026', 'revesz_2017_west_ugric']}
     la3 = {n: J(f'exp3_LA_{n}_m3.json') for n in ['standard', 'dimino_kaphtor_2026', 'revesz_2017_west_ugric']}
@@ -223,6 +223,9 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              f'also lean to Knossos ({e4["value_perm"]["kn_token_share_mean"]*100:.0f}%, p = {e4["value_perm"]["p_token_share"]:.2f}), so the enrichment is suggestive, not established.</li>'
              f'<li><b>KU-RO arithmetic</b>: {e5["undamaged_balancing"]}/{e5["n_undamaged"]} undamaged totals balance exactly (cf. the more detailed audits of deemkeen and liamepstein, 2026). '
              f'Corazza et al.\'s fraction values balance {e5["fraction_perm"]["obs"]} of {e5["undamaged_with_fractions"]} fraction-bearing undamaged sections vs {e5["fraction_perm"]["null_mean"]:.2f} for permuted values (p = {e5["fraction_perm"]["p"]:.2f}) - too few sections for a test.</li>'
+             f'<li><b>Assigning values to unvalued signs from Linear B name matches fails calibration.</b> Pretending each valued sign is unknown and picking the value that creates the most Linear B word matches '
+             f'recovers the true value in only {e7["calibration"]["unique_calls_correct"]}/{e7["calibration"]["unique_calls"]} unique calls (the method favours frequent syllables such as to, ka, ro). Its proposals for unvalued signs '
+             f'(e.g. *301 = {e7["unvalued"][0]["argmax"][0] if e7["unvalued"][0]["argmax"] else "-"}) therefore carry no weight, and neither do name-matching value assignments of this kind elsewhere.</li>'
              '<li><b>Morphology.</b> An edge-alternation test (prefix vs suffix) failed its positive control (it does not detect Greek suffixing in Linear B) and is not reported as evidence.</li>'
              '</ul>')
     props = e2['proposals'][:8]

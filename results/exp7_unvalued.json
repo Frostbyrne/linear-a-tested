@@ -1,0 +1,1711 @@
+{
+ "calibration": {
+  "signs_tested": 52,
+  "unique_calls": 28,
+  "unique_calls_correct": 3,
+  "calls_with_best_ge2": 28,
+  "calls_with_best_ge2_correct": 3,
+  "rows": [
+   {
+    "sign": "AB01",
+    "true": "da",
+    "n_words": 64,
+    "best": 7,
+    "argmax": [
+     "po"
+    ],
+    "true_matches": 3,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB02",
+    "true": "ro",
+    "n_words": 23,
+    "best": 7,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 4,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB03",
+    "true": "pa",
+    "n_words": 33,
+    "best": 6,
+    "argmax": [
+     "ka",
+     "pa",
+     "to"
+    ],
+    "true_matches": 6,
+    "unique_correct": false,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB04",
+    "true": "te",
+    "n_words": 47,
+    "best": 6,
+    "argmax": [
+     "te",
+     "wo"
+    ],
+    "true_matches": 6,
+    "unique_correct": false,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB05",
+    "true": "to",
+    "n_words": 8,
+    "best": 3,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 3,
+    "unique_correct": true,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB06",
+    "true": "na",
+    "n_words": 53,
+    "best": 3,
+    "argmax": [
+     "ko"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB07",
+    "true": "di",
+    "n_words": 30,
+    "best": 5,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB08",
+    "true": "a",
+    "n_words": 71,
+    "best": 6,
+    "argmax": [
+     "a",
+     "ka",
+     "po"
+    ],
+    "true_matches": 6,
+    "unique_correct": false,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB09",
+    "true": "se",
+    "n_words": 30,
+    "best": 3,
+    "argmax": [
+     "mo",
+     "re",
+     "ro",
+     "ta"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB10",
+    "true": "u",
+    "n_words": 23,
+    "best": 4,
+    "argmax": [
+     "ka"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB11",
+    "true": "po",
+    "n_words": 5,
+    "best": 2,
+    "argmax": [
+     "ma",
+     "pa",
+     "to"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB13",
+    "true": "me",
+    "n_words": 14,
+    "best": 4,
+    "argmax": [
+     "ma"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB16",
+    "true": "qa",
+    "n_words": 16,
+    "best": 2,
+    "argmax": [
+     "ke"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB17",
+    "true": "za",
+    "n_words": 17,
+    "best": 3,
+    "argmax": [
+     "jo",
+     "ta",
+     "to"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB23",
+    "true": "mu",
+    "n_words": 6,
+    "best": 3,
+    "argmax": [
+     "no",
+     "ro"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB24",
+    "true": "ne",
+    "n_words": 19,
+    "best": 2,
+    "argmax": [
+     "ja",
+     "jo",
+     "ko",
+     "to"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB26",
+    "true": "ru",
+    "n_words": 40,
+    "best": 11,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB27",
+    "true": "re",
+    "n_words": 45,
+    "best": 7,
+    "argmax": [
+     "ro"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB28",
+    "true": "i",
+    "n_words": 52,
+    "best": 7,
+    "argmax": [
+     "i"
+    ],
+    "true_matches": 7,
+    "unique_correct": true,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB30",
+    "true": "ni",
+    "n_words": 29,
+    "best": 3,
+    "argmax": [
+     "o"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB31",
+    "true": "sa",
+    "n_words": 46,
+    "best": 9,
+    "argmax": [
+     "ka"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB37",
+    "true": "ti",
+    "n_words": 53,
+    "best": 7,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 3,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB38",
+    "true": "e",
+    "n_words": 9,
+    "best": 2,
+    "argmax": [
+     "wo"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB39",
+    "true": "pi",
+    "n_words": 22,
+    "best": 4,
+    "argmax": [
+     "ka",
+     "ta",
+     "to"
+    ],
+    "true_matches": 3,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB40",
+    "true": "wi",
+    "n_words": 12,
+    "best": 2,
+    "argmax": [
+     "ka",
+     "u",
+     "we"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB41",
+    "true": "si",
+    "n_words": 43,
+    "best": 7,
+    "argmax": [
+     "ka",
+     "ro"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB44",
+    "true": "ke",
+    "n_words": 9,
+    "best": 2,
+    "argmax": [
+     "jo",
+     "ru",
+     "we",
+     "wo"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB45",
+    "true": "de",
+    "n_words": 15,
+    "best": 5,
+    "argmax": [
+     "ro"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB46",
+    "true": "je",
+    "n_words": 7,
+    "best": 2,
+    "argmax": [
+     "ma",
+     "no"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB50",
+    "true": "pu",
+    "n_words": 6,
+    "best": 3,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB51",
+    "true": "du",
+    "n_words": 26,
+    "best": 2,
+    "argmax": [
+     "jo",
+     "ka",
+     "ke",
+     "me",
+     "ne",
+     "no",
+     "pi",
+     "qi",
+     "ra",
+     "re",
+     "ri",
+     "ro",
+     "ti",
+     "to",
+     "wa",
+     "we"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB53",
+    "true": "ri",
+    "n_words": 32,
+    "best": 4,
+    "argmax": [
+     "ro"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB54",
+    "true": "wa",
+    "n_words": 13,
+    "best": 2,
+    "argmax": [
+     "o"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB55",
+    "true": "nu",
+    "n_words": 21,
+    "best": 2,
+    "argmax": [
+     "da",
+     "de",
+     "jo",
+     "ka",
+     "ko",
+     "ma",
+     "ra",
+     "ri",
+     "ti",
+     "to",
+     "ze"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB56",
+    "true": "pa3",
+    "n_words": 14,
+    "best": 2,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB57",
+    "true": "ja",
+    "n_words": 59,
+    "best": 8,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 6,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB58",
+    "true": "su",
+    "n_words": 20,
+    "best": 2,
+    "argmax": [
+     "a",
+     "ka",
+     "ke",
+     "ma",
+     "ni",
+     "no",
+     "re",
+     "ro",
+     "ro2",
+     "su",
+     "ta",
+     "te",
+     "to",
+     "u",
+     "wo"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB59",
+    "true": "ta",
+    "n_words": 60,
+    "best": 6,
+    "argmax": [
+     "ka",
+     "to"
+    ],
+    "true_matches": 5,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB60",
+    "true": "ra",
+    "n_words": 44,
+    "best": 7,
+    "argmax": [
+     "to"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB61",
+    "true": "o",
+    "n_words": 8,
+    "best": 1,
+    "argmax": [
+     "e",
+     "to"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB65",
+    "true": "ju",
+    "n_words": 12,
+    "best": 4,
+    "argmax": [
+     "ma"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB66",
+    "true": "ta2",
+    "n_words": 7,
+    "best": 2,
+    "argmax": [
+     "ke",
+     "ta"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB67",
+    "true": "ki",
+    "n_words": 43,
+    "best": 6,
+    "argmax": [
+     "ja",
+     "ke",
+     "ta",
+     "to"
+    ],
+    "true_matches": 3,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB69",
+    "true": "tu",
+    "n_words": 28,
+    "best": 5,
+    "argmax": [
+     "jo"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB70",
+    "true": "ko",
+    "n_words": 9,
+    "best": 3,
+    "argmax": [
+     "te"
+    ],
+    "true_matches": 2,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB73",
+    "true": "mi",
+    "n_words": 38,
+    "best": 3,
+    "argmax": [
+     "mo",
+     "ra",
+     "ti",
+     "wa"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB76",
+    "true": "ra2",
+    "n_words": 13,
+    "best": 3,
+    "argmax": [
+     "ka",
+     "na",
+     "ro",
+     "so"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB77",
+    "true": "ka",
+    "n_words": 46,
+    "best": 7,
+    "argmax": [
+     "ko"
+    ],
+    "true_matches": 4,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB78",
+    "true": "qe",
+    "n_words": 19,
+    "best": 3,
+    "argmax": [
+     "a",
+     "pa",
+     "po"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB80",
+    "true": "ma",
+    "n_words": 50,
+    "best": 7,
+    "argmax": [
+     "ma"
+    ],
+    "true_matches": 7,
+    "unique_correct": true,
+    "in_argmax": true
+   },
+   {
+    "sign": "AB81",
+    "true": "ku",
+    "n_words": 44,
+    "best": 6,
+    "argmax": [
+     "ka"
+    ],
+    "true_matches": 1,
+    "unique_correct": false,
+    "in_argmax": false
+   },
+   {
+    "sign": "AB85",
+    "true": "au",
+    "n_words": 3,
+    "best": 1,
+    "argmax": [
+     "ke",
+     "ko"
+    ],
+    "true_matches": 0,
+    "unique_correct": false,
+    "in_argmax": false
+   }
+  ]
+ },
+ "unvalued": [
+  {
+   "sign": "A301",
+   "n_readable_words": 13,
+   "best": 3,
+   "argmax": [
+    "ko"
+   ],
+   "matches": {
+    "ko": [
+     "ko-ko",
+     "ko-na",
+     "ko-u-ra"
+    ]
+   }
+  },
+  {
+   "sign": "A305",
+   "n_readable_words": 5,
+   "best": 3,
+   "argmax": [
+    "ja",
+    "no",
+    "ro",
+    "to"
+   ],
+   "matches": {
+    "ja": [
+     "ja-ru",
+     "ri-ja",
+     "ka-ja"
+    ],
+    "no": [
+     "se-no",
+     "ri-no",
+     "ka-no"
+    ],
+    "ro": [
+     "ro-ru",
+     "ri-ro",
+     "ka-ro"
+    ],
+    "to": [
+     "se-to",
+     "ri-to",
+     "ka-to"
+    ]
+   }
+  },
+  {
+   "sign": "AB79",
+   "n_readable_words": 16,
+   "best": 3,
+   "argmax": [
+    "ta"
+   ],
+   "matches": {
+    "ta": [
+     "a-ta-ra",
+     "ta-su",
+     "ma-ta"
+    ]
+   }
+  },
+  {
+   "sign": "AB86",
+   "n_readable_words": 4,
+   "best": 3,
+   "argmax": [
+    "a",
+    "ka"
+   ],
+   "matches": {
+    "a": [
+     "re-a",
+     "a-ro",
+     "a-ka"
+    ],
+    "ka": [
+     "re-ka",
+     "ka-ro",
+     "ka-ka"
+    ]
+   }
+  },
+  {
+   "sign": "A302",
+   "n_readable_words": 3,
+   "best": 2,
+   "argmax": [
+    "a",
+    "i",
+    "ka",
+    "ke",
+    "me",
+    "mi",
+    "ni",
+    "pa",
+    "pi",
+    "qi",
+    "re",
+    "ri",
+    "te",
+    "wa"
+   ],
+   "matches": {
+    "a": [
+     "a-ja",
+     "a-ta"
+    ],
+    "i": [
+     "i-ja",
+     "i-ta"
+    ],
+    "ka": [
+     "ka-ja",
+     "ka-ta"
+    ],
+    "ke": [
+     "ke-ja",
+     "ke-ta"
+    ],
+    "me": [
+     "me-ja",
+     "me-ta"
+    ],
+    "mi": [
+     "mi-ja",
+     "mi-ta"
+    ],
+    "ni": [
+     "ni-ja",
+     "ni-ta"
+    ],
+    "pa": [
+     "pa-ja",
+     "pa-ta"
+    ],
+    "pi": [
+     "pi-ja",
+     "pi-ta"
+    ],
+    "qi": [
+     "qi-ja",
+     "qi-ta"
+    ],
+    "re": [
+     "re-ja",
+     "re-ta"
+    ],
+    "ri": [
+     "ri-ja",
+     "ri-ta"
+    ],
+    "te": [
+     "te-ja",
+     "te-ta"
+    ],
+    "wa": [
+     "wa-ja",
+     "wa-ta"
+    ]
+   }
+  },
+  {
+   "sign": "A306",
+   "n_readable_words": 4,
+   "best": 2,
+   "argmax": [
+    "ra",
+    "wo"
+   ],
+   "matches": {
+    "ra": [
+     "ra-tu",
+     "di-ra"
+    ],
+    "wo": [
+     "wo-tu",
+     "di-wo"
+    ]
+   }
+  },
+  {
+   "sign": "A312",
+   "n_readable_words": 3,
+   "best": 2,
+   "argmax": [
+    "i",
+    "ka"
+   ],
+   "matches": {
+    "i": [
+     "i-ta",
+     "i-ta2"
+    ],
+    "ka": [
+     "ka-ta",
+     "ka-ta2"
+    ]
+   }
+  },
+  {
+   "sign": "A321",
+   "n_readable_words": 2,
+   "best": 2,
+   "argmax": [
+    "jo",
+    "ka",
+    "ne",
+    "no",
+    "ta",
+    "to",
+    "wo"
+   ],
+   "matches": {
+    "jo": [
+     "ma-jo",
+     "ku-jo"
+    ],
+    "ka": [
+     "ma-ka",
+     "ku-ka"
+    ],
+    "ne": [
+     "ma-ne",
+     "ku-ne"
+    ],
+    "no": [
+     "ma-no",
+     "ku-no"
+    ],
+    "ta": [
+     "ma-ta",
+     "ku-ta"
+    ],
+    "to": [
+     "ma-to",
+     "ku-to"
+    ],
+    "wo": [
+     "ma-wo",
+     "ku-wo"
+    ]
+   }
+  },
+  {
+   "sign": "A303",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "ja",
+    "jo",
+    "ma",
+    "mo",
+    "pu2",
+    "qa",
+    "ra",
+    "to",
+    "we",
+    "za"
+   ],
+   "matches": {
+    "ja": [
+     "si-ja"
+    ],
+    "jo": [
+     "si-jo"
+    ],
+    "ma": [
+     "si-ma"
+    ],
+    "mo": [
+     "si-mo"
+    ],
+    "pu2": [
+     "si-pu2"
+    ],
+    "qa": [
+     "si-qa"
+    ],
+    "ra": [
+     "si-ra"
+    ],
+    "to": [
+     "si-to"
+    ],
+    "we": [
+     "si-we"
+    ],
+    "za": [
+     "si-za"
+    ]
+   }
+  },
+  {
+   "sign": "A308",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "du",
+    "ja",
+    "jo",
+    "ka",
+    "na",
+    "no",
+    "pi",
+    "qe",
+    "qo",
+    "ru",
+    "so",
+    "ta",
+    "ta2",
+    "to",
+    "we"
+   ],
+   "matches": {
+    "du": [
+     "i-du"
+    ],
+    "ja": [
+     "i-ja"
+    ],
+    "jo": [
+     "i-jo"
+    ],
+    "ka": [
+     "i-ka"
+    ],
+    "na": [
+     "i-na"
+    ],
+    "no": [
+     "i-no"
+    ],
+    "pi": [
+     "i-pi"
+    ],
+    "qe": [
+     "i-qe"
+    ],
+    "qo": [
+     "i-qo"
+    ],
+    "ru": [
+     "i-ru"
+    ],
+    "so": [
+     "i-so"
+    ],
+    "ta": [
+     "i-ta"
+    ],
+    "ta2": [
+     "i-ta2"
+    ],
+    "to": [
+     "i-to"
+    ],
+    "we": [
+     "i-we"
+    ]
+   }
+  },
+  {
+   "sign": "A309C",
+   "n_readable_words": 2,
+   "best": 1,
+   "argmax": [
+    "ka",
+    "ku"
+   ],
+   "matches": {
+    "ka": [
+     "ka-ru-ka"
+    ],
+    "ku": [
+     "ku-ru-ka"
+    ]
+   }
+  },
+  {
+   "sign": "A314",
+   "n_readable_words": 4,
+   "best": 1,
+   "argmax": [
+    "qa",
+    "ti"
+   ],
+   "matches": {
+    "qa": [
+     "ra-qa-ra"
+    ],
+    "ti": [
+     "ti-ta-ma"
+    ]
+   }
+  },
+  {
+   "sign": "A322",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "a",
+    "do",
+    "du",
+    "e",
+    "ki",
+    "ko",
+    "ma",
+    "me",
+    "pi",
+    "pu",
+    "qe",
+    "sa",
+    "ti",
+    "tu"
+   ],
+   "matches": {
+    "a": [
+     "a-ri"
+    ],
+    "do": [
+     "do-ri"
+    ],
+    "du": [
+     "du-ri"
+    ],
+    "e": [
+     "e-ri"
+    ],
+    "ki": [
+     "ki-ri"
+    ],
+    "ko": [
+     "ko-ri"
+    ],
+    "ma": [
+     "ma-ri"
+    ],
+    "me": [
+     "me-ri"
+    ],
+    "pi": [
+     "pi-ri"
+    ],
+    "pu": [
+     "pu-ri"
+    ],
+    "qe": [
+     "qe-ri"
+    ],
+    "sa": [
+     "sa-ri"
+    ],
+    "ti": [
+     "ti-ri"
+    ],
+    "tu": [
+     "tu-ri"
+    ]
+   }
+  },
+  {
+   "sign": "A324",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "pe"
+   ],
+   "matches": {
+    "pe": [
+     "pe-di-ra"
+    ]
+   }
+  },
+  {
+   "sign": "A325",
+   "n_readable_words": 3,
+   "best": 1,
+   "argmax": [
+    "ro"
+   ],
+   "matches": {
+    "ro": [
+     "a-ro-za"
+    ]
+   }
+  },
+  {
+   "sign": "A328",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "a",
+    "do",
+    "jo",
+    "ke",
+    "to",
+    "we"
+   ],
+   "matches": {
+    "a": [
+     "a-e"
+    ],
+    "do": [
+     "do-e"
+    ],
+    "jo": [
+     "jo-e"
+    ],
+    "ke": [
+     "ke-e"
+    ],
+    "to": [
+     "to-e"
+    ],
+    "we": [
+     "we-e"
+    ]
+   }
+  },
+  {
+   "sign": "A342",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "de"
+   ],
+   "matches": {
+    "de": [
+     "pa-de-i"
+    ]
+   }
+  },
+  {
+   "sign": "A345",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "de",
+    "do",
+    "ko",
+    "no",
+    "po",
+    "qo",
+    "ro",
+    "ru",
+    "se",
+    "ti",
+    "to",
+    "wo"
+   ],
+   "matches": {
+    "de": [
+     "ja-de"
+    ],
+    "do": [
+     "ja-do"
+    ],
+    "ko": [
+     "ja-ko"
+    ],
+    "no": [
+     "ja-no"
+    ],
+    "po": [
+     "ja-po"
+    ],
+    "qo": [
+     "ja-qo"
+    ],
+    "ro": [
+     "ja-ro"
+    ],
+    "ru": [
+     "ja-ru"
+    ],
+    "se": [
+     "ja-se"
+    ],
+    "ti": [
+     "ja-ti"
+    ],
+    "to": [
+     "ja-to"
+    ],
+    "wo": [
+     "ja-wo"
+    ]
+   }
+  },
+  {
+   "sign": "A350",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "no",
+    "o",
+    "qe",
+    "ra",
+    "ro",
+    "wo"
+   ],
+   "matches": {
+    "no": [
+     "a-ta-no"
+    ],
+    "o": [
+     "a-ta-o"
+    ],
+    "qe": [
+     "a-ta-qe"
+    ],
+    "ra": [
+     "a-ta-ra"
+    ],
+    "ro": [
+     "a-ta-ro"
+    ],
+    "wo": [
+     "a-ta-wo"
+    ]
+   }
+  },
+  {
+   "sign": "A362",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "de",
+    "ja",
+    "je",
+    "jo",
+    "ko",
+    "na",
+    "no",
+    "o",
+    "po",
+    "ta",
+    "te",
+    "to",
+    "tu",
+    "wi",
+    "wo"
+   ],
+   "matches": {
+    "de": [
+     "wa-de"
+    ],
+    "ja": [
+     "wa-ja"
+    ],
+    "je": [
+     "wa-je"
+    ],
+    "jo": [
+     "wa-jo"
+    ],
+    "ko": [
+     "wa-ko"
+    ],
+    "na": [
+     "wa-na"
+    ],
+    "no": [
+     "wa-no"
+    ],
+    "o": [
+     "wa-o"
+    ],
+    "po": [
+     "wa-po"
+    ],
+    "ta": [
+     "wa-ta"
+    ],
+    "te": [
+     "wa-te"
+    ],
+    "to": [
+     "wa-to"
+    ],
+    "tu": [
+     "wa-tu"
+    ],
+    "wi": [
+     "wa-wi"
+    ],
+    "wo": [
+     "wa-wo"
+    ]
+   }
+  },
+  {
+   "sign": "AB34",
+   "n_readable_words": 4,
+   "best": 1,
+   "argmax": [
+    "ri",
+    "ru",
+    "te",
+    "wa"
+   ],
+   "matches": {
+    "ri": [
+     "pi-ri-te"
+    ],
+    "ru": [
+     "pi-ru-te"
+    ],
+    "te": [
+     "u-te-si"
+    ],
+    "wa": [
+     "u-wa-si"
+    ]
+   }
+  },
+  {
+   "sign": "AB49",
+   "n_readable_words": 3,
+   "best": 1,
+   "argmax": [
+    "a",
+    "de",
+    "do",
+    "jo",
+    "ka",
+    "ke",
+    "ma",
+    "ne",
+    "no",
+    "o",
+    "po",
+    "re",
+    "ro2",
+    "so",
+    "su",
+    "ta",
+    "te"
+   ],
+   "matches": {
+    "a": [
+     "u-a"
+    ],
+    "de": [
+     "u-de"
+    ],
+    "do": [
+     "u-do"
+    ],
+    "jo": [
+     "u-jo"
+    ],
+    "ka": [
+     "u-ka"
+    ],
+    "ke": [
+     "u-ke"
+    ],
+    "ma": [
+     "u-ma"
+    ],
+    "ne": [
+     "u-ne"
+    ],
+    "no": [
+     "u-no"
+    ],
+    "o": [
+     "u-o"
+    ],
+    "po": [
+     "u-po"
+    ],
+    "re": [
+     "u-re"
+    ],
+    "ro2": [
+     "u-ro2"
+    ],
+    "so": [
+     "u-so"
+    ],
+    "su": [
+     "u-su"
+    ],
+    "ta": [
+     "u-ta"
+    ],
+    "te": [
+     "u-te"
+    ]
+   }
+  },
+  {
+   "sign": "AB82",
+   "n_readable_words": 1,
+   "best": 1,
+   "argmax": [
+    "de",
+    "ke",
+    "ki",
+    "ko",
+    "me",
+    "ni",
+    "o",
+    "pe",
+    "pi",
+    "po",
+    "qa",
+    "qe",
+    "ra",
+    "re",
+    "ri",
+    "ru",
+    "se",
+    "so",
+    "ta",
+    "te",
+    "to",
+    "u",
+    "wa",
+    "we",
+    "wo"
+   ],
+   "matches": {
+    "de": [
+     "e-de"
+    ],
+    "ke": [
+     "e-ke"
+    ],
+    "ki": [
+     "e-ki"
+    ],
+    "ko": [
+     "e-ko"
+    ],
+    "me": [
+     "e-me"
+    ],
+    "ni": [
+     "e-ni"
+    ],
+    "o": [
+     "e-o"
+    ],
+    "pe": [
+     "e-pe"
+    ],
+    "pi": [
+     "e-pi"
+    ],
+    "po": [
+     "e-po"
+    ],
+    "qa": [
+     "e-qa"
+    ],
+    "qe": [
+     "e-qe"
+    ],
+    "ra": [
+     "e-ra"
+    ],
+    "re": [
+     "e-re"
+    ],
+    "ri": [
+     "e-ri"
+    ],
+    "ru": [
+     "e-ru"
+    ],
+    "se": [
+     "e-se"
+    ],
+    "so": [
+     "e-so"
+    ],
+    "ta": [
+     "e-ta"
+    ],
+    "te": [
+     "e-te"
+    ],
+    "to": [
+     "e-to"
+    ],
+    "u": [
+     "e-u"
+    ],
+    "wa": [
+     "e-wa"
+    ],
+    "we": [
+     "e-we"
+    ],
+    "wo": [
+     "e-wo"
+    ]
+   }
+  },
+  {
+   "sign": "A307",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A309A",
+   "n_readable_words": 2,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A309B",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A310",
+   "n_readable_words": 3,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A319",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A323",
+   "n_readable_words": 2,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A327",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A329",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A331",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A333",
+   "n_readable_words": 3,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A349",
+   "n_readable_words": 1,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "A363",
+   "n_readable_words": 2,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  },
+  {
+   "sign": "AB47",
+   "n_readable_words": 4,
+   "best": 0,
+   "argmax": [],
+   "matches": {}
+  }
+ ]
+}
