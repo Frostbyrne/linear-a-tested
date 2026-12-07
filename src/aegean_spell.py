@@ -101,12 +101,13 @@ def reduce_translit(tr):
     out = []
     for s in tr.split('-'):
         s = s.lower()
-        s = {'a2': 'a', 'a3': 'ai', 'pu2': 'pu', 'ra2': 'ra', 'ra3': 'rai', 'ro2': 'ro', 'ta2': 'ta',
+        s = {'a2': 'a', 'a3': 'a-i', 'pu2': 'pu', 'ra2': 'ra', 'ra3': 'ra-i', 'ro2': 'ro', 'ta2': 'ta',
              'pa3': 'pa', 'pte': 'te', 'nwa': 'na', 'dwe': 'de', 'dwo': 'do', 'twe': 'te', 'two': 'to',
-             'swi': 'si', 'au': 'au', 'ai': 'ai'}.get(s, s)
-        s = normalize(s)
-        if s.startswith('q'): s = 'k' + s[1:]
-        out.append(s)
+             'swi': 'si', 'au': 'a-u', 'ai': 'a-i'}.get(s, s)
+        for part in s.split('-'):
+            part = normalize(part)
+            if part.startswith('q'): part = 'k' + part[1:]
+            out.append(_fix(part))   # same absent-sign substitutions as spell() (zu->su, ji->i, ...)
     return '-'.join(out)
 
 

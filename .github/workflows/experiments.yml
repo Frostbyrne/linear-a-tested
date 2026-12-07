@@ -41,6 +41,7 @@ jobs:
               for ms in 3 4; do
                 python -I src/exp3_tribunal.py --corpus LB --minsyl $ms --modes exact,skeleton --out out/exp3_LB_control_n3_m$ms.json > out/LB_m$ms.log
               done
+              python -I src/exp3_mink.py > out/mink.log; cp results/exp3_LA_matches_needed.json out/
               for m in standard data/claims/dimino_kaphtor_2026.json data/claims/revesz_2017_west_ugric.json; do
                 n=$(basename $m .json)
                 for ms in 3 4; do

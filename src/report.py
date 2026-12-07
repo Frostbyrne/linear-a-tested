@@ -119,6 +119,15 @@ def main():
     dm3 = {x['lang']: x for x in ex(la3['dimino_kaphtor_2026'], 'skeleton')}
     sem = ['Akkadian', 'Aramaic', 'Hebrew', 'Syriac', 'Ugaritic', 'ProtoSemitic']
     lbsk = {x['lang']: x for x in ex(lb3, 'skeleton')}
+    mk = J('exp3_LA_matches_needed.json') if os.path.exists(os.path.join(RES, 'exp3_LA_matches_needed.json')) else None
+    if mk:
+        dmk = mk['dimino_kaphtor_2026']['lexicons']
+        cant = [l for l in ['Ugaritic', 'ProtoSemitic', 'Egyptian', 'Hurrian', 'Luwian'] if dmk.get(l, {}).get('matches_needed') is None]
+        need = [f"{l} {dmk[l]['matches_needed']}" for l in ['Akkadian', 'Aramaic', 'Syriac', 'Hebrew', 'Hittite', 'Etruscan'] if dmk.get(l, {}).get('matches_needed')]
+        mk_text = (f'under Di Mino\'s map {", ".join(cant)} have no entries of 4+ syllables and cannot score at all, and the others would need this many exact 4+-syllable matches '
+                   f'(of {mk["dimino_kaphtor_2026"]["corpus_types_ge4"]} readable Linear A words) to pass: {", ".join(need)}. So "no Semitic language passes" is largely built in - which is exactly why such claims cannot be confirmed by vocabulary matching either.')
+    else:
+        mk_text = ''
     nonsem_better = sorted([l for l, x in dm3.items() if l not in sem and (x['z'] or 0) > max((dm3[s]['z'] or 0) for s in sem if s in dm3)])
 
     css = """
@@ -147,11 +156,12 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              f'<li><b>Vocabulary matching cannot currently identify Linear A\'s language.</b> On the full Linear B corpus our pre-registered test finds Greek decisively '
              f'(z = {g4["z"]:.1f}; every one of 20 unrelated lexicons |z| ≤ {ctrl4:.1f}). But on a Linear B sample the size of the readable Linear A corpus, with <i>perfect</i> sign values, '
              f'it detects Greek in only {p1[0]} of {p1[1]} replicates; with 20–30% wrong values almost never. '
-             f'Reaching 80% power would take about <b>{n0:g}× more readable text with perfect values, ~{n2:g}× if a fifth of the values are wrong</b> '
+             f'Reaching 80% power would take about <b>{n0:g}× more readable text with perfect values, and at least ~{n2:g}× (essentially all of Linear B; 16/20, so uncertain) if a fifth of the values are wrong</b> '
              f'(control false-positive rate {tot_fp}/{tot_ct}). And the lexicon matters as much as the corpus: with a 3,000-word Greek lexicon even the <i>entire</i> Linear B corpus does not reveal Greek - '
              f'while the open lexicons of Hittite, Luwian, Hurrian, Akkadian or Etruscan hold 17-560 words.</li>'
              f'<li><b>Under that test, no language passes for Linear A</b> - not with the standard values, not with Di Mino\'s 2026 Semitic values, not with Revesz\'s 2017 Ugric values. '
-             f'Given the power analysis, this is <i>uninformative</i> about the true language - and that is the point: no lexical "decipherment" of Linear A can currently be statistically supported.</li>'
+             f'Given the power analysis, this is <i>uninformative</i> about the true language - and that is the point: no lexical "decipherment" of Linear A can currently be statistically supported. '
+             f'For the small ancient lexicons the test is close to vacuous: {mk_text}</li>'
              f'<li><b>Lenient methods produce false decipherments.</b> Consonant-root ("skeleton") matching, the kind of root comparison common in Semitic-style readings, applied to <i>Linear B</i> - which is Greek - '
              f'makes it look Semitic (Aramaic z = {lbsk["Aramaic"]["z"]:.1f}, Proto-Semitic {lbsk["ProtoSemitic"]["z"]:.1f}, Akkadian {lbsk["Akkadian"]["z"]:.1f}) and even more Basque '
              f'(z = {lbsk["Basque"]["z"]:.1f}), while Greek scores z = {lbsk["AncientGreek"]["z"]:.1f}. Shorter (3-syllable) exact matches likewise flag unrelated languages. '
@@ -166,7 +176,7 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
 
     H.append('<h2>2. The positive control and the power problem</h2>'
              '<p><b>Statistic.</b> K = number of corpus word types of ≥ 4 syllables whose reading is identical to a lexicon entry. <b>Null.</b> The expected K if the lexicon were replaced by '
-             'pseudo-words of the same size and length profile generated from the lexicon\'s own syllable-trigram statistics (computed exactly; Monte-Carlo agreement checked). '
+             'pseudo-words of the same size and length profile generated from the lexicon\'s own syllable-trigram statistics (computed exactly; agrees with Monte-Carlo simulation of the same chain, <code>--R</code> option). '
              f'<b>Decision rule</b> (<a href="https://github.com/Frostbyrne/linear-a-tested/blob/master/PREREGISTRATION.md">pre-registered</a> before any Linear A run): p &lt; 0.05/{THR_N} and z above every other lexicon\'s z.</p>')
     H.append(svg_z({'Linear B (Greek) - full corpus': ex(lb4), 'Linear A - standard values': ex(la['standard'])}))
     H.append('<p>Greek (blue) stands alone on Linear B. On Linear A nothing stands out. Hover a dot for numbers.</p>')
@@ -224,6 +234,9 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
     H.append('<h2>6. Limitations</h2><ul><li>Wiktionary lexicons are uneven (Luwian 57, Hurrian 17 entries; Hungarian and Greek tens of thousands) - small lexicons have little power, '
              'and modern Hungarian/Hebrew are proxies for the ancient stages claimants invoke.</li><li>One fixed spelling rule set is applied to all languages; it was validated on Greek only.</li>'
              '<li>The Linear B sample is a generous stand-in for Linear A: its long words are more numerous (≈200 vs 147 types of ≥4 syllables), so real Linear A power is if anything lower.</li>'
+             '<li>The second decision condition (z above every control) is unstable when a control\'s expected count is near zero: a single chance match can give a control a very large z '
+             '(e.g. Basque z = 6.3 from one match under Di Mino\'s map). It did not change any decision here, but it makes the rule stricter than its nominal level.</li>'
+             '<li>Claimed phonemic values (Di Mino, Revesz) are concatenated and re-spelled with the same Aegean spelling rules as the lexicons.</li>'
              '<li>Claim value maps were transcribed from the claimants\' public materials; errors are possible and correctable (data/claims/).</li></ul>')
     H.append('<h2>7. Reproduce</h2><p><code>python -I src/corpus.py; python -I src/exp1_value_transfer.py; ... ; NGRAM=3 python -I src/exp3_tribunal.py --corpus LB --minsyl 4 --out x.json</code> '
              '- or run the <code>experiments</code> GitHub Actions workflow. Code MIT; data under source licences (see LICENSE). '

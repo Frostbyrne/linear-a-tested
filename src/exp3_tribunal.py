@@ -63,22 +63,23 @@ def expand_skel(keys):
 
 
 class Markov:
-    """Bigram chain over units (syllables or consonants) with start/end."""
-    def __init__(self, seqs):
+    """n-gram chain (order = NGRAM env, default 2) over units with start/end padding."""
+    def __init__(self, seqs, order=None):
+        self.o = order or int(os.environ.get('NGRAM', 2))
         self.t = collections.defaultdict(collections.Counter)
         for q in seqs:
-            u = ['^'] + q + ['$']
-            for a, b in zip(u, u[1:]):
-                self.t[a][b] += 1
+            u = ['^'] * (self.o - 1) + q + ['$']
+            for i in range(self.o - 1, len(u)):
+                self.t[tuple(u[i - self.o + 1:i])][u[i]] += 1
         self.c = {a: (list(c.keys()), list(_cum(c.values()))) for a, c in self.t.items()}
 
     def sample(self, rng, maxlen=12):
-        out, a = [], '^'
+        out, h = [], ['^'] * (self.o - 1)
         while len(out) < maxlen:
-            keys, cum = self.c[a]
+            keys, cum = self.c[tuple(h[len(h) - self.o + 1:])]
             b = keys[bisect.bisect_right(cum, rng.random() * cum[-1])]
             if b == '$': break
-            out.append(b); a = b
+            out.append(b); h.append(b)
         return out
 
 

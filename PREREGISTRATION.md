@@ -37,3 +37,12 @@ would have to detect a true relative with a lexicon of that quality.
    exploratory extensions. They use the same decision rule.
 3. Linear A sexed animal signs (*21F, *22M and similar) are treated as logograms, not syllabograms, and the AB21/AB22 correction
    (Tsirkas 2026) was applied before any tribunal run on Linear A.
+4. The false-positive figures quoted above (Basque 5.1, Nahuatl 4.3, Tamil 4.0, Greek skeleton −5.4) come from the pre-freeze
+   **bigram** null run, restored as `results/exp3_LB_control_bigram_m3_prefreeze.json`. Under the trigram null the
+   corresponding minsyl=3 values are Hungarian 8.8, Sanskrit 6.8, Tamil 6.1, Basque 4.5 (exact), and Greek skeleton −1.0. The conclusion is
+   unchanged: minsyl=3 and skeleton modes are not specific.
+5. Claim value maps were added after the freeze (commit 7aad4da). Claimed phonemic values are concatenated and re-spelled with
+   `aegean_spell.spell()`, the same rules applied to lexicons.
+6. After an independent code review (2026-12-07), `reduce_translit` was changed so that the diphthong signs (ai, au, a3, ra3)
+   and the absent CV combinations (zu → su, ...) are reduced exactly as `spell()` writes them; previously such words could
+   never match. All tribunal results were re-run. The Monte-Carlo check (`--R`) now uses the same n-gram order as the analytic null.
