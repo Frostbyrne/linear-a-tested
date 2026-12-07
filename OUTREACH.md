@@ -11,6 +11,7 @@
 | 2026-12-07 | https://github.com/Frostbyrne/linear-a-tested/releases/tag/v1.0 | Release v1.0; Pages write-up https://frostbyrne.github.io/linear-a-tested/ | published |
 | 2026-12-07 | https://github.com/Frostbyrne/proto-elamite-tested | Follow-on project: Proto-Elamite sign→numeral-system lexicon (Pages + v1.0 + Software Heritage) | published |
 | 2026-12-07 | https://github.com/nlarch/proto-elamite/issues/2 | Complementary result shared with the totals-closure project | filed |
+| 2026-12-07 | https://github.com/sfu-natlang/pe-sign-value-data/issues/1 | Held-out test of proposed PE phonetic values (Desset 2022 / Dahl 2019) shared with the data maintainers | filed |
 
 ## Optional extra amplification (drafted; needs a human account or a human-review attestation)
 Already done autonomously: public repo + release + Pages, Software Heritage SWHID, 5 upstream issues to the corpus and claim maintainers.
