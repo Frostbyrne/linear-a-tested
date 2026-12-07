@@ -239,7 +239,7 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              '<li>Claim value maps were transcribed from the claimants\' public materials; errors are possible and correctable (data/claims/).</li></ul>')
     H.append('<h2>7. Reproduce</h2><p><code>python -I src/corpus.py; python -I src/exp1_value_transfer.py; ... ; NGRAM=3 python -I src/exp3_tribunal.py --corpus LB --minsyl 4 --out x.json</code> '
              '- or run the <code>experiments</code> GitHub Actions workflow. Code MIT; data under source licences (see LICENSE). '
-             'Repository: <a href="https://github.com/Frostbyrne/linear-a-tested">github.com/Frostbyrne/linear-a-tested</a>.</p>')
+             'Repository: <a href="https://github.com/Frostbyrne/linear-a-tested">github.com/Frostbyrne/linear-a-tested</a>; permanent archive: <a href="https://archive.softwareheritage.org/swh:1:snp:eee98c298127d8708537995fe483907d09f7f119">swh:1:snp:eee98c29…</a>.</p>')
     H.append('<h2>Prior work and credits</h2><p>GORILA (Godart &amp; Olivier); lineara.xyz (R. Mwenge); DĀMOS (F. Aurora); SigLA (Salgarella &amp; Castellan); '
              'Tsirkas 2026 (AB21/22 correction); Zolden &amp; Claude 2026 (DecipherLinearA: value-transfer and onomastic permutation tests, replicated here); Corazza et al. 2021 (fractions); '
              'Steele &amp; Meißner 2017; Davis 2026; Barber 1974 (decipherment thresholds); Di Mino 2026 (kaphtor, CC BY 4.0); Revesz 2017; kaikki.org/Wiktextract.</p>'
