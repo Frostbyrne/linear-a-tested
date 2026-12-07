@@ -4,7 +4,7 @@ how demanding the test is for small lexicons (review finding, 2026-12-07)."""
 import sys, os, json, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from exp3_tribunal import (load_lexicon, lex_keys, reduce_types, units, analytic_null, la_types, standard_map,
-                           claim_map, ROOT)
+                           claim_map, claim_types, ROOT)
 from aegean_spell import spell
 
 THR = 0.05 / 21
@@ -18,8 +18,7 @@ def main():
         if path is None:
             types = la_types(standard_map(), 4)
         else:
-            raw = la_types(claim_map(os.path.join(ROOT, path)), 4, sep='')
-            types = collections.Counter({spell(w): n for w, n in raw.items() if spell(w)})
+            types = claim_types(claim_map(os.path.join(ROOT, path)), 4)   # corrected 2026-12-07 (per-sign re-spelling)
         cset = sorted(k for k in reduce_types(types, 'exact') if k and len(units(k, 'exact')) >= 4)
         rows = {}
         for lang in langs:

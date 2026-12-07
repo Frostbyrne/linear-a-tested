@@ -20,7 +20,7 @@ Corpora:  LA  = Linear A (lineara.xyz, Tsirkas AB21/22 fix), read with a value m
           LBs = Linear B subsampled to Linear A token count, optionally with a fraction of sign values
                 scrambled (simulating imperfect value transfer)  [power analysis]
 """
-import sys, os, json, random, collections, math, csv, argparse, bisect
+import sys, os, json, random, collections, math, csv, argparse, bisect, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load_corpus, D
 from corpus import LB as LBVAL
@@ -32,7 +32,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # ---------------------------------------------------------------- lexicons
 def load_lexicon(lang):
     sp = []
-    with open(os.path.join(ROOT, 'data', 'lexicons', lang + '.tsv'), encoding='utf-8') as f:
+    path = os.path.join(ROOT, 'data', 'lexicons', lang + '.tsv')
+    if not os.path.exists(path):   # supplementary lexicons outside the pre-registered set of 21
+        path = os.path.join(ROOT, 'data', 'lexicons_extra', lang + '.tsv')
+    with open(path, encoding='utf-8') as f:
         next(f)
         for line in f:
             src, s = line.rstrip('\n').split('\t')
@@ -224,12 +227,16 @@ _LA_EXTRA = {'ju': 65, 'zu': 79, 'pa3': 56, 'pu2': 29, 'ra2': 76, 'ta2': 66, 'a3
 _CLAIM_PRE = {'x': 'k', 'λ': 'r', 'ɟ': 'd', 'ŋ': 'n', 'ʃ': 's'}
 
 
-def claim_map(path):
-    """Claimed sign values -> {sign_id: phonemic value}. Keys may be AB/A numbers ('AB08', '*301') or
-    Linear B value names ('pa3', 'ju') as in the kaphtor table.  Alternatives 'fe/pe' -> first;
-    'j(i)' -> 'ji'.  Logograms and fraction signs are ignored (only word-internal signs matter)."""
+def claim_map(path, arm='full'):
+    """Claimed sign values -> {sign_id: phonemic value}. Keys may be AB/A numbers ('AB08', '*301', '*21f',
+    '*28b') or Linear B value names ('pa3', 'ju').  Alternatives 'fe/pe' -> first; 'j(i)' -> 'ji'.
+    arm: 'full'   every claimed value;
+         'tier'   values the claimant rates confidence >= 0.7, plus values identical to Linear B;
+         'strict' only values identical to Linear B (sign_values_detail.differs_from_linear_b == False).
+    Corrected 2026-12-07: sub-variant signs (*21f, *28b) and *118 are kept (previously dropped by an isdigit filter)."""
     d = json.load(open(path, encoding='utf-8'))
     sv = d.get('sign_values') or {}
+    det = d.get('sign_values_detail') or {}
     inv = {v: k for k, v in LBVAL.items()}
     inv.update(_LA_EXTRA)
     m = {}
@@ -237,6 +244,9 @@ def claim_map(path):
         if isinstance(v, dict):
             v = v.get('value') or v.get('primary') or v.get('reading')
         if not v or not isinstance(v, str): continue
+        dd = det.get(k) or {}
+        if arm == 'strict' and dd.get('differs_from_linear_b', True): continue
+        if arm == 'tier' and dd.get('differs_from_linear_b', True) and (dd.get('confidence') or 0) < 0.7: continue
         v = v.split('/')[0].replace('(', '').replace(')', '').strip().lower()
         v = ''.join(_CLAIM_PRE.get(c, c) for c in v)
         k2 = k.strip().lower().rstrip('?')
@@ -244,11 +254,55 @@ def claim_map(path):
             sid = 'AB%02d' % inv[k2]
         else:
             num = k2.replace('*', '').replace('ab', '').replace('a', '', 1) if k2[:1] in '*a' else ''
-            if not num.isdigit(): continue
-            n = int(num)
-            sid = ('AB%02d' % n) if n <= 91 else ('A%d' % n)
+            mm = re.match(r'^(\d+)([a-z]?)$', num)
+            if not mm: continue
+            n, suf = int(mm.group(1)), mm.group(2).upper()
+            if suf:
+                sid = ('AB%03d%s' % (n, suf)) if n <= 91 and suf in 'FM' else ('A%03d%s' % (n, suf))
+            else:
+                sid = ('AB%02d' % n) if n <= 91 else ('AB%d' % n if n == 118 else 'A%d' % n)
         m[sid] = v
     return m
+
+
+def respell_signs(vals):
+    """Spell each claimed sign value on its own (no vowel merging across sign boundaries).  Consonants that end a
+    value (VC/CVC, e.g. *310 = in), or a whole consonant-only value (e.g. Revesz's n, r, pj), are carried onto the
+    next sign and spelled with it (ka-ri-in-i -> ka-ri-i-ni); word-finally they are dropped, as Aegean spelling
+    drops final consonants."""
+    out, carry = [], ''
+    for v in vals:
+        nv = normalize(v)
+        if not nv: return None
+        nv = carry + nv; carry = ''
+        m = re.search(r'([^aeiou]+)$', nv)
+        if m:
+            carry = m.group(1); nv = nv[:m.start()]
+        if not nv: continue
+        sp = spell(nv)
+        if not sp: return None
+        out.append(sp)
+    return '-'.join(out) if out else None
+
+
+PHONETIC_LOGO = {'AB021F', 'A028B', 'AB118'}   # logogram-classed signs that a claim may read phonetically
+
+
+def claim_types(vmap, minsyl):
+    """Corrected reading of a claimed map: each sign is re-spelled SEPARATELY (no vowel merging across sign
+    boundaries) and multi-sign groups containing phonetically-read logogram-classed signs are included."""
+    types = collections.Counter()
+    for r in load_corpus():
+        for t in r['tokens']:
+            ss = t.get('s') or []
+            if '?' in ss or len(ss) < minsyl or not all(s in vmap for s in ss): continue
+            if t['t'] == 'word': pass
+            elif t['t'] == 'logo' and any(s in PHONETIC_LOGO for s in ss) and \
+                    all(k == 'syl' or s in PHONETIC_LOGO for s, k in zip(ss, t.get('kinds') or ['syl'] * len(ss))): pass
+            else: continue
+            w = respell_signs([vmap[s] for s in ss])
+            if w: types[w] += 1
+    return types
 
 
 def lb_tokens():
@@ -311,6 +365,7 @@ def main():
     ap.add_argument('--modes', default='exact,skeleton')
     ap.add_argument('--minsyl', type=int, default=3)
     ap.add_argument('--R', type=int, default=0)
+    ap.add_argument('--arm', default='full')            # claimed maps: full | tier | strict
     ap.add_argument('--scramble', type=float, default=0.0)  # LBs: fraction of sign values scrambled
     ap.add_argument('--mult', type=float, default=1.0)    # LBs: corpus size as a multiple of Linear A
     ap.add_argument('--reps', type=int, default=1)          # LBs: number of subsample replicates
@@ -327,10 +382,9 @@ def main():
                 vm = standard_map(); results['map_size'] = len(vm)
                 yield 'LA', la_types(vm, a.minsyl)
             else:
-                vm = claim_map(a.map); results['map_size'] = len(vm); results['map'] = vm
-                # claimed phonemic values: concatenate and re-spell with the same Aegean orthography
-                raw = la_types(vm, a.minsyl, sep='')
-                yield 'LA', collections.Counter({spell(w): n for w, n in raw.items() if spell(w)})
+                vm = claim_map(a.map, a.arm); results['map_size'] = len(vm); results['map'] = vm; results['arm'] = a.arm
+                # corrected 2026-12-07: each claimed sign value is re-spelled separately (no cross-sign merging)
+                yield 'LA', claim_types(vm, a.minsyl)
         elif a.corpus == 'LB':
             yield 'LB', collections.Counter({f: n for f, n in lb_tokens() if n > 0})
         elif a.corpus == 'LBs':

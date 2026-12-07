@@ -3,7 +3,7 @@ message: "If you use this software or its results, please cite it as below, and 
 title: "Linear A, tested: calibrated statistical tests of sign values and language-affiliation claims"
 authors:
   - name: "Frostbyrne"
-version: "1.0.0"
+version: "1.0.2"
 date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/Frostbyrne/linear-a-tested"

@@ -52,3 +52,12 @@ Send the same note to the Language Log contact, with the headline: "Linear B loo
 ### D. Community forums (post once, on accounts the user controls)
 - r/linguistics, with a sober title: "A calibrated power analysis: how much Linear A text would a lexical decipherment need?" No hype, and link the write-up.
 - The Aegean-scripts list "Aegeanet" (if the user has access).
+
+## Email outreach (monitor, user-approved 2026-12-07)
+| 2026-12-07 | pms45@cam.ac.uk (Steele) | Calibrated power analysis for lexical tests of Linear A | sent |
+| 2026-12-07 | es636@cam.ac.uk (Salgarella, SigLA) | same | sent | — BOUNCED 2026-12-07 (550 5.4.1 recipient rejected); do not retry
+| 2026-12-07 | Language Log, Brent Davis | skipped: no confirmed public address |
+
+## Responses and outcomes (maintenance pass 2026-12-07)
+- plasma-ai/kaphtor#3: the author (tdimino) replied at length and closed it. VALID criticism, verified: claim_map() runs use sep='' and re-spelling, which merges vowels across sign boundaries (exp3_tribunal.py ~L330), so the kaphtor row doesn't test the published map. Also claimed: *21f/*28b dropped by isdigit(), tiers flattened, lex_keys/reduce_types skeleton asymmetry, minsyl=4 starving Semitic lexicons. Replied acknowledging and committing to a corrected run https://github.com/plasma-ai/kaphtor/issues/3#issuecomment-7488222893. FOLLOW-UP OWED: fix exp3_tribunal.py and rerun the kaphtor row (strict-LB arm, tier-filtered arm, 2–3-syllable arms, kaphtor semitic_roots.json lexicon), then update the write-up.
+- 2026-12-07 FOLLOW-UP DONE (pending post): bug reproduced (14/198 readable 4+-sign tokens re-spelled differently; 3 fell below 4 syllables). Fixed (per-sign re-spelling, *21f/*28b/*118 kept), all claimed-map results regenerated, strict/tier/full x 2/3/4-syllable arms + SemiticRootsKaphtor lexicon in results/corrected_2026-12-07/. No decision changed; Basque anarkista match was an artifact. Corrections section in README + write-up; release v1.0.2. Same bug fixed in decipherment-claim-checker (25/36 entries affected), recalibration + rescoring running.

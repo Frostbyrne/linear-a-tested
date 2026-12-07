@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-07",
+ "claim": "dimino_kaphtor_2026",
+ "lexicon_added": "SemiticRootsKaphtor (10,416 forms from plasma-ai/kaphtor data/semitic-roots/semitic_roots.json, CC BY 4.0)",
+ "rows": [
+  {
+   "arm": "strict",
+   "minsyl": 2,
+   "map_size": 54,
+   "corpus_types": 362,
+   "semitic_roots": {
+    "K": 82,
+    "expected": 74.21,
+    "z": 2.81,
+    "p": 0.0029538038446647527,
+    "rank_by_z": 16,
+    "n_ranked": 22
+   },
+   "top3_by_z": [
+    [
+     "AncientGreek",
+     11.0
+    ],
+    [
+     "Hungarian",
+     10.7
+    ],
+    [
+     "Hebrew",
+     7.1
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 16
+  },
+  {
+   "arm": "strict",
+   "minsyl": 3,
+   "map_size": 54,
+   "corpus_types": 258,
+   "semitic_roots": {
+    "K": 14,
+    "expected": 11.53,
+    "z": 1.41,
+    "p": 0.12893842867947852,
+    "rank_by_z": 9,
+    "n_ranked": 15
+   },
+   "top3_by_z": [
+    [
+     "AncientGreek",
+     5.5
+    ],
+    [
+     "Basque",
+     4.2
+    ],
+    [
+     "Georgian",
+     3.9
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 4
+  },
+  {
+   "arm": "strict",
+   "minsyl": 4,
+   "map_size": 54,
+   "corpus_types": 110,
+   "semitic_roots": {
+    "K": 0,
+    "expected": 0.05,
+    "z": -0.24,
+    "p": 1.0,
+    "rank_by_z": 6,
+    "n_ranked": 9
+   },
+   "top3_by_z": [
+    [
+     "Hungarian",
+     1.0
+    ],
+    [
+     "AncientGreek",
+     0.9
+    ],
+    [
+     "Basque",
+     -0.1
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 0
+  },
+  {
+   "arm": "tier",
+   "minsyl": 2,
+   "map_size": 66,
+   "corpus_types": 511,
+   "semitic_roots": {
+    "K": 109,
+    "expected": 98.7,
+    "z": 3.15,
+    "p": 0.0008630477037955422,
+    "rank_by_z": 15,
+    "n_ranked": 22
+   },
+   "top3_by_z": [
+    [
+     "AncientGreek",
+     12.3
+    ],
+    [
+     "Hungarian",
+     11.7
+    ],
+    [
+     "Hebrew",
+     8.1
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 16
+  },
+  {
+   "arm": "tier",
+   "minsyl": 3,
+   "map_size": 66,
+   "corpus_types": 378,
+   "semitic_roots": {
+    "K": 19,
+    "expected": 15.75,
+    "z": 1.56,
+    "p": 0.09167272562488045,
+    "rank_by_z": 11,
+    "n_ranked": 15
+   },
+   "top3_by_z": [
+    [
+     "AncientGreek",
+     5.9
+    ],
+    [
+     "Hungarian",
+     4.0
+    ],
+    [
+     "Basque",
+     3.7
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 6
+  },
+  {
+   "arm": "tier",
+   "minsyl": 4,
+   "map_size": 66,
+   "corpus_types": 167,
+   "semitic_roots": {
+    "K": 1,
+    "expected": 0.27,
+    "z": 1.55,
+    "p": 0.25667682758552035,
+    "rank_by_z": 1,
+    "n_ranked": 9
+   },
+   "top3_by_z": [
+    [
+     "SemiticRootsKaphtor",
+     1.5
+    ],
+    [
+     "Georgian",
+     1.2
+    ],
+    [
+     "AncientGreek",
+     0.8
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 0
+  },
+  {
+   "arm": "full",
+   "minsyl": 2,
+   "map_size": 86,
+   "corpus_types": 555,
+   "semitic_roots": {
+    "K": 120,
+    "expected": 108.03,
+    "z": 3.41,
+    "p": 0.00032374745247290473,
+    "rank_by_z": 15,
+    "n_ranked": 22
+   },
+   "top3_by_z": [
+    [
+     "AncientGreek",
+     12.6
+    ],
+    [
+     "Hungarian",
+     12.2
+    ],
+    [
+     "Hebrew",
+     8.4
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 17
+  },
+  {
+   "arm": "full",
+   "minsyl": 3,
+   "map_size": 86,
+   "corpus_types": 410,
+   "semitic_roots": {
+    "K": 21,
+    "expected": 17.18,
+    "z": 1.71,
+    "p": 0.06683425284538136,
+    "rank_by_z": 11,
+    "n_ranked": 15
+   },
+   "top3_by_z": [
+    [
+     "AncientGreek",
+     6.1
+    ],
+    [
+     "Hungarian",
+     4.2
+    ],
+    [
+     "Basque",
+     3.6
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 6
+  },
+  {
+   "arm": "full",
+   "minsyl": 4,
+   "map_size": 86,
+   "corpus_types": 180,
+   "semitic_roots": {
+    "K": 1,
+    "expected": 0.27,
+    "z": 1.55,
+    "p": 0.25667682758552035,
+    "rank_by_z": 1,
+    "n_ranked": 9
+   },
+   "top3_by_z": [
+    [
+     "SemiticRootsKaphtor",
+     1.5
+    ],
+    [
+     "Georgian",
+     1.1
+    ],
+    [
+     "AncientGreek",
+     0.8
+    ]
+   ],
+   "n_lexicons_p_below_0.01": 0
+  }
+ ]
+}

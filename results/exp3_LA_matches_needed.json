@@ -110,7 +110,7 @@
   }
  },
  "dimino_kaphtor_2026": {
-  "corpus_types_ge4": 166,
+  "corpus_types_ge4": 180,
   "lexicons": {
    "Akkadian": {
     "lexicon_entries_ge4": 59,
@@ -119,7 +119,7 @@
    },
    "AncientGreek": {
     "lexicon_entries_ge4": 23646,
-    "null_mean": 1.2167819800434954,
+    "null_mean": 1.2810251397496402,
     "matches_needed": 5
    },
    "Aramaic": {
@@ -129,7 +129,7 @@
    },
    "Basque": {
     "lexicon_entries_ge4": 9598,
-    "null_mean": 0.024087152999654804,
+    "null_mean": 0.022262680539773427,
     "matches_needed": 2
    },
    "Egyptian": {
@@ -144,7 +144,7 @@
    },
    "Georgian": {
     "lexicon_entries_ge4": 14367,
-    "null_mean": 0.35984025184116053,
+    "null_mean": 0.3738887500847129,
     "matches_needed": 3
    },
    "Hebrew": {
@@ -159,7 +159,7 @@
    },
    "Hungarian": {
     "lexicon_entries_ge4": 28429,
-    "null_mean": 0.6444875568895481,
+    "null_mean": 0.5613035004451592,
     "matches_needed": 4
    },
    "Hurrian": {
@@ -194,7 +194,7 @@
    },
    "Sanskrit": {
     "lexicon_entries_ge4": 3169,
-    "null_mean": 0.9913984873043677,
+    "null_mean": 0.951071027373519,
     "matches_needed": 5
    },
    "Sumerian": {
@@ -209,7 +209,7 @@
    },
    "Tamil": {
     "lexicon_entries_ge4": 3757,
-    "null_mean": 0.20512319905349186,
+    "null_mean": 0.20461614085060043,
     "matches_needed": 3
    },
    "Ugaritic": {

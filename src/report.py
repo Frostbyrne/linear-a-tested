@@ -252,9 +252,14 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              'and modern Hungarian/Hebrew are proxies for the ancient stages claimants invoke.</li><li>One fixed spelling rule set is applied to all languages; it was validated on Greek only.</li>'
              '<li>The Linear B sample is a generous stand-in for Linear A: its long words are more numerous (≈200 vs 147 types of ≥4 syllables), so real Linear A power is if anything lower.</li>'
              '<li>The second decision condition (z above every control) is unstable when a control\'s expected count is near zero: a single chance match can give a control a very large z '
-             '(e.g. Basque z = 6.3 from one match under Di Mino\'s map). It did not change any decision here, but it makes the rule stricter than its nominal level.</li>'
-             '<li>Claimed phonemic values (Di Mino, Revesz) are concatenated and re-spelled with the same Aegean spelling rules as the lexicons.</li>'
+             '(an earlier version cited Basque z = 6.3 from one match under Di Mino\'s map; that match was an artifact of the bug corrected on 2026-12-07). It did not change any decision here, but it makes the rule stricter than its nominal level.</li>'
+             '<li>Claimed phonemic values (Di Mino, Revesz) are spelled sign by sign with the same Aegean spelling rules as the lexicons; sign-final consonants carry onto the next sign.</li>'
              '<li>Claim value maps were transcribed from the claimants\' public materials; errors are possible and correctable (data/claims/).</li></ul>')
+    H.append('<h2>Corrections</h2><p><b>2026-12-07.</b> Claimed sign values (Di Mino, Revesz) had been concatenated and re-spelled as one string, which merged vowels across sign boundaries; '
+             '<code>*21f</code>, <code>*28b</code> and <code>*118</code> were also dropped from Di Mino\'s map. Reported on <a href="https://github.com/plasma-ai/kaphtor/issues/3">plasma-ai/kaphtor#3</a>. '
+             'Fixed and all claimed-map results regenerated: no decision changed (no language passes under either map), but the Basque <i>anarkista</i> match was an artifact and is gone. '
+             'Strict, tier-filtered and full arms at 2, 3 and 4 syllables against a 10,416-form Semitic lexicon from kaphtor\'s CC BY 4.0 roots file are in <code>results/corrected_2026-12-07/</code>: '
+             'one ≥4-syllable Semitic match (<i>gubnatu</i>, p = 0.26); at 2–3 syllables many unrelated lexicons beat the null and Semitic does not stand out. Details in the README.</p>')
     H.append('<h2>7. Reproduce</h2><p><code>python -I src/corpus.py; python -I src/exp1_value_transfer.py; ... ; NGRAM=3 python -I src/exp3_tribunal.py --corpus LB --minsyl 4 --out x.json</code> '
              '- or run the <code>experiments</code> GitHub Actions workflow. Code MIT; data under source licences (see LICENSE). '
              'Repository: <a href="https://github.com/Frostbyrne/linear-a-tested">github.com/Frostbyrne/linear-a-tested</a>; permanent archive: <a href="https://archive.softwareheritage.org/swh:1:snp:eee98c298127d8708537995fe483907d09f7f119">swh:1:snp:eee98c29…</a>.</p>')

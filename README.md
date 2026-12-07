@@ -25,6 +25,43 @@ non-lexical evidence such as bilinguals, metrology or onomastics in Linear B rec
 
 Companion project: [Proto-Elamite, tested](https://github.com/Frostbyrne/proto-elamite-tested). It tests which signs go with which numeral system on held-out tablets.
 
+## Corrections
+
+**2026-12-07: claimed sign values were re-spelled across sign boundaries (fixed).** Reported by the author of
+kaphtor on [plasma-ai/kaphtor#3](https://github.com/plasma-ai/kaphtor/issues/3). For *claimed* value maps (Di Mino,
+Revesz), `exp3_tribunal.py` joined a word's values with no separator and re-spelled the whole string. Vowels then
+merged across sign boundaries (`ma-ri-re-i` became `ma-ri-re`, `ka-ri-*310-i` became 3 syllables), and some words fell
+below the 4-syllable cut. The standard (Linear B) map and the Linear B control were never affected. Two signs
+(`*21f`, `*28b`) and `*118` were also dropped from Di Mino's map by a digit-only filter.
+
+Fix: each claimed sign is now spelled on its own, and sign-final consonants (e.g. `*310 = in`) carry onto the next
+sign (`src/exp3_tribunal.py: respell_signs, claim_types`). The three dropped signs are kept, including in
+multi-sign groups the corpus classes as logograms. All claimed-map results were regenerated.
+
+What changed:
+- **The decisions did not change.** Under the pre-registered ≥4-syllable test, no language passes for Linear A under
+  Di Mino's or Revesz's map, as before.
+- **Di Mino's map:** readable ≥4-syllable word types went from 166 to 180. The one Basque match cited in the
+  limitations as "Basque z = 6.3" (`a-na-ki-ta`, Basque *anarkista*) was an artifact of the bug and is gone (K = 0).
+- **Revesz's map:** readable ≥4-syllable types went from 73 to 76. No exact matches, before or after.
+- **New arms, as committed on kaphtor#3** (`results/corrected_2026-12-07/`):
+  - a strict arm (only values identical to Linear B), a tier arm (values the author rates ≥ 0.7, plus Linear B
+    values) and the full map;
+  - 2- and 3-syllable cut-offs;
+  - a larger Semitic lexicon of 10,416 forms built from kaphtor's CC BY 4.0 `semitic_roots.json`
+    (`data/lexicons_extra/SemiticRootsKaphtor.tsv`; not one of the 21 pre-registered lexicons).
+
+  At ≥4 syllables, the Semitic-roots lexicon has 1 match (`ku-pa-na-tu`, Akkadian *gubnatu*) against 0.27
+  expected (p = 0.26) under the full and tier maps, and 0 under the strict map. No lexicon reaches p < 0.01 there.
+  At 2 and 3 syllables, many unrelated lexicons beat the null: 16–17 of 22 at p < 0.01 at 2 syllables, with Greek
+  and Hungarian highest. Semitic ranks 15th–16th of 22 by z at 2 syllables and 9th–11th of 15 at 3, so short-word
+  matching shows no Semitic-specific signal. It mainly shows that the pseudo-lexicon null is too lenient for short
+  words.
+- **Skeleton-mode asymmetry (also raised on kaphtor#3): confirmed, not yet changed.** Lexicon skeletons keep every
+  consonant of the source word, while corpus skeletons come from Aegean spellings that drop final and
+  pre-consonantal consonants. Only one extra final consonant is tolerated, so skeleton matching under-counts.
+  Skeleton mode is descriptive only and is never used for a decision.
+
 ## Repository map
 
 - `src/corpus.py` — canonical corpus from lineara.xyz. Sign identities come from Unicode, and the AB21/AB22
