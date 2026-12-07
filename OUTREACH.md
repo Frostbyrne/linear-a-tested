@@ -14,6 +14,8 @@
 | 2026-12-07 | https://github.com/sfu-natlang/pe-sign-value-data/issues/1 | Held-out test of proposed PE phonetic values (Desset 2022 / Dahl 2019) shared with the data maintainers | filed |
 | 2026-12-07 | https://github.com/Frostbyrne/rongorongo-tested | Rongorongo: 48-calendar calibration of Mamari (Pages + v1.0 + Software Heritage) | published |
 | 2026-12-07 | rochal/rongorongo issue | Calendar calibration shared with the project it extends | filed |
+| 2026-12-07 | https://github.com/Frostbyrne/indus-feasibility-seals | Indus feasibility calibrated on real seal legends (Pages + v1.0 + Software Heritage) | published |
+| 2026-12-07 | Savirinc/indus-script issue | Complementary seal-legend calibration shared | filed |
 
 ## Optional extra amplification (drafted; needs a human account or a human-review attestation)
 Already done autonomously: public repo + release + Pages, Software Heritage SWHID, 5 upstream issues to the corpus and claim maintainers.
