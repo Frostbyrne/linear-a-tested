@@ -1,0 +1,33 @@
+{
+ "args": {
+  "corpus": "LA",
+  "lang": "Basque",
+  "restarts": 3,
+  "iters": 100000,
+  "seed": 20261206,
+  "out": "out/exp9_anneal_LA_Basque.json"
+ },
+ "runs": [
+  {
+   "restart": 0,
+   "score": -15652.684423615916,
+   "score_with_true_values": -18171.820035945446,
+   "token_accuracy_vs_reference": 0.07766582703610411
+  },
+  {
+   "restart": 1,
+   "score": -15828.38831328694,
+   "score_with_true_values": -18083.551549194774,
+   "token_accuracy_vs_reference": 0.03526448362720403
+  },
+  {
+   "restart": 2,
+   "score": -15733.052364030265,
+   "score_with_true_values": -18133.93893815613,
+   "token_accuracy_vs_reference": 0.04659949622166247
+  }
+ ],
+ "restart_agreement_mean": 0.055994729907773384,
+ "n_signs": 97,
+ "n_word_tokens": 829
+}

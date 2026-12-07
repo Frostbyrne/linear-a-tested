@@ -35,6 +35,8 @@ non-lexical evidence such as bilinguals, metrology or onomastics in Linear B rec
 - `src/exp4_knossos.py` — tests whether the Linear A/B shared forms are enriched at Knossos.
 - `src/exp5_kuro.py` — KU-RO arithmetic audit and a fraction-value test.
 - `src/exp7_unvalued.py` — assigns values to unvalued signs by Linear B name matching. On signs with known values it is right in only 3 of 28 calls, so it is reported as a negative result.
+- `src/exp8_commodity.py` — tests which words are tied to which commodities. The known SA-RA2/grain association is recovered, and nothing new survives.
+- `src/exp9_anneal.py` — simulated-annealing decipherment that treats the script as a cipher. It fails its positive control: on Linear B it does not recover the known values even with a Greek lexicon, and on Linear A its restarts disagree.
 - `src/exp6_morphology.py` — edge-alternation test. It failed its positive control and is reported only as a negative.
 - `src/report.py` — builds `docs/index.html` from `results/`.
 - `data/` — corpus, Linear B word list, encoded lexicons, and the claim value maps with citations (`data/claims/`).

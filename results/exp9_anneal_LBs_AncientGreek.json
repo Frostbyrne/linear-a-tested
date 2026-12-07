@@ -1,0 +1,39 @@
+{
+ "args": {
+  "corpus": "LBs",
+  "lang": "AncientGreek",
+  "restarts": 4,
+  "iters": 150000,
+  "seed": 20261206,
+  "out": "out/exp9_anneal_LBs_AncientGreek.json"
+ },
+ "runs": [
+  {
+   "restart": 0,
+   "score": -11360.441859095108,
+   "score_with_true_values": -15353.858630424767,
+   "token_accuracy_vs_reference": 0.0787716955941255
+  },
+  {
+   "restart": 1,
+   "score": -11241.193961882875,
+   "score_with_true_values": -15353.858630424767,
+   "token_accuracy_vs_reference": 0.0814419225634179
+  },
+  {
+   "restart": 2,
+   "score": -11503.358916116707,
+   "score_with_true_values": -15353.858630424767,
+   "token_accuracy_vs_reference": 0.040943480195816645
+  },
+  {
+   "restart": 3,
+   "score": -11324.381368043198,
+   "score_with_true_values": -15353.858630424767,
+   "token_accuracy_vs_reference": 0.09123275478415666
+  }
+ ],
+ "restart_agreement_mean": 0.10539979231568015,
+ "n_signs": 55,
+ "n_word_tokens": 695
+}

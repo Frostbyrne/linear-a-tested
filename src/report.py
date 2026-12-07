@@ -90,7 +90,7 @@ def tbl(rows, head):
 
 def main():
     e1 = J('exp1_value_transfer.json'); e2 = J('exp2_context.json')
-    e4 = J('exp4_knossos.json'); e5 = J('exp5_kuro.json'); e7 = J('exp7_unvalued.json'); e8 = J('exp8_commodity.json')
+    e4 = J('exp4_knossos.json'); e5 = J('exp5_kuro.json'); e7 = J('exp7_unvalued.json'); e8 = J('exp8_commodity.json'); a_lb = J('exp9_anneal_LB_AncientGreek.json'); a_la_ag = [J(f'exp9_anneal_LA_{L}.json')['restart_agreement_mean'] for L in ['AncientGreek', 'Hebrew', 'Basque', 'Akkadian', 'Hittite']]
     lb4 = J('exp3_LB_control_n3_m4.json'); lb3 = J('exp3_LB_control_n3_m3.json')
     la = {n: J(f'exp3_LA_{n}_m4.json') for n in ['standard', 'dimino_kaphtor_2026', 'revesz_2017_west_ugric']}
     la3 = {n: J(f'exp3_LA_{n}_m3.json') for n in ['standard', 'dimino_kaphtor_2026', 'revesz_2017_west_ugric']}
@@ -238,7 +238,11 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
         ['Published decipherment keys (Di Mino 2026, Revesz 2017)', 'tested (Exp 3)', 'no language passes; consonant-root matching is shown to be non-specific'],
         ['Values for unvalued signs from Linear B name matches', 'tested (Exp 7)', f'fails calibration: {e7["calibration"]["unique_calls_correct"]}/{e7["calibration"]["unique_calls"]} correct on signs whose values are known'],
         ['Values for unvalued signs from sign context', 'tested (Exp 2)', f'real but weak signal (true value in top 5 for {e2["loo"]["top5"]}/{e2["loo"]["n"]} known signs): priors, not readings'],
-        ['Neural "cognate" decipherment (Luo et al. 2019/2021 style)', 'not run', 'needs a sizeable lexicon of a related language; Exp 3 shows even 3,000-word lexicons fail on the whole of Linear B'],
+        ['Unsupervised "cipher" decipherment: simulated annealing of the sign-to-sound key under a lexicon trigram model (Exp 9)', 'tested on CI',
+         f'fails its positive control even on the full Linear B corpus with a Greek lexicon: found keys out-score the true key ({a_lb["runs"][0]["score"]:,.0f} vs {a_lb["runs"][0]["score_with_true_values"]:,.0f}) yet recover only '
+         f'{min(r["token_accuracy_vs_reference"] for r in a_lb["runs"])*100:.0f}-{max(r["token_accuracy_vs_reference"] for r in a_lb["runs"])*100:.0f}% of sign tokens; on Linear A, restarts agree on only '
+         f'{min(a_la_ag)*100:.0f}-{max(a_la_ag)*100:.0f}% of the key for every language tried'],
+        ['Neural cognate decipherment (Luo et al. 2019/2021)', 'not run', 'a learned refinement of the same objective; it needs a lexicon of a closely related language, and Exp 3 and Exp 9 show the open lexicons cannot identify even Greek in Linear B'],
         ['Word meanings from commodity context (Exp 8)', 'tested', f'positive control passes (SA-RA2 with grain, q = {e8["significant_q05"][0]["q"]:.3f}); other hits are known terms or one duplicated list (HT 9a/b); only {e8["n_words_tested"]} words recur often enough to test'],
         ['Morphology (prefixing vs suffixing)', 'tested (Exp 6)', 'method fails its Linear B positive control'],
         ['Numerals and fractions (KU-RO totals)', 'tested (Exp 5)', 'arithmetic is known; too few fraction-bearing totals to test the fraction values'],

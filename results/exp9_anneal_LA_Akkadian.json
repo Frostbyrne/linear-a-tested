@@ -1,0 +1,33 @@
+{
+ "args": {
+  "corpus": "LA",
+  "lang": "Akkadian",
+  "restarts": 3,
+  "iters": 100000,
+  "seed": 20261206,
+  "out": "out/exp9_anneal_LA_Akkadian.json"
+ },
+ "runs": [
+  {
+   "restart": 0,
+   "score": -15512.348515109825,
+   "score_with_true_values": -17309.79986426054,
+   "token_accuracy_vs_reference": 0.07514693534844669
+  },
+  {
+   "restart": 1,
+   "score": -15398.81579167915,
+   "score_with_true_values": -17418.501675337837,
+   "token_accuracy_vs_reference": 0.009655751469353484
+  },
+  {
+   "restart": 2,
+   "score": -15529.777007398014,
+   "score_with_true_values": -17346.10341811991,
+   "token_accuracy_vs_reference": 0.0600335852225021
+  }
+ ],
+ "restart_agreement_mean": 0.1606060606060606,
+ "n_signs": 97,
+ "n_word_tokens": 829
+}

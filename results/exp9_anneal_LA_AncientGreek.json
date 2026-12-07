@@ -1,0 +1,33 @@
+{
+ "args": {
+  "corpus": "LA",
+  "lang": "AncientGreek",
+  "restarts": 3,
+  "iters": 100000,
+  "seed": 20261206,
+  "out": "out/exp9_anneal_LA_AncientGreek.json"
+ },
+ "runs": [
+  {
+   "restart": 0,
+   "score": -15343.286770542676,
+   "score_with_true_values": -19047.43866340443,
+   "token_accuracy_vs_reference": 0.13014273719563393
+  },
+  {
+   "restart": 1,
+   "score": -15441.929624619463,
+   "score_with_true_values": -19053.862688900954,
+   "token_accuracy_vs_reference": 0.0
+  },
+  {
+   "restart": 2,
+   "score": -15490.471822352687,
+   "score_with_true_values": -19019.65992376117,
+   "token_accuracy_vs_reference": 0.0
+  }
+ ],
+ "restart_agreement_mean": 0.06126482213438735,
+ "n_signs": 97,
+ "n_word_tokens": 829
+}

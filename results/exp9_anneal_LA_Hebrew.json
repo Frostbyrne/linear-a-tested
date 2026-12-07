@@ -1,0 +1,33 @@
+{
+ "args": {
+  "corpus": "LA",
+  "lang": "Hebrew",
+  "restarts": 3,
+  "iters": 100000,
+  "seed": 20261206,
+  "out": "out/exp9_anneal_LA_Hebrew.json"
+ },
+ "runs": [
+  {
+   "restart": 0,
+   "score": -13352.073570884813,
+   "score_with_true_values": -14454.861898039999,
+   "token_accuracy_vs_reference": 0.04785894206549118
+  },
+  {
+   "restart": 1,
+   "score": -13395.877232308158,
+   "score_with_true_values": -14397.4243687389,
+   "token_accuracy_vs_reference": 0.07808564231738035
+  },
+  {
+   "restart": 2,
+   "score": -13416.207727286475,
+   "score_with_true_values": -14425.249890448556,
+   "token_accuracy_vs_reference": 0.04785894206549118
+  }
+ ],
+ "restart_agreement_mean": 0.11133069828722003,
+ "n_signs": 97,
+ "n_word_tokens": 829
+}

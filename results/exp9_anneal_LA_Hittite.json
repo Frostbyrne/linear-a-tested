@@ -1,0 +1,33 @@
+{
+ "args": {
+  "corpus": "LA",
+  "lang": "Hittite",
+  "restarts": 3,
+  "iters": 100000,
+  "seed": 20261206,
+  "out": "out/exp9_anneal_LA_Hittite.json"
+ },
+ "runs": [
+  {
+   "restart": 0,
+   "score": -14968.754508740314,
+   "score_with_true_values": -17084.713538610355,
+   "token_accuracy_vs_reference": 0.06801007556675064
+  },
+  {
+   "restart": 1,
+   "score": -15237.238839516984,
+   "score_with_true_values": -17015.994126088393,
+   "token_accuracy_vs_reference": 0.020151133501259445
+  },
+  {
+   "restart": 2,
+   "score": -15384.421628018725,
+   "score_with_true_values": -17060.041591822104,
+   "token_accuracy_vs_reference": 0.010075566750629723
+  }
+ ],
+ "restart_agreement_mean": 0.07681159420289856,
+ "n_signs": 97,
+ "n_word_tokens": 829
+}
