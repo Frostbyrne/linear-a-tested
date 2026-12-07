@@ -14,7 +14,7 @@ LBs1   exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs1   exact    Georgian      K=   0 null=   0.05± 0.22 z=-0.23 p=1.0000
 LBs1   exact    Sanskrit      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs1   exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs2   exact    AncientGreek  K=   0 null=   0.08± 0.27 z=-0.29 p=1.0000
+LBs2   exact    AncientGreek  K=   0 null=   0.20± 0.42 z=-0.47 p=1.0000
 LBs2   exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs2   exact    Tamil         K=   0 null=   0.13± 0.33 z=-0.38 p=1.0000
 LBs2   exact    Hungarian     K=   0 null=   0.07± 0.26 z=-0.28 p=1.0000
@@ -28,13 +28,13 @@ LBs3   exact    Tamil         K=   0 null=   0.07± 0.25 z=-0.27 p=1.0000
 LBs3   exact    Hungarian     K=   0 null=   0.08± 0.28 z=-0.3 p=1.0000
 LBs3   exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs3   exact    Georgian      K=   0 null=   0.10± 0.31 z=-0.33 p=1.0000
-LBs3   exact    Sanskrit      K=   0 null=   0.00± 0.00 z=None p=1.0000
+LBs3   exact    Sanskrit      K=   0 null=   0.05± 0.21 z=-0.22 p=1.0000
 LBs3   exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs4   exact    AncientGreek  K=   0 null=   0.58± 0.54 z=-1.06 p=1.0000
 LBs4   exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs4   exact    Tamil         K=   1 null=   0.15± 0.37 z=2.3 p=0.1472
 LBs4   exact    Hungarian     K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs4   exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
+LBs4   exact    Hebrew        K=   0 null=   0.03± 0.18 z=-0.18 p=1.0000
 LBs4   exact    Georgian      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs4   exact    Sanskrit      K=   1 null=   0.73± 0.64 z=0.43 p=0.6250
 LBs4   exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
@@ -46,7 +46,7 @@ LBs5   exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs5   exact    Georgian      K=   0 null=   0.06± 0.25 z=-0.26 p=1.0000
 LBs5   exact    Sanskrit      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs5   exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs6   exact    AncientGreek  K=   0 null=   0.00± 0.00 z=None p=1.0000
+LBs6   exact    AncientGreek  K=   0 null=   0.14± 0.34 z=-0.4 p=1.0000
 LBs6   exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs6   exact    Tamil         K=   0 null=   0.05± 0.22 z=-0.23 p=1.0000
 LBs6   exact    Hungarian     K=   0 null=   0.00± 0.00 z=None p=1.0000
@@ -72,7 +72,7 @@ LBs8   exact    Sanskrit      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs8   exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs9   exact    AncientGreek  K=   0 null=   0.04± 0.19 z=-0.2 p=1.0000
 LBs9   exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs9   exact    Tamil         K=   0 null=   0.10± 0.30 z=-0.32 p=1.0000
+LBs9   exact    Tamil         K=   0 null=   0.13± 0.35 z=-0.37 p=1.0000
 LBs9   exact    Hungarian     K=   0 null=   0.07± 0.27 z=-0.28 p=1.0000
 LBs9   exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs9   exact    Georgian      K=   0 null=   0.00± 0.00 z=None p=1.0000
@@ -86,7 +86,7 @@ LBs10  exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs10  exact    Georgian      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs10  exact    Sanskrit      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs10  exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs11  exact    AncientGreek  K=   0 null=   0.02± 0.14 z=-0.14 p=1.0000
+LBs11  exact    AncientGreek  K=   0 null=   0.22± 0.42 z=-0.52 p=1.0000
 LBs11  exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs11  exact    Tamil         K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs11  exact    Hungarian     K=   0 null=   0.00± 0.00 z=None p=1.0000
@@ -96,7 +96,7 @@ LBs11  exact    Sanskrit      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs11  exact    Nahuatl       K=   1 null=   0.88± 0.59 z=0.2 p=0.7579
 LBs12  exact    AncientGreek  K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs12  exact    Basque        K=   0 null=   0.09± 0.29 z=-0.32 p=1.0000
-LBs12  exact    Tamil         K=   0 null=   0.00± 0.00 z=None p=1.0000
+LBs12  exact    Tamil         K=   0 null=   0.02± 0.14 z=-0.14 p=1.0000
 LBs12  exact    Hungarian     K=   0 null=   0.16± 0.37 z=-0.43 p=1.0000
 LBs12  exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs12  exact    Georgian      K=   0 null=   0.00± 0.00 z=None p=1.0000
@@ -128,7 +128,7 @@ LBs15  exact    Sanskrit      K=   1 null=   0.81± 0.48 z=0.4 p=0.7737
 LBs15  exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs16  exact    AncientGreek  K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs16  exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs16  exact    Tamil         K=   0 null=   0.21± 0.41 z=-0.51 p=1.0000
+LBs16  exact    Tamil         K=   0 null=   0.27± 0.47 z=-0.58 p=1.0000
 LBs16  exact    Hungarian     K=   0 null=   0.27± 0.45 z=-0.61 p=1.0000
 LBs16  exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs16  exact    Georgian      K=   0 null=   0.06± 0.23 z=-0.24 p=1.0000
@@ -142,11 +142,11 @@ LBs17  exact    Hebrew        K=   1 null=   0.21± 0.43 z=1.83 p=0.1953
 LBs17  exact    Georgian      K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs17  exact    Sanskrit      K=   0 null=   0.06± 0.24 z=-0.25 p=1.0000
 LBs17  exact    Nahuatl       K=   0 null=   0.19± 0.39 z=-0.48 p=1.0000
-LBs18  exact    AncientGreek  K=   0 null=   0.17± 0.40 z=-0.43 p=1.0000
+LBs18  exact    AncientGreek  K=   0 null=   0.22± 0.46 z=-0.49 p=1.0000
 LBs18  exact    Basque        K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs18  exact    Tamil         K=   0 null=   0.00± 0.00 z=None p=1.0000
 LBs18  exact    Hungarian     K=   0 null=   0.00± 0.00 z=None p=1.0000
-LBs18  exact    Hebrew        K=   0 null=   0.00± 0.00 z=None p=1.0000
+LBs18  exact    Hebrew        K=   0 null=   0.04± 0.21 z=-0.22 p=1.0000
 LBs18  exact    Georgian      K=   0 null=   0.09± 0.29 z=-0.3 p=1.0000
 LBs18  exact    Sanskrit      K=   0 null=   0.13± 0.34 z=-0.39 p=1.0000
 LBs18  exact    Nahuatl       K=   0 null=   0.00± 0.00 z=None p=1.0000

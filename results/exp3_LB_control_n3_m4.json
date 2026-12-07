@@ -18,7 +18,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 558,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -34,13 +34,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 32294,
-   "corpus_types": 2254,
-   "K_obs": 86,
-   "null_mean": 45.4565398302517,
-   "null_sd": 5.007109492095773,
-   "z": 8.097178668401448,
-   "p": 1.452926537228044e-13,
-   "ratio": 1.8919169897477832,
+   "corpus_types": 2293,
+   "K_obs": 90,
+   "null_mean": 47.000254280813195,
+   "null_sd": 5.121227574613198,
+   "z": 8.396374715379553,
+   "p": 2.0489814854352647e-14,
+   "ratio": 1.9148832570623027,
    "null": "analytic",
    "hits": [
     {
@@ -108,6 +108,10 @@
      "p_chance": 0.04307999554384612
     },
     {
+     "key": "a-i-ka-ra",
+     "p_chance": 0.04562013468793791
+    },
+    {
      "key": "a-sa-mi-to",
      "p_chance": 0.04678736057533883
     },
@@ -118,6 +122,10 @@
     {
      "key": "a-pi-a-ro",
      "p_chance": 0.05471800080429201
+    },
+    {
+     "key": "a-i-te-re",
+     "p_chance": 0.05628944225527399
     },
     {
      "key": "di-da-ka-re",
@@ -224,6 +232,10 @@
      "p_chance": 0.13960680217164734
     },
     {
+     "key": "a-i-ta-ro",
+     "p_chance": 0.14680489151508191
+    },
+    {
      "key": "ke-ka-u-me-no",
      "p_chance": 0.16743115182633606
     },
@@ -270,6 +282,10 @@
     {
      "key": "a-ke-te-re",
      "p_chance": 0.24896252463747848
+    },
+    {
+     "key": "o-ka-ra-i",
+     "p_chance": 0.2955458632422082
     },
     {
      "key": "a-ke-ra-te",
@@ -395,7 +411,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 738,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.29229174488913234,
    "null_sd": 0.49002405430606044,
@@ -411,13 +427,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 12403,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 2,
-   "null_mean": 1.983148897242717,
-   "null_sd": 1.0727702972058855,
-   "z": 0.015708025102086718,
-   "p": 0.6478439093529116,
-   "ratio": 1.0084971445062507,
+   "null_mean": 2.139932840336648,
+   "null_sd": 1.139567696383246,
+   "z": -0.1227946709798517,
+   "p": 0.693003690711009,
+   "ratio": 0.9346087700983016,
    "null": "analytic",
    "hits": [
     {
@@ -436,7 +452,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 69,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -452,7 +468,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 288,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -468,13 +484,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 19311,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 3,
-   "null_mean": 3.2778166801989874,
-   "null_sd": 1.7035081000175574,
-   "z": -0.1630850362238513,
-   "p": 0.6516293755804458,
-   "ratio": 0.9152433746898494,
+   "null_mean": 3.658485877177161,
+   "null_sd": 1.7990277222132651,
+   "z": -0.36602319633354763,
+   "p": 0.7250077711275082,
+   "ratio": 0.8200113655528882,
    "null": "analytic",
    "hits": [
     {
@@ -497,13 +513,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 6515,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 4,
-   "null_mean": 2.2146691373430603,
-   "null_sd": 1.3144835923798044,
-   "z": 1.3581994275217166,
-   "p": 0.15912414331846944,
-   "ratio": 1.8061388640647253,
+   "null_mean": 2.497011896775465,
+   "null_sd": 1.4017640070551511,
+   "z": 1.0722119384289492,
+   "p": 0.22356390252614985,
+   "ratio": 1.6019146745617951,
    "null": "analytic",
    "hits": [
     {
@@ -530,7 +546,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 297,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 1,
    "null_mean": 0.4677157388533223,
    "null_sd": 0.49895663787769484,
@@ -551,13 +567,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 39528,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 8,
-   "null_mean": 10.353305351718392,
-   "null_sd": 2.7899261491723233,
-   "z": -0.8435009480148921,
-   "p": 0.8483869376449388,
-   "ratio": 0.7727000922147242,
+   "null_mean": 10.672425552659638,
+   "null_sd": 2.839911077722508,
+   "z": -0.9410243770036678,
+   "p": 0.8713985693029663,
+   "ratio": 0.7495952968260667,
    "null": "analytic",
    "hits": [
     {
@@ -600,7 +616,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 17,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -616,7 +632,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 57,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -632,13 +648,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 3275,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 1,
-   "null_mean": 1.5208552839829186,
-   "null_sd": 1.00791960557354,
-   "z": -0.5167627270098933,
-   "p": 0.8436940564142171,
-   "ratio": 0.6575247563207542,
+   "null_mean": 1.5303853254782314,
+   "null_sd": 1.0126096106537479,
+   "z": -0.523780655346349,
+   "p": 0.8451807612177257,
+   "ratio": 0.6534302069888897,
    "null": "analytic",
    "hits": [
     {
@@ -653,7 +669,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 589,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -669,7 +685,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 365,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 1,
    "null_mean": 0.2783615963579198,
    "null_sd": 0.4481923895281917,
@@ -690,7 +706,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 118,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -706,13 +722,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 6608,
-   "corpus_types": 2254,
-   "K_obs": 5,
-   "null_mean": 3.324771902617565,
-   "null_sd": 1.585764746369581,
-   "z": 1.0564165341786478,
-   "p": 0.21881094425237682,
-   "ratio": 1.5038625645457189,
+   "corpus_types": 2293,
+   "K_obs": 6,
+   "null_mean": 4.110842721686263,
+   "null_sd": 1.7648806963853432,
+   "z": 1.07041642088495,
+   "p": 0.20801926103910606,
+   "ratio": 1.4595547449061266,
    "null": "analytic",
    "hits": [
     {
@@ -726,6 +742,10 @@
     {
      "key": "ka-ra-u-ja",
      "p_chance": 0.04605160356658988
+    },
+    {
+     "key": "a-i-wa-ja",
+     "p_chance": 0.2904209200732283
     },
     {
      "key": "a-ko-so-ta",
@@ -743,7 +763,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 437,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,
@@ -759,7 +779,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 1252,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 1,
    "null_mean": 0.43342405839906306,
    "null_sd": 0.535678450658481,
@@ -780,13 +800,13 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 6871,
-   "corpus_types": 2254,
-   "K_obs": 9,
-   "null_mean": 5.097727206821932,
-   "null_sd": 1.8314751394602145,
-   "z": 2.130671997179374,
-   "p": 0.038909885373085755,
-   "ratio": 1.7654926666056059,
+   "corpus_types": 2293,
+   "K_obs": 10,
+   "null_mean": 5.754815936077821,
+   "null_sd": 1.9569866231759638,
+   "z": 2.169245315040904,
+   "p": 0.03445795008175828,
+   "ratio": 1.7376750379292707,
    "null": "analytic",
    "hits": [
     {
@@ -818,6 +838,10 @@
      "p_chance": 0.22476213263281353
     },
     {
+     "key": "a-i-ka-ra",
+     "p_chance": 0.2688728199141647
+    },
+    {
      "key": "pi-ra-ka-ra",
      "p_chance": 0.5975256048049461
     },
@@ -833,7 +857,7 @@
    "mode": "exact",
    "minsyl": 4,
    "lexicon_size": 32,
-   "corpus_types": 2254,
+   "corpus_types": 2293,
    "K_obs": 0,
    "null_mean": 0.0,
    "null_sd": 0.0,

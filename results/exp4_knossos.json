@@ -59,9 +59,9 @@
  },
  "length_matched_forms": {
   "n": 5000,
-  "kn_token_share_mean": 0.5100105513967081,
-  "p_token_share": 0.020595880823835233,
-  "kn_only_form_share_mean": 0.5183571428571428,
-  "p_kn_only_form_share": 0.06758648270345931
+  "kn_token_share_mean": 0.5113150804664617,
+  "p_token_share": 0.020795840831833633,
+  "kn_only_form_share_mean": 0.5177714285714285,
+  "p_kn_only_form_share": 0.07038592281543692
  }
 }

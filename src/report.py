@@ -119,15 +119,14 @@ def main():
     dm3 = {x['lang']: x for x in ex(la3['dimino_kaphtor_2026'], 'skeleton')}
     sem = ['Akkadian', 'Aramaic', 'Hebrew', 'Syriac', 'Ugaritic', 'ProtoSemitic']
     lbsk = {x['lang']: x for x in ex(lb3, 'skeleton')}
-    mk = J('exp3_LA_matches_needed.json') if os.path.exists(os.path.join(RES, 'exp3_LA_matches_needed.json')) else None
-    if mk:
-        dmk = mk['dimino_kaphtor_2026']['lexicons']
-        cant = [l for l in ['Ugaritic', 'ProtoSemitic', 'Egyptian', 'Hurrian', 'Luwian'] if dmk.get(l, {}).get('matches_needed') is None]
-        need = [f"{l} {dmk[l]['matches_needed']}" for l in ['Akkadian', 'Aramaic', 'Syriac', 'Hebrew', 'Hittite', 'Etruscan'] if dmk.get(l, {}).get('matches_needed')]
-        mk_text = (f'under Di Mino\'s map {", ".join(cant)} have no entries of 4+ syllables and cannot score at all, and the others would need this many exact 4+-syllable matches '
-                   f'(of {mk["dimino_kaphtor_2026"]["corpus_types_ge4"]} readable Linear A words) to pass: {", ".join(need)}. So "no Semitic language passes" is largely built in - which is exactly why such claims cannot be confirmed by vocabulary matching either.')
-    else:
-        mk_text = ''
+    loo_lb = J('exp3_loo_LB_standard_m4.json')
+    loo_la = [J(f) for f in ['exp3_loo_LA_standard_m4.json', 'exp3_loo_LA_dimino_kaphtor_2026_m4.json', 'exp3_loo_LA_revesz_2017_west_ugric_m4.json']]
+    small = sorted({x['lang'] for x in loo_lb['runs']})
+    la_hits = sum(x['K_obs'] for r in loo_la for x in r['runs'])
+    lb_fp = [x['lang'] for x in loo_lb['runs'] if x['p'] < thr]
+    mk_text = (f'For the {len(small)} small ancient lexicons ({", ".join(small)}), Linear A has <b>{la_hits} exact 4+-syllable matches</b> under all three value maps. '
+               f'With so few long entries no verdict is possible either way: under the pre-registered null a genuine match is largely absorbed (the lexicon\'s own trigram chain reproduces its words), '
+               f'while under a leave-one-out null a single chance look-alike already "passes" - it flags {" and ".join(lb_fp)} on Linear B, which is Greek.')
     nonsem_better = sorted([l for l, x in dm3.items() if l not in sem and (x['z'] or 0) > max((dm3[s]['z'] or 0) for s in sem if s in dm3)])
 
     css = """
@@ -161,7 +160,7 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
              f'while the open lexicons of Hittite, Luwian, Hurrian, Akkadian or Etruscan hold 17-560 words.</li>'
              f'<li><b>Under that test, no language passes for Linear A</b> - not with the standard values, not with Di Mino\'s 2026 Semitic values, not with Revesz\'s 2017 Ugric values. '
              f'Given the power analysis, this is <i>uninformative</i> about the true language - and that is the point: no lexical "decipherment" of Linear A can currently be statistically supported. '
-             f'For the small ancient lexicons the test is close to vacuous: {mk_text}</li>'
+             f'{mk_text}</li>'
              f'<li><b>Lenient methods produce false decipherments.</b> Consonant-root ("skeleton") matching, the kind of root comparison common in Semitic-style readings, applied to <i>Linear B</i> - which is Greek - '
              f'makes it look Semitic (Aramaic z = {lbsk["Aramaic"]["z"]:.1f}, Proto-Semitic {lbsk["ProtoSemitic"]["z"]:.1f}, Akkadian {lbsk["Akkadian"]["z"]:.1f}) and even more Basque '
              f'(z = {lbsk["Basque"]["z"]:.1f}), while Greek scores z = {lbsk["AncientGreek"]["z"]:.1f}. Shorter (3-syllable) exact matches likewise flag unrelated languages. '

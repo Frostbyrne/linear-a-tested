@@ -1,0 +1,222 @@
+{
+ "standard": {
+  "corpus_types_ge4": 147,
+  "lexicons": {
+   "Akkadian": {
+    "lexicon_entries_ge4": 59,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "AncientGreek": {
+    "lexicon_entries_ge4": 23646,
+    "null_mean": 1.2167819800434954,
+    "matches_needed": 5
+   },
+   "Aramaic": {
+    "lexicon_entries_ge4": 103,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Basque": {
+    "lexicon_entries_ge4": 9598,
+    "null_mean": 0.02122524230932843,
+    "matches_needed": 2
+   },
+   "Egyptian": {
+    "lexicon_entries_ge4": 7,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Etruscan": {
+    "lexicon_entries_ge4": 70,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Georgian": {
+    "lexicon_entries_ge4": 14367,
+    "null_mean": 0.35984025184116053,
+    "matches_needed": 3
+   },
+   "Hebrew": {
+    "lexicon_entries_ge4": 1631,
+    "null_mean": 0.06307880076365946,
+    "matches_needed": 2
+   },
+   "Hittite": {
+    "lexicon_entries_ge4": 96,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Hungarian": {
+    "lexicon_entries_ge4": 28429,
+    "null_mean": 0.5459039342323122,
+    "matches_needed": 4
+   },
+   "Hurrian": {
+    "lexicon_entries_ge4": 1,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Luwian": {
+    "lexicon_entries_ge4": 11,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Nahuatl": {
+    "lexicon_entries_ge4": 2435,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "OldGeorgian": {
+    "lexicon_entries_ge4": 171,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "OldPersian": {
+    "lexicon_entries_ge4": 138,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "ProtoSemitic": {
+    "lexicon_entries_ge4": 0,
+    "null_mean": 0.0,
+    "matches_needed": null
+   },
+   "Sanskrit": {
+    "lexicon_entries_ge4": 3169,
+    "null_mean": 0.951071027373519,
+    "matches_needed": 5
+   },
+   "Sumerian": {
+    "lexicon_entries_ge4": 28,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Syriac": {
+    "lexicon_entries_ge4": 221,
+    "null_mean": 0.07104037969033195,
+    "matches_needed": 2
+   },
+   "Tamil": {
+    "lexicon_entries_ge4": 3757,
+    "null_mean": 0.2031961136930711,
+    "matches_needed": 3
+   },
+   "Ugaritic": {
+    "lexicon_entries_ge4": 0,
+    "null_mean": 0.0,
+    "matches_needed": null
+   }
+  }
+ },
+ "dimino_kaphtor_2026": {
+  "corpus_types_ge4": 166,
+  "lexicons": {
+   "Akkadian": {
+    "lexicon_entries_ge4": 59,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "AncientGreek": {
+    "lexicon_entries_ge4": 23646,
+    "null_mean": 1.2167819800434954,
+    "matches_needed": 5
+   },
+   "Aramaic": {
+    "lexicon_entries_ge4": 103,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Basque": {
+    "lexicon_entries_ge4": 9598,
+    "null_mean": 0.024087152999654804,
+    "matches_needed": 2
+   },
+   "Egyptian": {
+    "lexicon_entries_ge4": 7,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Etruscan": {
+    "lexicon_entries_ge4": 70,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Georgian": {
+    "lexicon_entries_ge4": 14367,
+    "null_mean": 0.35984025184116053,
+    "matches_needed": 3
+   },
+   "Hebrew": {
+    "lexicon_entries_ge4": 1631,
+    "null_mean": 0.06307880076365946,
+    "matches_needed": 2
+   },
+   "Hittite": {
+    "lexicon_entries_ge4": 96,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Hungarian": {
+    "lexicon_entries_ge4": 28429,
+    "null_mean": 0.6444875568895481,
+    "matches_needed": 4
+   },
+   "Hurrian": {
+    "lexicon_entries_ge4": 1,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Luwian": {
+    "lexicon_entries_ge4": 11,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Nahuatl": {
+    "lexicon_entries_ge4": 2435,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "OldGeorgian": {
+    "lexicon_entries_ge4": 171,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "OldPersian": {
+    "lexicon_entries_ge4": 138,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "ProtoSemitic": {
+    "lexicon_entries_ge4": 0,
+    "null_mean": 0.0,
+    "matches_needed": null
+   },
+   "Sanskrit": {
+    "lexicon_entries_ge4": 3169,
+    "null_mean": 0.9913984873043677,
+    "matches_needed": 5
+   },
+   "Sumerian": {
+    "lexicon_entries_ge4": 28,
+    "null_mean": 0.0,
+    "matches_needed": 1
+   },
+   "Syriac": {
+    "lexicon_entries_ge4": 221,
+    "null_mean": 0.07104037969033195,
+    "matches_needed": 2
+   },
+   "Tamil": {
+    "lexicon_entries_ge4": 3757,
+    "null_mean": 0.20512319905349186,
+    "matches_needed": 3
+   },
+   "Ugaritic": {
+    "lexicon_entries_ge4": 0,
+    "null_mean": 0.0,
+    "matches_needed": null
+   }
+  }
+ }
+}

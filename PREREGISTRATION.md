@@ -46,3 +46,8 @@ would have to detect a true relative with a lexicon of that quality.
 6. After an independent code review (2026-12-07), `reduce_translit` was changed so that the diphthong signs (ai, au, a3, ra3)
    and the absent CV combinations (zu → su, ...) are reduced exactly as `spell()` writes them; previously such words could
    never match. All tribunal results were re-run. The Monte-Carlo check (`--R`) now uses the same n-gram order as the analytic null.
+7. Sensitivity analysis added after the review: a leave-one-out null (`NULL_LOO=1`) was run for the 13 small lexicons
+   (`results/exp3_loo_*.json`). It is anti-conservative: on Linear B (Greek) it lets single chance matches with Hittite and Old Persian
+   pass. On Linear A there are no exact 4+-syllable matches with any small lexicon under any value map, so no decision
+   changes. `results/exp3_LA_matches_needed.json` (minimum matches for significance, computed over non-matching words) is kept for
+   reference only.

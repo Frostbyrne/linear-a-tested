@@ -114,22 +114,11 @@ def pseudo_lexicon(keys, mode, rng, chain):
 ORDER = int(os.environ.get('NGRAM', 2))
 
 
-def analytic_null(keys, mode, cset, order=None):
-    """Exact null for 'N pseudo-entries drawn from the lexicon's own n-gram chain (order 2 = bigram,
-    3 = trigram), same length histogram'.  For corpus key k of length L:
-    q_k = P_chain(k) / P_chain(len = L);  P(k in pseudo-lexicon) = 1 - (1 - q_k)^{N_L}.
-    K_null is Poisson-binomial over corpus keys; returns (pk list, mean, sd, pmf)."""
-    order = order or ORDER
-    seqs = [units(k, mode) for k in keys]
-    ctx = lambda hist: tuple(hist[-(order - 1):])
-    t = collections.defaultdict(collections.Counter)
-    for q in seqs:
-        u = ['^'] * (order - 1) + q + ['$']
-        for i in range(order - 1, len(u)):
-            t[tuple(u[i - order + 1:i])][u[i]] += 1
-    P = {a: {b: n / sum(c.values()) for b, n in c.items()} for a, c in t.items()}
-    NL = collections.Counter(len(q) for q in seqs)
-    maxL = max(NL) + 1
+NULL_LOO = int(os.environ.get('NULL_LOO', 0))
+
+
+def _chain_stats(counts, NL, order, maxL):
+    P = {a: {b: n / sum(c.values()) for b, n in c.items() if n > 0} for a, c in counts.items() if sum(c.values()) > 0}
     plen = {}
     alpha = {tuple(['^'] * (order - 1)): 1.0}
     for n in range(1, maxL + 1):
@@ -139,12 +128,36 @@ def analytic_null(keys, mode, cset, order=None):
                 if b != '$': nxt[(a + (b,))[1:]] += pa * pb
         alpha = nxt
         plen[n] = sum(pa * P.get(a, {}).get('$', 0.0) for a, pa in alpha.items())
+    return P, plen
 
-    def seqprob(us):
-        u = ['^'] * (order - 1) + us + ['$']
+
+def _grams(us, order):
+    u = ['^'] * (order - 1) + us + ['$']
+    return [(tuple(u[i - order + 1:i]), u[i]) for i in range(order - 1, len(u))]
+
+
+def analytic_null(keys, mode, cset, order=None, loo=None):
+    """Exact null for 'N pseudo-entries drawn from the lexicon's own n-gram chain (order 2 = bigram,
+    3 = trigram), same length histogram'.  For corpus key k of length L:
+    q_k = P_chain(k) / P_chain(len = L);  P(k in pseudo-lexicon) = 1 - (1 - q_k)^{N_L}.
+    K_null is Poisson-binomial over corpus keys; returns (pk list, mean, sd, pmf).
+    loo=True (or NULL_LOO=1): for a corpus key that IS a lexicon entry, q_k is computed from a chain
+    with that entry removed, so a genuine match is not absorbed by the chain having memorised it."""
+    order = order or ORDER
+    loo = NULL_LOO if loo is None else loo
+    seqs = [units(k, mode) for k in keys]
+    counts = collections.defaultdict(collections.Counter)
+    for q in seqs:
+        for a, b in _grams(q, order): counts[a][b] += 1
+    NL = collections.Counter(len(q) for q in seqs)
+    maxL = max(NL) + 1
+    P, plen = _chain_stats(counts, NL, order, maxL)
+    lexcount = collections.Counter(join(q, mode) for q in seqs) if loo else {}
+
+    def seqprob(P_, us):
         pr = 1.0
-        for i in range(order - 1, len(u)):
-            pr *= P.get(tuple(u[i - order + 1:i]), {}).get(u[i], 0.0)
+        for a, b in _grams(us, order):
+            pr *= P_.get(a, {}).get(b, 0.0)
             if pr == 0.0: break
         return pr
 
@@ -152,12 +165,18 @@ def analytic_null(keys, mode, cset, order=None):
     pk = []
     for k in cset:
         us = units(k, mode); L = len(us)
-        pr = seqprob(us)
-        q1 = pr / plen[L] if plen.get(L) else 0.0
-        p_no = (1 - q1) ** NL.get(L, 0)
-        if mode == 'skeleton' and NL.get(L + 1, 0) and plen.get(L + 1):
-            pr_ext = sum(seqprob(us + [c]) for c in allunits)
-            p_no *= (1 - pr_ext / plen[L + 1]) ** NL[L + 1]
+        P_, plen_, NL_ = P, plen, NL
+        if loo and lexcount.get(k):
+            c2 = collections.defaultdict(collections.Counter, {a: collections.Counter(c) for a, c in counts.items()})
+            for a, b in _grams(us, order): c2[a][b] -= 1
+            NL_ = collections.Counter(NL); NL_[L] -= 1
+            P_, plen_ = _chain_stats(c2, NL_, order, maxL)
+        pr = seqprob(P_, us)
+        q1 = pr / plen_[L] if plen_.get(L) else 0.0
+        p_no = (1 - q1) ** NL_.get(L, 0)
+        if mode == 'skeleton' and NL_.get(L + 1, 0) and plen_.get(L + 1):
+            pr_ext = sum(seqprob(P_, us + [c]) for c in allunits)
+            p_no *= (1 - pr_ext / plen_[L + 1]) ** NL_[L + 1]
         pk.append(min(max(1 - p_no, 0.0), 1.0))
     mu = sum(pk); sd = sum(p * (1 - p) for p in pk) ** .5
     pmf = [1.0]
