@@ -48,15 +48,29 @@ What changed:
   - a strict arm (only values identical to Linear B), a tier arm (values the author rates ≥ 0.7, plus Linear B
     values) and the full map;
   - 2- and 3-syllable cut-offs;
-  - a larger Semitic lexicon of 10,416 forms built from kaphtor's CC BY 4.0 `semitic_roots.json`
+  - a larger Semitic lexicon of 9,651 forms (10,416 in v1.0.2; see below) built from kaphtor's CC BY 4.0 `semitic_roots.json`
     (`data/lexicons_extra/SemiticRootsKaphtor.tsv`; not one of the 21 pre-registered lexicons).
 
-  At ≥4 syllables, the Semitic-roots lexicon has 1 match (`ku-pa-na-tu`, Akkadian *gubnatu*) against 0.27
-  expected (p = 0.26) under the full and tier maps, and 0 under the strict map. No lexicon reaches p < 0.01 there.
+  At ≥4 syllables, the Semitic-roots lexicon has 1 match (`ku-pa-na-tu`, Akkadian *gubnatu*) against 0.30
+  expected (p = 0.28) under the full and tier maps, and 0 under the strict map. No lexicon reaches p < 0.01 there.
   At 2 and 3 syllables, many unrelated lexicons beat the null: 16–17 of 22 at p < 0.01 at 2 syllables, with Greek
   and Hungarian highest. Semitic ranks 15th–16th of 22 by z at 2 syllables and 9th–11th of 15 at 3, so short-word
   matching shows no Semitic-specific signal. It mainly shows that the pseudo-lexicon null is too lenient for short
   words.
+- **v1.0.3, same day: the Semitic-roots extractor was ingesting editorial text (fixed).** Also reported on kaphtor#3.
+  In v1.0.2, 525 lexicon rows kept editorial markers (`=`, parentheses, `:`, `V` placeholders), e.g. `=ab-nV` and
+  `=ka:`. Editorial words, dialect labels and scholar names were also taken as Semitic forms (`Akkadogram`,
+  `Ancient`, `Bonechi`, `AHw.`, `Amarna:`).
+
+  Fix (`src/build_semitic_roots_lexicon.py`, tests in `tests/`):
+  - citation and comment parentheses are stripped, but optional letters are kept (`(ʾa-)dām` → `ʾa-dām`);
+  - tokens with capitals, periods, digits, `=`, `:` or `V` placeholders are dropped;
+  - English words are dropped, using a stoplist and a vocabulary learned from the file's own English glosses.
+
+  The lexicon now has 9,651 forms, 745 of them with 4+ syllables. Re-run results: the 4-syllable Semitic count is
+  unchanged (1 match, *gubnatu*, p = 0.28; 0 in the strict arm). At 2–3 syllables the Semitic-roots lexicon still
+  ranks 9th–16th, while Greek and Hungarian stay highest. No conclusion changed. The LICENSE now lists the derived
+  lexicon under CC BY 4.0, and `.zenodo.json` declares the archive's mixed licences instead of MIT only.
 - **Skeleton-mode asymmetry (also raised on kaphtor#3): confirmed, not yet changed.** Lexicon skeletons keep every
   consonant of the source word, while corpus skeletons come from Aegean spellings that drop final and
   pre-consonantal consonants. Only one extra final consonant is tolerated, so skeleton matching under-counts.

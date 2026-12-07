@@ -1,0 +1,18 @@
+{
+ "title": "Linear A, tested",
+ "upload_type": "software",
+ "description": "Reproducible statistical framework testing Linear A decipherment claims against calibrated controls (Linear B positive control, 21 lexicons, power analysis). Mixed licences: code MIT; data under the licences of their sources (CC0, CC BY 4.0, CC BY-SA 4.0, CC BY-NC-SA 4.0) as listed in LICENSE.",
+ "creators": [
+  {
+   "name": "Frostbyrne"
+  }
+ ],
+ "license": "other-open",
+ "notes": "Code: MIT. data/lexicons: CC BY-SA 4.0 (Wiktionary). data/linearb_*: CC BY-NC-SA 4.0 (DAMOS). data/claims kaphtor-derived and data/lexicons_extra/SemiticRootsKaphtor.tsv: CC BY 4.0 (plasma-ai/kaphtor). results: CC BY 4.0. See LICENSE.",
+ "keywords": [
+  "Linear A",
+  "decipherment",
+  "statistics",
+  "Aegean scripts"
+ ]
+}

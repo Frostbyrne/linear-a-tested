@@ -21,4 +21,7 @@ Data (data/) carries the licence of its source:
 - data/lexicons/*: derived from Wiktionary via kaikki.org (Wiktextract), CC BY-SA 4.0.
 - data/claims/*: factual extracts of published claims for the purpose of testing them, with citations;
   kaphtor-derived entries are CC BY 4.0 (plasma-ai/kaphtor).
+- data/lexicons_extra/SemiticRootsKaphtor.tsv: derived from plasma-ai/kaphtor data/semitic-roots/semitic_roots.json
+  (T. Di Mino, based on the Semitic Etymological Dictionary), CC BY 4.0 - attribution required; changes: forms
+  extracted, cleaned and re-spelled by src/build_semitic_roots_lexicon.py.
 - results/: CC BY 4.0.

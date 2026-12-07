@@ -258,8 +258,8 @@ table{border-collapse:collapse;margin:.8rem 0;font-size:.92rem} th,td{border-bot
     H.append('<h2>Corrections</h2><p><b>2026-12-07.</b> Claimed sign values (Di Mino, Revesz) had been concatenated and re-spelled as one string, which merged vowels across sign boundaries; '
              '<code>*21f</code>, <code>*28b</code> and <code>*118</code> were also dropped from Di Mino\'s map. Reported on <a href="https://github.com/plasma-ai/kaphtor/issues/3">plasma-ai/kaphtor#3</a>. '
              'Fixed and all claimed-map results regenerated: no decision changed (no language passes under either map), but the Basque <i>anarkista</i> match was an artifact and is gone. '
-             'Strict, tier-filtered and full arms at 2, 3 and 4 syllables against a 10,416-form Semitic lexicon from kaphtor\'s CC BY 4.0 roots file are in <code>results/corrected_2026-12-07/</code>: '
-             'one ≥4-syllable Semitic match (<i>gubnatu</i>, p = 0.26); at 2–3 syllables many unrelated lexicons beat the null and Semitic does not stand out. Details in the README.</p>')
+             'Strict, tier-filtered and full arms at 2, 3 and 4 syllables against a 9,651-form Semitic lexicon from kaphtor\'s CC BY 4.0 roots file (extractor fixed in v1.0.3) are in <code>results/corrected_2026-12-07/</code>: '
+             'one ≥4-syllable Semitic match (<i>gubnatu</i>, p = 0.28); at 2–3 syllables many unrelated lexicons beat the null and Semitic does not stand out. Details in the README.</p>')
     H.append('<h2>7. Reproduce</h2><p><code>python -I src/corpus.py; python -I src/exp1_value_transfer.py; ... ; NGRAM=3 python -I src/exp3_tribunal.py --corpus LB --minsyl 4 --out x.json</code> '
              '- or run the <code>experiments</code> GitHub Actions workflow. Code MIT; data under source licences (see LICENSE). '
              'Repository: <a href="https://github.com/Frostbyrne/linear-a-tested">github.com/Frostbyrne/linear-a-tested</a>; permanent archive: <a href="https://archive.softwareheritage.org/swh:1:snp:eee98c298127d8708537995fe483907d09f7f119">swh:1:snp:eee98c29…</a>.</p>')
