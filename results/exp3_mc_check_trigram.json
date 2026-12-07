@@ -1,0 +1,104 @@
+{
+ "args": {
+  "corpus": "LB",
+  "map": "standard",
+  "langs": "Hittite,Etruscan,OldPersian,Syriac",
+  "modes": "exact",
+  "minsyl": 4,
+  "R": 100,
+  "scramble": 0.0,
+  "mult": 1.0,
+  "reps": 1,
+  "seed": 20261206,
+  "out": "results/exp3_mc_check_trigram.json"
+ },
+ "runs": [
+  {
+   "lang": "Hittite",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 297,
+   "corpus_types": 2293,
+   "K_obs": 1,
+   "null_mean": 0.4677157388533223,
+   "null_sd": 0.49895663787769484,
+   "z": 1.0667946285086845,
+   "p": 0.4677157388533223,
+   "ratio": 2.138050779414982,
+   "null": "analytic",
+   "mc_mean": 0.44,
+   "mc_p": 0.44554455445544555,
+   "hits": [
+    {
+     "key": "pa-ki-ja-si",
+     "p_chance": 0.4677157388533223
+    }
+   ],
+   "corpus": "LB"
+  },
+  {
+   "lang": "Etruscan",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 288,
+   "corpus_types": 2293,
+   "K_obs": 0,
+   "null_mean": 0.0,
+   "null_sd": 0.0,
+   "z": null,
+   "p": 1.0,
+   "ratio": null,
+   "null": "analytic",
+   "mc_mean": 0.0,
+   "mc_p": 1.0,
+   "hits": [],
+   "corpus": "LB"
+  },
+  {
+   "lang": "OldPersian",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 365,
+   "corpus_types": 2293,
+   "K_obs": 1,
+   "null_mean": 0.2783615963579198,
+   "null_sd": 0.4481923895281917,
+   "z": 1.610108561641894,
+   "p": 0.2783615963579198,
+   "ratio": 3.5924495802725285,
+   "null": "analytic",
+   "mc_mean": 0.22,
+   "mc_p": 0.22772277227722773,
+   "hits": [
+    {
+     "key": "a-na-i-ta",
+     "p_chance": 0.2783615963579198
+    }
+   ],
+   "corpus": "LB"
+  },
+  {
+   "lang": "Syriac",
+   "mode": "exact",
+   "minsyl": 4,
+   "lexicon_size": 1252,
+   "corpus_types": 2293,
+   "K_obs": 1,
+   "null_mean": 0.43342405839906306,
+   "null_sd": 0.535678450658481,
+   "z": 1.0576791747072807,
+   "p": 0.4129947726178535,
+   "ratio": 2.3072092575887377,
+   "null": "analytic",
+   "mc_mean": 0.45,
+   "mc_p": 0.43564356435643564,
+   "hits": [
+    {
+     "key": "ke-ra-si-ja",
+     "p_chance": 0.3809119238931894
+    }
+   ],
+   "corpus": "LB"
+  }
+ ]
+}
