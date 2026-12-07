@@ -3,3 +3,31 @@
 | date (UTC) | target | item | status |
 |---|---|---|---|
 | 2026-12-07 | https://github.com/mwenge/lineara.xyz/issues/16 | AB21/AB22 inversion in 14 documents (credit Tsirkas 2026), with fix | filed |
+
+## Drafted, needs the user (accounts or personal sending I cannot do)
+
+### A. Zenodo DOI (makes the work citable by academics)
+Action: on zenodo.org, sign in with GitHub, enable the `Frostbyrne/linear-a-tested` repository under GitHub settings, then
+re-publish release v1.0 (or cut v1.0.1). Zenodo then mints a DOI automatically. CITATION.cff is already in place.
+
+### B. Short note to Aegean-script specialists (email; one message each, no follow-up spam)
+Suggested recipients: the SigLA team (Ester Salgarella, Simon Castellan; contact form at https://sigla.phis.me/about.html),
+Brent Davis (University of Melbourne), Philippa Steele (Cambridge, CREWS project blog: https://crewsproject.wordpress.com/).
+Subject: Calibrated power analysis for lexical tests of Linear A (open data and code)
+Body:
+> Dear Dr ___,
+> I am sharing an open, reproducible analysis that may interest you: https://frostbyrne.github.io/linear-a-tested/
+> In brief: a pre-registered vocabulary-matching test, calibrated on Linear B, identifies Greek decisively on the full
+> Linear B corpus (z≈8, 20 unrelated control lexicons |z|≤2.1). On a Linear B sample the size of the readable Linear A corpus,
+> however, it detects Greek in only 6 of 20 trials even with perfect sign values, and with a lexicon of 3,000 or fewer words
+> it fails even on the whole Linear B corpus. Linear A tested under the same rule, with the standard values and with two recent
+> decipherment claims, gives no language. We also show that consonant-root matching makes Linear B look Semitic (z≈5–6).
+> The point is a quantitative version of Barber's threshold: it gives an estimate of how much text, and how large a lexicon, a lexical decipherment of Linear A
+> would need. All code and data are public (github.com/Frostbyrne/linear-a-tested). Corrections are very welcome.
+
+### C. Language Log (Mark Liberman / Victor Mair have covered Linear A claims before, e.g. https://languagelog.ldc.upenn.edu/nll/?p=58786)
+Send the same note to the Language Log contact, with the headline: "Linear B looks Semitic too, if you match consonant roots".
+
+### D. Community forums (post once, on accounts the user controls)
+- r/linguistics, with a sober title: "A calibrated power analysis: how much Linear A text would a lexical decipherment need?" No hype, and link the write-up.
+- The Aegean-scripts list "Aegeanet" (if the user has access).
