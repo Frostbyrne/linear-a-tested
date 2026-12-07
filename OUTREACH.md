@@ -16,6 +16,8 @@
 | 2026-12-07 | rochal/rongorongo issue | Calendar calibration shared with the project it extends | filed |
 | 2026-12-07 | https://github.com/Frostbyrne/indus-feasibility-seals | Indus feasibility calibrated on real seal legends (Pages + v1.0 + Software Heritage) | published |
 | 2026-12-07 | Savirinc/indus-script issue | Complementary seal-legend calibration shared | filed |
+| 2026-12-07 | https://github.com/Frostbyrne/cypro-minoan-tested | Cypro-Minoan CM1/CM2/CM3 calibrated unity test (Pages + v1.0 + Software Heritage) | published |
+| 2026-12-07 | ashmikuz/sign2vec_d issue | Result shared with the dataset authors (Corazza et al.) | filed |
 
 ## Optional extra amplification (drafted; needs a human account or a human-review attestation)
 Already done autonomously: public repo + release + Pages, Software Heritage SWHID, 5 upstream issues to the corpus and claim maintainers.
