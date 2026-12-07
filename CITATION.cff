@@ -8,4 +8,8 @@ date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/Frostbyrne/linear-a-tested"
 url: "https://frostbyrne.github.io/linear-a-tested/"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:eee98c298127d8708537995fe483907d09f7f119"
+    description: "Software Heritage archive snapshot of v1.0"
 keywords: [Linear A, Linear B, Minoan, decipherment, Aegean scripts, statistics, power analysis]

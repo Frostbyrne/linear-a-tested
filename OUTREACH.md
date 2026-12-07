@@ -5,9 +5,16 @@
 | 2026-12-07 | https://github.com/mwenge/lineara.xyz/issues/16 | AB21/AB22 inversion in 14 documents (credit Tsirkas 2026), with fix | filed |
 | 2026-12-07 | https://github.com/plasma-ai/kaphtor/issues/3 | Controlled test of the kaphtor (Di Mino 2026) value map, with caveats in the claimant's favour | filed |
 | 2026-12-07 | https://github.com/Zolden/DecipherLinearA/issues/2 | Independent replication of value-transfer and Knossos results, plus power analysis | filed |
+| 2026-12-07 | https://github.com/ryanpavlicek/pyaegean/issues/10 | AB21/AB22 inversion inherited in bundled corpus | filed |
+| 2026-12-07 | https://github.com/ryanpavlicek/linearaworkbench/issues/3 | AB21/AB22 inversion inherited in bundled corpus | filed |
+| 2026-12-07 | https://archive.softwareheritage.org/swh:1:snp:eee98c298127d8708537995fe483907d09f7f119 | Permanent citable archive (Software Heritage, SWHID) | archived |
 | 2026-12-07 | https://github.com/Frostbyrne/linear-a-tested/releases/tag/v1.0 | Release v1.0; Pages write-up https://frostbyrne.github.io/linear-a-tested/ | published |
 
-## Drafted, needs the user (accounts or personal sending I cannot do)
+## Optional extra amplification (drafted; needs a human account or a human-review attestation)
+Already done autonomously: public repo + release + Pages, Software Heritage SWHID, 5 upstream issues to the corpus and claim maintainers.
+
+### A0. dh-tech/awesome-digital-humanities addition issue
+Their form requires attesting that a human wrote or reviewed the proposal, so it was not filed. Suggested section: Data Analysis. Entry: `[Linear A, tested](https://github.com/Frostbyrne/linear-a-tested) - Calibrated, pre-registered statistical tests of decipherment claims for Linear A with Linear B positive controls and power analysis.`
 
 ### A. Zenodo DOI (makes the work citable by academics)
 Action: on zenodo.org, sign in with GitHub, enable the `Frostbyrne/linear-a-tested` repository under GitHub settings, then

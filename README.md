@@ -66,4 +66,4 @@ The corpus derives from GORILA (Godart & Olivier) via lineara.xyz. Linear B data
 and the lexicons from Wiktionary via kaikki.org (CC BY-SA 4.0). The AB21/22 correction is from C. Tsirkas, and the value-transfer and
 onomastic tests replicate Zolden & Claude 2026 (DecipherLinearA). The claims tested are T. Di Mino's *kaphtor* (2026, CC BY 4.0) and
 P. Revesz (2017, WSEAS Trans. Inf. Sci. Appl. 14). Code is MIT and data keeps its source licences; see [LICENSE](LICENSE). Built with AI assistance (Claude).
-Cite via [CITATION.cff](CITATION.cff).
+Cite via [CITATION.cff](CITATION.cff). The repository is permanently archived by Software Heritage as [swh:1:snp:eee98c298127d8708537995fe483907d09f7f119](https://archive.softwareheritage.org/swh:1:snp:eee98c298127d8708537995fe483907d09f7f119).
