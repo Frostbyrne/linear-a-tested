@@ -27,3 +27,13 @@ in data/claims/ with explicit sign values. Each against every lexicon in data/le
 Linear B subsampled to the Linear A valued-token count, with 0/10/20/30/50% of sign values scrambled,
 20 replicates each: the fraction of replicates in which Greek passes P4 = the power the Linear A corpus
 would have to detect a true relative with a lexicon of that quality.
+
+## Addendum (2026-12-07): deviations after the freeze, all disclosed
+1. Two lexicons were added after the freeze, Luwian (57 entries) and Hurrian (17), both from Wiktionary. Sumerogram and
+   Akkadogram entries were also removed from the Hittite lexicon (313 → 297). The Bonferroni divisor is therefore 21, not 19.
+   A local run on Linear A with the original 19 lexicons, made before this change, reached the same decision: no language passes for
+   any value map.
+2. Power analyses for corpus size (2×–20×) and lexicon size (300–10,000 entries) were added after the freeze, as
+   exploratory extensions. They use the same decision rule.
+3. Linear A sexed animal signs (*21F, *22M and similar) are treated as logograms, not syllabograms, and the AB21/AB22 correction
+   (Tsirkas 2026) was applied before any tribunal run on Linear A.
