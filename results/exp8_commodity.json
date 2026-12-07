@@ -1,0 +1,282 @@
+{
+ "n_docs": 423,
+ "n_words_tested": 40,
+ "n_pairs": 24,
+ "n_perm": 2000,
+ "significant_q05": [
+  {
+   "word": "sa-ra2",
+   "commodity": "GRA (grain)",
+   "docs_together": 10,
+   "word_docs": 19,
+   "p": 0.0004997501249375312,
+   "q": 0.01199400299850075
+  },
+  {
+   "word": "sa-ra2",
+   "commodity": "VIN (wine)",
+   "docs_together": 8,
+   "word_docs": 19,
+   "p": 0.0014992503748125937,
+   "q": 0.014992503748125937
+  },
+  {
+   "word": "pa-de",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 3,
+   "p": 0.0024987506246876563,
+   "q": 0.014992503748125937
+  },
+  {
+   "word": "a324-di-ra",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 3,
+   "p": 0.0024987506246876563,
+   "q": 0.014992503748125937
+  },
+  {
+   "word": "di-na-u",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 5,
+   "p": 0.00399800099950025,
+   "q": 0.015992003998001
+  },
+  {
+   "word": "a306-tu",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 4,
+   "p": 0.00399800099950025,
+   "q": 0.015992003998001
+  },
+  {
+   "word": "sa-ro",
+   "commodity": "VIN (wine)",
+   "docs_together": 3,
+   "word_docs": 4,
+   "p": 0.012993503248375811,
+   "q": 0.040479760119940034
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "VIR (people)",
+   "docs_together": 7,
+   "word_docs": 27,
+   "p": 0.013493253373313344,
+   "q": 0.040479760119940034
+  },
+  {
+   "word": "da-ri-da",
+   "commodity": "TALENT/weight",
+   "docs_together": 2,
+   "word_docs": 4,
+   "p": 0.019490254872563718,
+   "q": 0.047976011994003
+  },
+  {
+   "word": "da-re",
+   "commodity": "VIR (people)",
+   "docs_together": 3,
+   "word_docs": 7,
+   "p": 0.01999000499750125,
+   "q": 0.047976011994003
+  }
+ ],
+ "top": [
+  {
+   "word": "sa-ra2",
+   "commodity": "GRA (grain)",
+   "docs_together": 10,
+   "word_docs": 19,
+   "p": 0.0004997501249375312,
+   "q": 0.01199400299850075
+  },
+  {
+   "word": "sa-ra2",
+   "commodity": "VIN (wine)",
+   "docs_together": 8,
+   "word_docs": 19,
+   "p": 0.0014992503748125937,
+   "q": 0.014992503748125937
+  },
+  {
+   "word": "pa-de",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 3,
+   "p": 0.0024987506246876563,
+   "q": 0.014992503748125937
+  },
+  {
+   "word": "a324-di-ra",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 3,
+   "p": 0.0024987506246876563,
+   "q": 0.014992503748125937
+  },
+  {
+   "word": "di-na-u",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 5,
+   "p": 0.00399800099950025,
+   "q": 0.015992003998001
+  },
+  {
+   "word": "a306-tu",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 4,
+   "p": 0.00399800099950025,
+   "q": 0.015992003998001
+  },
+  {
+   "word": "sa-ro",
+   "commodity": "VIN (wine)",
+   "docs_together": 3,
+   "word_docs": 4,
+   "p": 0.012993503248375811,
+   "q": 0.040479760119940034
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "VIR (people)",
+   "docs_together": 7,
+   "word_docs": 27,
+   "p": 0.013493253373313344,
+   "q": 0.040479760119940034
+  },
+  {
+   "word": "da-ri-da",
+   "commodity": "TALENT/weight",
+   "docs_together": 2,
+   "word_docs": 4,
+   "p": 0.019490254872563718,
+   "q": 0.047976011994003
+  },
+  {
+   "word": "da-re",
+   "commodity": "VIR (people)",
+   "docs_together": 3,
+   "word_docs": 7,
+   "p": 0.01999000499750125,
+   "q": 0.047976011994003
+  },
+  {
+   "word": "qa-qa-ru",
+   "commodity": "VIR (people)",
+   "docs_together": 2,
+   "word_docs": 3,
+   "p": 0.031484257871064465,
+   "q": 0.06869292626414066
+  },
+  {
+   "word": "ku-pa",
+   "commodity": "OLIV (olives)",
+   "docs_together": 2,
+   "word_docs": 4,
+   "p": 0.047476261869065464,
+   "q": 0.09495252373813094
+  },
+  {
+   "word": "da-ri-da",
+   "commodity": "VIR (people)",
+   "docs_together": 2,
+   "word_docs": 4,
+   "p": 0.06196901549225387,
+   "q": 0.11440433629339176
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "VIN (wine)",
+   "docs_together": 7,
+   "word_docs": 27,
+   "p": 0.06946526736631684,
+   "q": 0.11908331548511457
+  },
+  {
+   "word": "ka-pa",
+   "commodity": "VIR (people)",
+   "docs_together": 2,
+   "word_docs": 5,
+   "p": 0.09295352323838081,
+   "q": 0.1487256371814093
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "AROM (aromatics)",
+   "docs_together": 2,
+   "word_docs": 27,
+   "p": 0.13843078460769614,
+   "q": 0.19790104947526235
+  },
+  {
+   "word": "di-na-u",
+   "commodity": "VIN (wine)",
+   "docs_together": 2,
+   "word_docs": 5,
+   "p": 0.14592703648175911,
+   "q": 0.19790104947526235
+  },
+  {
+   "word": "sa-ra2",
+   "commodity": "VIR (people)",
+   "docs_together": 4,
+   "word_docs": 19,
+   "p": 0.14842578710644677,
+   "q": 0.19790104947526235
+  },
+  {
+   "word": "ki-ro",
+   "commodity": "VIN (wine)",
+   "docs_together": 2,
+   "word_docs": 10,
+   "p": 0.4007996001999001,
+   "q": 0.5062731791998738
+  },
+  {
+   "word": "sa-ra2",
+   "commodity": "OVIS (sheep)",
+   "docs_together": 2,
+   "word_docs": 19,
+   "p": 0.4777611194402799,
+   "q": 0.5733133433283358
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "TALENT/weight",
+   "docs_together": 2,
+   "word_docs": 27,
+   "p": 0.5462268865567217,
+   "q": 0.6242592989219676
+  },
+  {
+   "word": "ki-ro",
+   "commodity": "GRA (grain)",
+   "docs_together": 2,
+   "word_docs": 10,
+   "p": 0.5992003998001,
+   "q": 0.653673163418291
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "OVIS (sheep)",
+   "docs_together": 2,
+   "word_docs": 27,
+   "p": 0.704647676161919,
+   "q": 0.7352845316472199
+  },
+  {
+   "word": "ku-ro",
+   "commodity": "GRA (grain)",
+   "docs_together": 2,
+   "word_docs": 27,
+   "p": 0.9710144927536232,
+   "q": 0.9710144927536232
+  }
+ ]
+}
