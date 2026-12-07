@@ -23,6 +23,8 @@ calibrated on Linear B, where the answer (Greek) is known.
 claim that the corpus cannot currently support statistically. A real advance needs more text (new finds) or
 non-lexical evidence such as bilinguals, metrology or onomastics in Linear B records.
 
+Companion project: [Proto-Elamite, tested](https://github.com/Frostbyrne/proto-elamite-tested). It tests which signs go with which numeral system on held-out tablets.
+
 ## Repository map
 
 - `src/corpus.py` — canonical corpus from lineara.xyz. Sign identities come from Unicode, and the AB21/AB22

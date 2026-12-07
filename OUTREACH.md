@@ -9,6 +9,8 @@
 | 2026-12-07 | https://github.com/ryanpavlicek/linearaworkbench/issues/3 | AB21/AB22 inversion inherited in bundled corpus | filed |
 | 2026-12-07 | https://archive.softwareheritage.org/swh:1:snp:eee98c298127d8708537995fe483907d09f7f119 | Permanent citable archive (Software Heritage, SWHID) | archived |
 | 2026-12-07 | https://github.com/Frostbyrne/linear-a-tested/releases/tag/v1.0 | Release v1.0; Pages write-up https://frostbyrne.github.io/linear-a-tested/ | published |
+| 2026-12-07 | https://github.com/Frostbyrne/proto-elamite-tested | Follow-on project: Proto-Elamite sign→numeral-system lexicon (Pages + v1.0 + Software Heritage) | published |
+| 2026-12-07 | https://github.com/nlarch/proto-elamite/issues/2 | Complementary result shared with the totals-closure project | filed |
 
 ## Optional extra amplification (drafted; needs a human account or a human-review attestation)
 Already done autonomously: public repo + release + Pages, Software Heritage SWHID, 5 upstream issues to the corpus and claim maintainers.
