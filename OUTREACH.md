@@ -64,3 +64,5 @@ Send the same note to the Language Log contact, with the headline: "Linear B loo
 - 2026-12-07 POSTED corrected numbers once on kaphtor#3: https://github.com/plasma-ai/kaphtor/issues/3#issuecomment-7489706530 (linear-a-tested v1.0.2, zenodo 10.5281/zenodo.24945314; DCC v0.2.3). Thread closed by author; no further posts unless they reply.
 - 2026-12-07 kaphtor#3 second report (tdimino 17:29): extractor artifacts in SemiticRootsKaphtor.tsv (525 marker rows; editorial words/names ingested) + licence housekeeping. VERIFIED, fixed in v1.0.3 (extractor + tests, LICENSE, .zenodo.json other-open). Conclusions unchanged.
 - 2026-12-07 replied once with v1.0.3 numbers on kaphtor#3.
+
+| 2026-12-08 | ryanpavlicek/pyaegean#10 and linearaworkbench#3: FIXED. The maintainer audited all 43 documents with U+1060F–U+10614 against SigLA, Younger and the GORILA plates and corrected 16 documents (12 core D4 tablets plus 4 more). pyaegean v0.82.3 is on PyPI; linearaworkbench commit e378001 is live. | fixed upstream |
