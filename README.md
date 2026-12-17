@@ -19,9 +19,17 @@ calibrated on Linear B, where the answer (Greek) is known.
 | 4 | No language passes for Linear A, under the standard values, Di Mino's 2026 Semitic values, or Revesz's 2017 Ugric values. Linear A has no exact match of 4+ syllables with any of the 13 small ancient lexicons (Akkadian, Aramaic, Hittite, Luwian, Hurrian, Etruscan, ...) under any of the three maps. For lexicons that small, no verdict is possible either way. A leave-one-out null flags Hittite and Old Persian on Greek Linear B from one chance match each. | `results/exp3_LA_*_m4.json`, `results/exp3_loo_*.json` |
 | 5 | Lenient methods manufacture false affiliations. This covers 3-syllable matching, bigram nulls and consonant-root (skeleton) matching. | On Linear B, which is Greek, 3-syllable matching flags Hungarian, Sanskrit and Tamil. Skeleton matching makes it look Semitic (Aramaic z≈6, Akkadian 5), and more Basque (8.9), while Greek scores −1. Under Di Mino's map, skeleton matching makes several Semitic lexicons "significant", but Basque scores higher than all of them. |
 
-**Bottom line:** any lexical "decipherment" of Linear A, Semitic, Anatolian, Greek, Uralic or otherwise, makes a
-claim that the corpus cannot currently support statistically. A real advance needs more text (new finds) or
-non-lexical evidence such as bilinguals, metrology or onomastics in Linear B records.
+**Bottom line:** under **unanchored bare-form lexical matching** (comparing readable Linear A words with whole
+dictionaries, the design most published claims rely on), the corpus cannot currently support any language
+affiliation (Semitic, Anatolian, Greek, Uralic or other) statistically. We have **not** tested anchored designs,
+i.e. lexical tests restricted to words whose meaning is fixed in advance by logograms, arithmetic or context (such as
+the kaphtor project's Tests D, I, J and K). Our results say nothing for or against them. Such designs can in
+principle have far more power, provided the anchors are chosen before the data are seen, multiple comparisons
+across tests are controlled, and the Linear B calibration is shown to transfer to Linear A. Beyond lexical
+matching, a real advance needs more text (new finds) or other evidence such as bilinguals, metrology or onomastics
+in Linear B records.
+(Narrowed 2026-12-17 after discussion on [plasma-ai/kaphtor#3](https://github.com/plasma-ai/kaphtor/issues/3); the
+earlier wording said "any lexical decipherment", which over-generalised from the tests we ran.)
 
 Companion project: [Proto-Elamite, tested](https://github.com/Frostbyrne/proto-elamite-tested). It tests which signs go with which numeral system on held-out tablets.
 

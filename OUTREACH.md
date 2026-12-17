@@ -66,3 +66,4 @@ Send the same note to the Language Log contact, with the headline: "Linear B loo
 - 2026-12-07 replied once with v1.0.3 numbers on kaphtor#3.
 
 | 2026-12-08 | ryanpavlicek/pyaegean#10 and linearaworkbench#3: FIXED. The maintainer audited all 43 documents with U+1060F–U+10614 against SigLA, Younger and the GORILA plates and corrected 16 documents (12 core D4 tablets plus 4 more). pyaegean v0.82.3 is on PyPI; linearaworkbench commit e378001 is live. | fixed upstream |
+- 2026-12-17 kaphtor#3: tdimino (12-15) accepted v1.0.3 fixes; disputed our broad wording "any lexical decipherment ... cannot be supported". Valid as over-generalisation: we never tested anchored designs. README/write-up narrowed to "unanchored bare-form lexical matching" (v1.0.4). Replied once, did not endorse their p-values; offered a pre-registered independent replication of one anchored test (K or J) if exact anchor list + code commit are shared.
